@@ -1,0 +1,308 @@
+{
+  "status": "BUILDING_LAYOUT_WITH_SOURCE_DERIVED_DIMENSIONS_AND_APPROXIMATE_AERIAL_PLACEMENT",
+  "registration": "Rigid source geometry placement; no resizing. Bing roof control points are manually identified, not surveyed.",
+  "barn": {
+    "source": "building-v8.sh3d; user selected this starting layout on 2026-09-28",
+    "center_EN_offset_ft": [
+      127,
+      -82
+    ],
+    "source_center_cm": [
+      19094.3625,
+      11526.5975
+    ],
+    "source_rotation_radians": 0.29692004150763496,
+    "rotation_delta_radians": -0.4056688042383966,
+    "target_center_cm": [
+      -1848.7241958812356,
+      -1535.9698896542677
+    ],
+    "source_wall_center_spans_ft": [
+      80.5115287458928,
+      60.110814412539554
+    ],
+    "documented_nominal_ft": [
+      80,
+      60
+    ],
+    "points_cm": [
+      [
+        -3161.390478606787,
+        -2314.251868861023
+      ],
+      [
+        -721.8955984297036,
+        -2580.5946969788465
+      ],
+      [
+        -543.3762060986949,
+        -756.7486349819015
+      ],
+      [
+        -2968.2345003897567,
+        -492.2843577952999
+      ]
+    ],
+    "floor_NAVD88_ft": 566.0,
+    "floor_basis": "Provisional: 2019-2020 terrain and adjoining approach, not measured floor height."
+  },
+  "shed": {
+    "source": "Improvements_2010-2025 CSV: Feb 2018 20x32 shed, Feb 2024 two 14x30 lean-tos; aerial confirms total near 48x32",
+    "center_EN_offset_ft": [
+      130,
+      24
+    ],
+    "target_center_cm": [
+      -3091.167380668263,
+      1447.8668653603681
+    ],
+    "angle_radians": -1.6040498274779105,
+    "points_cm": [
+      [
+        -3554.256650787624,
+        2195.196525353943
+      ],
+      [
+        -3602.8988860078534,
+        732.9653621813087
+      ],
+      [
+        -2628.0781105489023,
+        700.5372053667935
+      ],
+      [
+        -2579.435875328672,
+        2162.7683685394277
+      ]
+    ],
+    "floor_NAVD88_ft": 564.6,
+    "roof_ridge_NAVD88_ft": 575.85,
+    "original_eave_NAVD88_ft": 574.0,
+    "roof_basis": "2019-2020 LiDAR returns over original shed: eaves near 574, ridge near 575.85 ft. Lean-to height/profile remains provisional."
+  },
+  "ground_fits": [
+    {
+      "name": "Barn supporting pad, provisional",
+      "points_cm": [
+        [
+          -3161.390478606787,
+          -2314.251868861023
+        ],
+        [
+          -721.8955984297036,
+          -2580.5946969788465
+        ],
+        [
+          -543.3762060986949,
+          -756.7486349819015
+        ],
+        [
+          -2968.2345003897567,
+          -492.2843577952999
+        ]
+      ],
+      "floor_NAVD88_ft": 566.0
+    },
+    {
+      "name": "Shed supporting pad, provisional",
+      "points_cm": [
+        [
+          -3554.256650787624,
+          2195.196525353943
+        ],
+        [
+          -3602.8988860078534,
+          732.9653621813087
+        ],
+        [
+          -2628.0781105489023,
+          700.5372053667935
+        ],
+        [
+          -2579.435875328672,
+          2162.7683685394277
+        ]
+      ],
+      "floor_NAVD88_ft": 564.6
+    }
+  ],
+  "ponds": [
+    {
+      "name": "Large pond - aerial shoreline",
+      "points_cm": [
+        [
+          8900.383422245564,
+          -3942.000788110988
+        ],
+        [
+          8229.460346343058,
+          -2958.825530986645
+        ],
+        [
+          7087.999231038308,
+          -2025.5529779523024
+        ],
+        [
+          5926.6575223299615,
+          -1295.7776730711496
+        ],
+        [
+          5458.457474440384,
+          -1181.557205745026
+        ],
+        [
+          5040.160130640809,
+          -1537.8747778211443
+        ],
+        [
+          4455.014513842314,
+          -2480.514627998034
+        ],
+        [
+          3499.523375891709,
+          -3989.5961628720966
+        ],
+        [
+          3222.743508521866,
+          -5140.409244227507
+        ],
+        [
+          3289.80170443267,
+          -5996.110305089996
+        ],
+        [
+          3665.612759842256,
+          -6635.447498933692
+        ],
+        [
+          4205.934096738096,
+          -6852.585586092744
+        ],
+        [
+          4792.6434849089965,
+          -6594.896760894352
+        ],
+        [
+          6062.740126685991,
+          -5650.693139345058
+        ],
+        [
+          7529.7071521483085,
+          -4794.2025272504225
+        ],
+        [
+          8578.37683381105,
+          -4294.029487231907
+        ]
+      ]
+    },
+    {
+      "name": "New pond - aerial shoreline; depth/elevation pending",
+      "points_cm": [
+        [
+          -3547.3056920162703,
+          5190.339705732171
+        ],
+        [
+          -3778.874169413328,
+          5623.841659910014
+        ],
+        [
+          -4305.941777373438,
+          5976.64457917119
+        ],
+        [
+          -4840.023359871542,
+          5837.077984183994
+        ],
+        [
+          -5078.992921876726,
+          5353.67332591615
+        ],
+        [
+          -4987.765259607125,
+          4605.17875784179
+        ],
+        [
+          -4734.365307363933,
+          4114.76012503595
+        ],
+        [
+          -4379.998616730351,
+          3956.8767080175617
+        ],
+        [
+          -4003.413341180505,
+          4166.6137105684875
+        ],
+        [
+          -3663.864150855059,
+          4558.016486426469
+        ]
+      ]
+    }
+  ],
+  "hay_and_bedding": {
+    "direction": "Southeast of barn; next to each other",
+    "source": "Jeremy on 2026-09-28",
+    "confirmed": "Both roofed. Hay 25x50 feet. Bedding 30x40 feet.",
+    "drawing_treatment": "Dimensioned reference footprints. Centers, rotation and spacing are explicitly provisional layout positions, not observations. Roof/wall heights have not been invented."
+  },
+  "storage_references": [
+    {
+      "name": "HAY - 25 x 50 ft - roofed / LOCATION CHECK",
+      "center_EN_offset_ft": [
+        215,
+        -175
+      ],
+      "width_ft": 50,
+      "depth_ft": 25,
+      "points_cm": [
+        [
+          -4136.744756044019,
+          -5439.226330015301
+        ],
+        [
+          -2621.7475138988043,
+          -5604.632969229227
+        ],
+        [
+          -2539.044194291841,
+          -4847.134348156621
+        ],
+        [
+          -4054.041436437055,
+          -4681.727708942693
+        ]
+      ]
+    },
+    {
+      "name": "BEDDING - 30 x 40 ft - roofed / LOCATION CHECK",
+      "center_EN_offset_ft": [
+        267,
+        -147
+      ],
+      "width_ft": 40,
+      "depth_ft": 30,
+      "points_cm": [
+        [
+          -5778.989655971521,
+          -5302.301701263465
+        ],
+        [
+          -4566.991862252082,
+          -5434.627012627272
+        ],
+        [
+          -4467.747878711892,
+          -4525.628667323443
+        ],
+        [
+          -5679.74567243133,
+          -4393.303355959635
+        ]
+      ]
+    }
+  ],
+  "pending": "Verified property boundary; hay/bedding offset, orientation and roof heights; paddock/ring design requirements; post-2020 grading; measured building floor heights."
+}

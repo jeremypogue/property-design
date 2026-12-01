@@ -1,0 +1,30 @@
+{
+  "reference": "User-provided Bing screenshot, September 28 2026",
+  "source_image": "sources/site-planning/user-bing-reference-2026-09-28.png",
+  "map_reference": "sources/site-planning/bing-aerial-observed-3089.tif",
+  "feature_matches": 867,
+  "inliers": 705,
+  "median_image_registration_error_pixels": 0.2368435114622116,
+  "image_dimensions": [
+    1442,
+    957
+  ],
+  "reference_pixel_to_user_pixel_homography": [
+    [
+      2.1943603686273767,
+      0.03665823796205437,
+      -1727.3948660301378
+    ],
+    [
+      -0.03722844944580728,
+      2.20334237596926,
+      -937.0358855966396
+    ],
+    [
+      -2.8037304150654607e-07,
+      -6.411641721667969e-07,
+      1.0
+    ]
+  ],
+  "interpretation": "The supplied image matches the existing Bing aerial. No new acquisition date or elevation information established. No model position changes based on this check."
+}

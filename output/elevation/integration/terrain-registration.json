@@ -1,0 +1,96 @@
+{
+  "cm_per_ft": 30.48,
+  "model_ft_to_east_south_matrix": [
+    [
+      -0.933672549671865,
+      0.35812786821083786
+    ],
+    [
+      -0.3581278682108378,
+      -0.9336725496718649
+    ]
+  ],
+  "translation_east_south_ft": [
+    4464468.322288195,
+    -3529875.3285192885
+  ],
+  "controls_model_cm": [
+    [
+      170.0,
+      200.0
+    ],
+    [
+      930.0,
+      200.0
+    ],
+    [
+      170.0,
+      2200.0
+    ],
+    [
+      930.0,
+      2200.0
+    ]
+  ],
+  "controls_aerial_pixel": [
+    [
+      1066.0,
+      618.0
+    ],
+    [
+      966.0,
+      652.0
+    ],
+    [
+      965.0,
+      359.0
+    ],
+    [
+      865.0,
+      393.0
+    ]
+  ],
+  "residual_ft": [
+    2.6158449212074943,
+    1.5279301332270772,
+    1.5279301332270772,
+    2.61584492085902
+  ],
+  "status": "TERRAIN_REGISTERED_WITH_PROVISIONAL_LOCAL_PAD_FITTING",
+  "geographic_crs": "EPSG:3089",
+  "vertical_datum": "NAVD88 / GEOID12B, US survey feet",
+  "source_terrain": "KyFromAbove 2019-2020",
+  "source_aerial": "KyFromAbove spring 2024",
+  "terrain_zero_NAVD88_ft": 450.0,
+  "original_model_zero_NAVD88_ft_provisional": 557.0,
+  "original_levels_shift_cm": 3261.3665227330457,
+  "main_floor_NAVD88_ft_provisional": 565.999982,
+  "datum_basis": "Provisional main floor 566 ft; LiDAR at garage approach is approximately 565.71 ft. Not a surveyed floor elevation.",
+  "registration_basis": "Four manually identified roof eave corners on 2024 aerial. Rigid rotation/translation; no model rescaling. Residual includes approximate original roof.",
+  "terrain_bounds_model_cm": {
+    "min": [
+      -54213.938926848496,
+      299.2139626857379,
+      -52900.420768330594
+    ],
+    "max": [
+      55954.72778345876,
+      4105.94921775781,
+      57268.24594197665
+    ]
+  },
+  "vertices": 251001,
+  "triangles": 500000,
+  "source_grid_ft": 2,
+  "mesh_grid_ft": "2 near buildings; 8 elsewhere",
+  "vertical_exaggeration": 1,
+  "local_pad_fit": "Existing floor footprints plus a one-foot support margin lowered to 0.18 ft below their modeled floors, blended over 5 ft; provisional, not an observation of current grading.",
+  "adjusted_vertices": 2564,
+  "max_local_pad_adjustment_ft": 9.905465867187445,
+  "native_contours": 215,
+  "contour_intervals_ft": [
+    5,
+    2
+  ],
+  "study_area_is_parcel_boundary": false
+}

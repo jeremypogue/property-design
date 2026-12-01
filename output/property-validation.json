@@ -1,0 +1,16 @@
+{
+  "status": "INCOMPLETE_WORKING_MODEL",
+  "native_reader_reopen": "passed separately in BuildPropertyWorkspace",
+  "native_plan_and_3d_render": "passed; delivered images visually inspected",
+  "version": "7400",
+  "original_object_ids_preserved": true,
+  "original_geometry_preserved": true,
+  "original_content_payloads_preserved": 136,
+  "valid_new_provisional_basement_floors": 3,
+  "blueprint_comparison_hidden": true,
+  "blueprint_comparison_wall_segments": 48,
+  "artifact_sha256": "833f89c1f4af039edefd904eee8ab16fef99c8d2100a2511128c254b97694605",
+  "field_dimensions_verified": false,
+  "complete_property_reconstruction": false,
+  "original_source_files_unchanged": true
+}

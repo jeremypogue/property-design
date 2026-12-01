@@ -1,0 +1,22 @@
+{
+  "model": "Thornova TS-BG72(550)",
+  "module_dimensions_mm": [
+    2278,
+    1134,
+    30
+  ],
+  "source": "C:\\Users\\jeremypogue\\Documents\\Solar 2\\contracts\\Zosma M Pro TS-BG72(545-565).pdf",
+  "source_sha256": "05d53dc69bc84aa33b6073389f0c812cb5934a2b59062eb94d9fd1bc431f618d",
+  "datasheet_version": "20250619",
+  "dimensions_verified_on_rendered_page": 2,
+  "layout_status": "Owner confirms 2 sections of 42 panels, 84 installed total. Three portrait rows observed in photos; 14 columns derived from count. Tilt and final placement unmeasured.",
+  "bounds": {
+    "width_cm": 113.4,
+    "depth_cm": 227.8,
+    "height_cm": 3.0,
+    "tilt_degrees": 0
+  },
+  "faces": 606,
+  "cell_grid": "Representative 6 x 24 half-cell grid; 144 cells per manufacturer. Frame detail and finish approximate.",
+  "native_asset_check": "Native ModelManager loaded exact 113.4 x 227.8 x 3 cm flat mesh. Native 84-panel grouped preview saved, reopened and all assets loaded."
+}

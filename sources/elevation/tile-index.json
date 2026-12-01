@@ -1,0 +1,165 @@
+{
+  "objectIdFieldName": "OBJECTID",
+  "uniqueIdField": {
+    "name": "OBJECTID",
+    "isSystemMaintained": true
+  },
+  "globalIdFieldName": "",
+  "geometryProperties": {
+    "shapeAreaFieldName": "Shape__Area",
+    "shapeLengthFieldName": "Shape__Length",
+    "units": "esriMeters"
+  },
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857,
+    "vcsWkid": 105790,
+    "latestVcsWkid": 3855
+  },
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID",
+      "sqlType": "sqlTypeOther",
+      "domain": null,
+      "defaultValue": null,
+      "required": true
+    },
+    {
+      "name": "OBJECTID_1",
+      "type": "esriFieldTypeInteger",
+      "alias": "objectid",
+      "sqlType": "sqlTypeOther",
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "tile_name",
+      "type": "esriFieldTypeString",
+      "alias": "tile_name",
+      "sqlType": "sqlTypeOther",
+      "length": 50,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "phase1_year",
+      "type": "esriFieldTypeString",
+      "alias": "phase1_year",
+      "sqlType": "sqlTypeOther",
+      "length": 50,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "phase1_aws_url",
+      "type": "esriFieldTypeString",
+      "alias": "phase1_aws_url",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "phase1_comments",
+      "type": "esriFieldTypeString",
+      "alias": "phase1_comments",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "phase2_year",
+      "type": "esriFieldTypeString",
+      "alias": "phase2_year",
+      "sqlType": "sqlTypeOther",
+      "length": 50,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "phase2_aws_url",
+      "type": "esriFieldTypeString",
+      "alias": "phase2_aws_url",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "phase2_comments",
+      "type": "esriFieldTypeString",
+      "alias": "phase2_comments",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "phase3_year",
+      "type": "esriFieldTypeString",
+      "alias": "phase3_year",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "phase3_aws_url",
+      "type": "esriFieldTypeString",
+      "alias": "phase3_aws_url",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "phase3_comments",
+      "type": "esriFieldTypeString",
+      "alias": "phase3_comments",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Shape__Area",
+      "type": "esriFieldTypeDouble",
+      "alias": "Shape__Area",
+      "sqlType": "sqlTypeDouble",
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Shape__Length",
+      "type": "esriFieldTypeDouble",
+      "alias": "Shape__Length",
+      "sqlType": "sqlTypeDouble",
+      "domain": null,
+      "defaultValue": null
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 35415,
+        "OBJECTID_1": null,
+        "tile_name": "N167E137",
+        "phase1_year": "2011",
+        "phase1_aws_url": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/DEM/Phase1/N167E137_2011_DEM_Phase1_cog.tif",
+        "phase1_comments": null,
+        "phase2_year": "2020",
+        "phase2_aws_url": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/DEM/Phase2/N167E137_2020_DEM_Phase2_cog.tif",
+        "phase2_comments": null,
+        "phase3_year": null,
+        "phase3_aws_url": null,
+        "phase3_comments": null,
+        "Shape__Area": 3648100.17578125,
+        "Shape__Length": 7640.017782721238
+      }
+    }
+  ]
+}

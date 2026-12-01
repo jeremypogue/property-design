@@ -1,0 +1,47 @@
+{
+  "original": "C:\\Users\\jeremypogue\\Downloads\\20260507_060628.jpg",
+  "preserved_copy": "sources\\site-planning\\barn-and-hay-2026-05-07.jpg",
+  "sha256": "2b92c0798540f616ea36440312bc08203e4ccba28d7e2af02a592537ec2e475a",
+  "user_identification": {
+    "left_building": "Barn",
+    "right_structure": "Hay storage"
+  },
+  "photo_datetime_original": "2026:05:07 06:06:28",
+  "image_pixels": [
+    4000,
+    1848
+  ],
+  "camera_gps": {
+    "latitude": 37.0063509,
+    "longitude": -87.31387429972222,
+    "altitude_exif_m": 140.0,
+    "accuracy": "No horizontal accuracy value provided; camera location is not a building corner; elevation datum not established."
+  },
+  "visible_features": [
+    "Tall gabled open front at hay storage",
+    "Lower metal-clad roof sections beside tall opening",
+    "Light-colored metal roofing and cladding",
+    "Gravel access in front",
+    "Fence and solar array between visible structures",
+    "Barn timber porch/awning and exterior finish details"
+  ],
+  "known_dimensions_from_user": {
+    "hay_storage_ft": [
+      25,
+      50
+    ],
+    "bedding_storage_ft": [
+      30,
+      40
+    ],
+    "both_roofed": true
+  },
+  "unresolved": [
+    "Whether 25x50 is the tall center bay or total including side sections",
+    "Whether far-right lower-roof building is the 30x40 bedding building",
+    "Actual building separation, orientation and roof heights",
+    "Which visible construction details remain current after photo date"
+  ],
+  "measurement_limit": "A single oblique photograph and approximate phone GPS do not determine a reliable building setback. Exploratory camera fitting against approximate source-model window positions was inconsistent and was not used to move geometry.",
+  "model_change": "None from this photograph yet; dimensional interpretation awaits user clarification."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "NATIVE_FILE_AND_SCOPE_CHECKS_PASSED",
+  "input_sha256": "8fff83d8ab088f271bd20cfc62bcfe3013cd275d03755738e32ca41edb7ca2b3",
+  "output_sha256": "425a1a26010b5ea79e0ef378669dad1b80ec1fba7557f89d89175551c0957107",
+  "source_file_unchanged": true,
+  "prior_objects_checked": 1279,
+  "prior_assets_retained": 452,
+  "owner_building_placements_preserved": true,
+  "solar_sections": 2,
+  "modules_per_section": 42,
+  "total_modules": 84,
+  "module_dimensions_mm": [
+    2278,
+    1134,
+    30
+  ],
+  "native_load_save_reopen": "Passed in AddSolarArrays",
+  "native_group_move_rotate": "Passed on clones",
+  "visual_inspection": "Passed: native combined-site overview and close view show both arrays, supports and prior buildings without loader placeholders.",
+  "provisional": [
+    "30-degree tilt",
+    "exact positions and compass heading",
+    "support member dimensions and clearances",
+    "current grade"
+  ],
+  "terrain_export_flag": "Restored false for unchanged absolute-coordinate terrain OBJ"
+}

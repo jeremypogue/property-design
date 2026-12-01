@@ -1,0 +1,19 @@
+{
+  "address": "14995 Bluff Springs Rd, Hopkinsville, KY 42240",
+  "address_point": {
+    "x": -87.314513450169,
+    "y": 37.006917575843
+  },
+  "crs": "EPSG:3089",
+  "center_ft": [
+    4464416,
+    3529932
+  ],
+  "bounds_ft": [
+    4463016,
+    3528532,
+    4465816,
+    3531332
+  ],
+  "boundary_status": "Rectangular study area, NOT a verified parcel boundary"
+}

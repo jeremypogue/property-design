@@ -1,0 +1,30 @@
+object_id	photo_review_ids	change
+room-21bf4421-f0c9-4a3b-9c03-692df27ed24b	191,204,225	Photo-based representative color and sheen. Exact coating, marbling and color calibration are not reproduced; v8 footprint retained.
+room-199fd430-cd6c-4019-8338-69e7d9b011ad	139,153,216,217,218	Photo-based representative color and sheen. Exact coating, marbling and color calibration are not reproduced; v8 footprint retained.
+room-874a3738-22bf-43d1-9c52-36fa89d1cc49	210,211,212,222,223,224	Photo-based representative color and sheen. Exact coating, marbling and color calibration are not reproduced; v8 footprint retained.
+wall-8de3a351-221e-4107-b01e-bdedbee302e5	191,217,275,282,284	Original wall divided at the existing room boundary for different finishes; center-line geometry and total extent retained.
+wall-4adc5e1d-c052-43f1-a394-7936a7ee6e03	191,217,275,282,284	Continuation of original wall; subdivided for finish zoning only.
+wall-8de3a351-221e-4107-b01e-bdedbee302e5	191,282,284	Light exterior cladding and wood stable-side lining; existing catalog pine is a representative wood finish.
+wall-4adc5e1d-c052-43f1-a394-7936a7ee6e03	217,282	Red lounge interior and light exterior cladding; representative colors from photographs.
+wall-c3b69901-2383-4b3f-bed8-1cec1ddbaeb0	191,217,275,282,284	Original wall divided at the existing room boundary for different finishes; center-line geometry and total extent retained.
+wall-37e789f1-1297-4ccd-b72c-f8e28d788f97	191,217,275,282,284	Continuation of original wall; subdivided for finish zoning only.
+wall-c3b69901-2383-4b3f-bed8-1cec1ddbaeb0	222,275	Light cladding on the workshop/parking side; unchanged openings and dimensions.
+wall-37e789f1-1297-4ccd-b72c-f8e28d788f97	191,275	Wood lining inside the retained stall area; light exterior cladding.
+wall-63faef63-dfc9-47bf-8319-e84da2a4eb17	191,206,275	Wood stable-end interior and light exterior; openings remain from v8 and need reconciliation.
+wall-6e0ae931-b77e-4cd4-b9c3-b13b7ad6f3f2	216,217	Red end wall of the retained lounge footprint; exterior light cladding.
+wall-f8fb45a3-19a7-4f19-a553-a7e84d6c612d	275,284	Light exterior cladding; interior retained where photo-to-room match is unresolved.
+wall-c5534af5-0b05-4cc7-91b5-8f569ad48f76	191,216,217	Red lounge face; light stable-side face by the glazed connection.
+wall-64176b20-7eaf-4dd8-9bab-b7f2f3bc2eee	216,217,219,222	Red lounge face and light finish on the opposite face; dimensions and openings retained.
+wall-05d8cd6f-48a9-4c44-934c-b6611364c2b5	216,217,219,222	Red lounge face and light finish on the opposite face; dimensions and openings retained.
+wall-17431853-c000-4734-8fab-e70ae6e6e669	216,217,219,222	Red lounge face and light finish on the opposite face; dimensions and openings retained.
+wall-8a89244d-833f-4e46-8005-ae14cce9cc70	216,217,219,222	Red lounge face and light finish on the opposite face; dimensions and openings retained.
+wall-a8781a49-86f9-4561-8be6-80e6a5536a34	216,217,219,222	Red lounge face and light finish on the opposite face; dimensions and openings retained.
+wall-6e4ebcc2-1002-4f29-a6bf-113ffcc0f5f0	217,219	Matching finish on the reverse-oriented overlapping source partition; source overlap retained for later geometry reconciliation.
+wall-1e1ad6d0-a2f0-422e-9a05-1602cb692696	191,222,223,224	Light workshop/aisle cladding finish from photos; wall geometry unchanged.
+wall-bbd76dad-ce80-4e37-a89c-9dc7c42d54a0	191,222,223,224	Light workshop/aisle cladding finish from photos; wall geometry unchanged.
+pieceOfFurniture-a7d992e6-fe38-4ab6-b66f-533f9947b103	175,191,193,203,257	Black grille/frame finish from construction photos. Generic stall geometry and source dimensions remain provisional.
+pieceOfFurniture-e5507313-99d0-4bb0-99b3-190bd6cc6386	175,191,193,203,257	Black grille/frame finish from construction photos. Generic stall geometry and source dimensions remain provisional.
+pieceOfFurniture-1a9ad725-a7a0-4b33-bf66-68404217df40	275,282	Silver-gray roof appearance from photographs; existing roof dimensions/profile retained pending reconciliation.
+pieceOfFurniture-f9ed59fb-3f75-4ca2-968d-199d18e3c0ea	275,282	Silver-gray roof appearance from photographs; existing roof dimensions/profile retained pending reconciliation.
+pieceOfFurniture-cb33deb4-2b82-4b90-bce1-0811ae0a1b82	275,282	Silver-gray roof appearance from photographs; existing roof dimensions/profile retained pending reconciliation.
+pieceOfFurniture-1f7ca37f-4c01-48f1-9f69-a70bf3895c51	275,282	Silver-gray roof appearance from photographs; existing roof dimensions/profile retained pending reconciliation.

@@ -1,0 +1,40 @@
+{
+  "input_file": "C:\\Users\\jeremypogue\\repos\\property-design\\output\\property-photo-rebuilt.sh3d",
+  "input_sha256": "693cd1f92ab6f397faa21fb7da92f48ffc1d548ebd8a8a284d1ec38a44d2e963",
+  "x": -484.2570179967079,
+  "y": -5093.2623038998045,
+  "angle": -0.10874876,
+  "length_cm": 3048.0,
+  "width_cm": 762.0,
+  "eave_height_cm": 365.76,
+  "ridge_height_cm": 461.01,
+  "level_elevation_cm": 3548.304,
+  "footprint_points_cm": [
+    [
+      -2040.6059193931947,
+      -5306.604979241491
+    ],
+    [
+      989.3885657492209,
+      -5637.418249843722
+    ],
+    [
+      1072.091883399779,
+      -4879.919628558118
+    ],
+    [
+      -1957.9026017426368,
+      -4549.106357955887
+    ]
+  ],
+  "terrain_sample_heights_cm": [
+    3548.304,
+    3604.6188,
+    3498.2344,
+    3490.4135,
+    3586.8357
+  ],
+  "initial_position": "Center 125 feet geographically south of existing barn center; long side parallel to barn. Starting placement only.",
+  "accuracy": "25 x 100-foot footprint confirmed by user. 12-foot eaves and 3:12 gable roof are visual placeholders. Elevation initially matches existing modeled terrain at the center; no grading or foundation design. Moving across sloping terrain may require adjusting elevation.",
+  "movable": true
+}

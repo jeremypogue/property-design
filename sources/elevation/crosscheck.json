@@ -1,0 +1,6 @@
+{
+  "check": "Raw ground-class LiDAR versus DEM sampled cells; same source, not independent survey accuracy",
+  "sample_count": 8691,
+  "median_absolute_difference_ft": 0.026965332031295475,
+  "p95_absolute_difference_ft": 0.147373046874975
+}

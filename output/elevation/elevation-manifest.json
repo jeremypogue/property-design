@@ -1,0 +1,54 @@
+{
+  "status": "TERRAIN_INTEGRATED_IN_NEW_SH3D_WITH_PROVISIONAL_REGISTRATION",
+  "address": "14995 Bluff Springs Rd, Hopkinsville, KY 42240",
+  "source_program": "KyFromAbove",
+  "source_catalog": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/",
+  "crs": "EPSG:3089",
+  "vertical_datum": "NAVD88 / GEOID12B, US survey feet",
+  "terrain_grid_ft": 2,
+  "terrain_collection": "2019\u20132020; state tile names 2020",
+  "aerial_collection": "2024-02-01 to 2024-04-01 catalog interval",
+  "aerial_native_pixel_ft": 0.25,
+  "aerial_saved_pixel_ft": 1,
+  "study_area_bounds_ft": [
+    4463016.0,
+    3528532.0,
+    4465816.0,
+    3531332.0
+  ],
+  "study_area_is_parcel_boundary": false,
+  "terrain_study_area_min_ft": 459.7652893066406,
+  "terrain_study_area_max_ft": 584.7487182617188,
+  "mesh_grid_ft": 8,
+  "mesh_units": "metres",
+  "mesh_origin_xy_epsg3089_ft": [
+    4464416,
+    3529932
+  ],
+  "mesh_zero_height_NAVD88_ft": 500,
+  "exact_floor_and_pool_levels_verified": false,
+  "files": {
+    "sources/elevation/site-terrain-2020-2ft.tif": {
+      "bytes": 5612335,
+      "sha256": "e07e61e63eddd23d091a2fc92bbddf389ce8db155e8bbaedf9acba65082eea96"
+    },
+    "sources/elevation/site-aerial-2024-1ft.tif": {
+      "bytes": 18022958,
+      "sha256": "e5b08dca6d4d4719d207397b347aaf92da9326a7bd5e8a443dcbcc62b611bad1"
+    },
+    "output/elevation/site-elevation-review.png": {
+      "bytes": 4420788,
+      "sha256": "fcb5f251f9d0706273cebe8ee629860899a60f86792566622f35a6745a449c4a"
+    },
+    "output/elevation/site-contours-5ft.geojson": {
+      "bytes": 3575125,
+      "sha256": "e6b8229d3f856fa3f3ae15248097c26d1ee089b96a1a579d01da41731c27eb2b"
+    },
+    "output/elevation/site-terrain-preview.obj": {
+      "bytes": 9158233,
+      "sha256": "68a28c8c733908a36c39732f2adaee15e8a8bfe14936e019f2d81de737601f50"
+    }
+  },
+  "registered_model": "output/property-with-terrain.sh3d",
+  "registration_details": "output/elevation/integration/terrain-registration.json"
+}

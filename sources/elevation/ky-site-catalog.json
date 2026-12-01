@@ -1,0 +1,6374 @@
+{
+  "type": "FeatureCollection",
+  "links": [
+    {
+      "rel": "root",
+      "type": "application/json",
+      "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+    },
+    {
+      "rel": "self",
+      "type": "application/geo+json",
+      "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/search"
+    }
+  ],
+  "features": [
+    {
+      "id": "N166E138_LAS_Phase2.copc",
+      "bbox": [
+        -87.312802,
+        37.00713,
+        -87.295395,
+        37.021089
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase2/items/N166E138_LAS_Phase2.copc"
+        }
+      ],
+      "assets": {
+        "pointcloud": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/PointCloud/Phase2/N166E138_LAS_Phase2.copc.laz",
+          "type": "application/octet-stream",
+          "roles": [
+            "data"
+          ],
+          "title": "laz point cloud"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.295395,
+              37.007358
+            ],
+            [
+              -87.295679,
+              37.021089
+            ],
+            [
+              -87.312802,
+              37.02086
+            ],
+            [
+              -87.312515,
+              37.00713
+            ],
+            [
+              -87.295395,
+              37.007358
+            ]
+          ]
+        ]
+      },
+      "collection": "laz-phase2",
+      "properties": {
+        "pc:type": "lidar",
+        "datetime": "2024-02-29T00:00:00Z",
+        "pc:count": 13596394,
+        "proj:bbox": [
+          4465000.0,
+          3529999.99,
+          4469999.99,
+          3534999.99
+        ],
+        "proj:wkt2": "COMPOUNDCRS[\"NAD83 / Kentucky Single Zone (ftUS) + NAVD88 height (ftUS) - Geoid12B (ftUS)\",BOUNDCRS[SOURCECRS[PROJCRS[\"NAD83 / Kentucky Single Zone (ftUS)\",BASEGEOGCRS[\"NAD83\",DATUM[\"North American Datum 1983\",ELLIPSOID[\"GRS 1980\",6378137,298.257222101,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4269]],CONVERSION[\"unnamed\",METHOD[\"Lambert Conic Conformal (2SP)\",ID[\"EPSG\",9802]],PARAMETER[\"Latitude of 1st standard parallel\",37.0833333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8823]],PARAMETER[\"Latitude of 2nd standard parallel\",38.6666666666667,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8824]],PARAMETER[\"Latitude of false origin\",36.3333333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8821]],PARAMETER[\"Longitude of false origin\",-85.75,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8822]],PARAMETER[\"Easting at false origin\",4921250,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8826]],PARAMETER[\"Northing at false origin\",3280833.333,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8827]]],CS[Cartesian,2],AXIS[\"x\",east,ORDER[1],LENGTHUNIT[\"US survey foot\",0.304800609601219]],AXIS[\"y\",north,ORDER[2],LENGTHUNIT[\"US survey foot\",0.304800609601219]],ID[\"EPSG\",3089]]],TARGETCRS[GEOGCRS[\"WGS 84\",DATUM[\"World Geodetic System 1984\",ELLIPSOID[\"WGS 84\",6378137,298.257223563,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4326]]],ABRIDGEDTRANSFORMATION[\"Transformation from NAD83 to WGS84\",METHOD[\"Position Vector transformation (geog2D domain)\",ID[\"EPSG\",9606]],PARAMETER[\"X-axis translation\",0,ID[\"EPSG\",8605]],PARAMETER[\"Y-axis translation\",0,ID[\"EPSG\",8606]],PARAMETER[\"Z-axis translation\",0,ID[\"EPSG\",8607]],PARAMETER[\"X-axis rotation\",0,ID[\"EPSG\",8608]],PARAMETER[\"Y-axis rotation\",0,ID[\"EPSG\",8609]],PARAMETER[\"Z-axis rotation\",0,ID[\"EPSG\",8610]],PARAMETER[\"Scale difference\",1,ID[\"EPSG\",8611]]]],VERTCRS[\"NAVD88 height (ftUS)\",VDATUM[\"North American Vertical Datum 1988\"],CS[vertical,1],AXIS[\"up\",up,LENGTHUNIT[\"US survey foot\",0.304800609601219]],ID[\"EPSG\",6360]]]",
+        "pc:schemas": [
+          {
+            "name": "X",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Y",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Z",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Intensity",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "ReturnNumber",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "NumberOfReturns",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanDirectionFlag",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "EdgeOfFlightLine",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Classification",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Synthetic",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "KeyPoint",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Withheld",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Overlap",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanAngleRank",
+            "size": 4,
+            "type": "floating"
+          },
+          {
+            "name": "UserData",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "PointSourceId",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "GpsTime",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "ScanChannel",
+            "size": 1,
+            "type": "unsigned"
+          }
+        ],
+        "pc:encoding": "laz"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/pointcloud/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+      ],
+      "stac_version": "1.1.0"
+    },
+    {
+      "id": "N166E137_LAS_Phase2.copc",
+      "bbox": [
+        -87.329925,
+        37.006899,
+        -87.312515,
+        37.02086
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase2/items/N166E137_LAS_Phase2.copc"
+        }
+      ],
+      "assets": {
+        "pointcloud": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/PointCloud/Phase2/N166E137_LAS_Phase2.copc.laz",
+          "type": "application/octet-stream",
+          "roles": [
+            "data"
+          ],
+          "title": "laz point cloud"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.312515,
+              37.00713
+            ],
+            [
+              -87.312802,
+              37.02086
+            ],
+            [
+              -87.329925,
+              37.020629
+            ],
+            [
+              -87.329636,
+              37.006899
+            ],
+            [
+              -87.312515,
+              37.00713
+            ]
+          ]
+        ]
+      },
+      "collection": "laz-phase2",
+      "properties": {
+        "pc:type": "lidar",
+        "datetime": "2024-02-29T00:00:00Z",
+        "pc:count": 12788656,
+        "proj:bbox": [
+          4460000.0,
+          3529999.99,
+          4464999.99,
+          3534999.99
+        ],
+        "proj:wkt2": "COMPOUNDCRS[\"NAD83 / Kentucky Single Zone (ftUS) + NAVD88 height (ftUS) - Geoid12B (ftUS)\",BOUNDCRS[SOURCECRS[PROJCRS[\"NAD83 / Kentucky Single Zone (ftUS)\",BASEGEOGCRS[\"NAD83\",DATUM[\"North American Datum 1983\",ELLIPSOID[\"GRS 1980\",6378137,298.257222101,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4269]],CONVERSION[\"unnamed\",METHOD[\"Lambert Conic Conformal (2SP)\",ID[\"EPSG\",9802]],PARAMETER[\"Latitude of 1st standard parallel\",37.0833333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8823]],PARAMETER[\"Latitude of 2nd standard parallel\",38.6666666666667,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8824]],PARAMETER[\"Latitude of false origin\",36.3333333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8821]],PARAMETER[\"Longitude of false origin\",-85.75,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8822]],PARAMETER[\"Easting at false origin\",4921250,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8826]],PARAMETER[\"Northing at false origin\",3280833.333,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8827]]],CS[Cartesian,2],AXIS[\"x\",east,ORDER[1],LENGTHUNIT[\"US survey foot\",0.304800609601219]],AXIS[\"y\",north,ORDER[2],LENGTHUNIT[\"US survey foot\",0.304800609601219]],ID[\"EPSG\",3089]]],TARGETCRS[GEOGCRS[\"WGS 84\",DATUM[\"World Geodetic System 1984\",ELLIPSOID[\"WGS 84\",6378137,298.257223563,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4326]]],ABRIDGEDTRANSFORMATION[\"Transformation from NAD83 to WGS84\",METHOD[\"Position Vector transformation (geog2D domain)\",ID[\"EPSG\",9606]],PARAMETER[\"X-axis translation\",0,ID[\"EPSG\",8605]],PARAMETER[\"Y-axis translation\",0,ID[\"EPSG\",8606]],PARAMETER[\"Z-axis translation\",0,ID[\"EPSG\",8607]],PARAMETER[\"X-axis rotation\",0,ID[\"EPSG\",8608]],PARAMETER[\"Y-axis rotation\",0,ID[\"EPSG\",8609]],PARAMETER[\"Z-axis rotation\",0,ID[\"EPSG\",8610]],PARAMETER[\"Scale difference\",1,ID[\"EPSG\",8611]]]],VERTCRS[\"NAVD88 height (ftUS)\",VDATUM[\"North American Vertical Datum 1988\"],CS[vertical,1],AXIS[\"up\",up,LENGTHUNIT[\"US survey foot\",0.304800609601219]],ID[\"EPSG\",6360]]]",
+        "pc:schemas": [
+          {
+            "name": "X",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Y",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Z",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Intensity",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "ReturnNumber",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "NumberOfReturns",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanDirectionFlag",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "EdgeOfFlightLine",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Classification",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Synthetic",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "KeyPoint",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Withheld",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Overlap",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanAngleRank",
+            "size": 4,
+            "type": "floating"
+          },
+          {
+            "name": "UserData",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "PointSourceId",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "GpsTime",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "ScanChannel",
+            "size": 1,
+            "type": "unsigned"
+          }
+        ],
+        "pc:encoding": "laz"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/pointcloud/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+      ],
+      "stac_version": "1.1.0"
+    },
+    {
+      "id": "N167E138_LAS_Phase2.copc",
+      "bbox": [
+        -87.312515,
+        36.993399,
+        -87.295112,
+        37.007358
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase2/items/N167E138_LAS_Phase2.copc"
+        }
+      ],
+      "assets": {
+        "pointcloud": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/PointCloud/Phase2/N167E138_LAS_Phase2.copc.laz",
+          "type": "application/octet-stream",
+          "roles": [
+            "data"
+          ],
+          "title": "laz point cloud"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.295112,
+              36.993628
+            ],
+            [
+              -87.295395,
+              37.007358
+            ],
+            [
+              -87.312515,
+              37.00713
+            ],
+            [
+              -87.312229,
+              36.993399
+            ],
+            [
+              -87.295112,
+              36.993628
+            ]
+          ]
+        ]
+      },
+      "collection": "laz-phase2",
+      "properties": {
+        "pc:type": "lidar",
+        "datetime": "2024-02-25T00:00:00Z",
+        "pc:count": 16174038,
+        "proj:bbox": [
+          4465000.0,
+          3524999.99,
+          4470000.0,
+          3529999.99
+        ],
+        "proj:wkt2": "COMPOUNDCRS[\"NAD83 / Kentucky Single Zone (ftUS) + NAVD88 height (ftUS) - Geoid12B (ftUS)\",BOUNDCRS[SOURCECRS[PROJCRS[\"NAD83 / Kentucky Single Zone (ftUS)\",BASEGEOGCRS[\"NAD83\",DATUM[\"North American Datum 1983\",ELLIPSOID[\"GRS 1980\",6378137,298.257222101,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4269]],CONVERSION[\"unnamed\",METHOD[\"Lambert Conic Conformal (2SP)\",ID[\"EPSG\",9802]],PARAMETER[\"Latitude of 1st standard parallel\",37.0833333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8823]],PARAMETER[\"Latitude of 2nd standard parallel\",38.6666666666667,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8824]],PARAMETER[\"Latitude of false origin\",36.3333333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8821]],PARAMETER[\"Longitude of false origin\",-85.75,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8822]],PARAMETER[\"Easting at false origin\",4921250,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8826]],PARAMETER[\"Northing at false origin\",3280833.333,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8827]]],CS[Cartesian,2],AXIS[\"x\",east,ORDER[1],LENGTHUNIT[\"US survey foot\",0.304800609601219]],AXIS[\"y\",north,ORDER[2],LENGTHUNIT[\"US survey foot\",0.304800609601219]],ID[\"EPSG\",3089]]],TARGETCRS[GEOGCRS[\"WGS 84\",DATUM[\"World Geodetic System 1984\",ELLIPSOID[\"WGS 84\",6378137,298.257223563,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4326]]],ABRIDGEDTRANSFORMATION[\"Transformation from NAD83 to WGS84\",METHOD[\"Position Vector transformation (geog2D domain)\",ID[\"EPSG\",9606]],PARAMETER[\"X-axis translation\",0,ID[\"EPSG\",8605]],PARAMETER[\"Y-axis translation\",0,ID[\"EPSG\",8606]],PARAMETER[\"Z-axis translation\",0,ID[\"EPSG\",8607]],PARAMETER[\"X-axis rotation\",0,ID[\"EPSG\",8608]],PARAMETER[\"Y-axis rotation\",0,ID[\"EPSG\",8609]],PARAMETER[\"Z-axis rotation\",0,ID[\"EPSG\",8610]],PARAMETER[\"Scale difference\",1,ID[\"EPSG\",8611]]]],VERTCRS[\"NAVD88 height (ftUS)\",VDATUM[\"North American Vertical Datum 1988\"],CS[vertical,1],AXIS[\"up\",up,LENGTHUNIT[\"US survey foot\",0.304800609601219]],ID[\"EPSG\",6360]]]",
+        "pc:schemas": [
+          {
+            "name": "X",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Y",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Z",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Intensity",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "ReturnNumber",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "NumberOfReturns",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanDirectionFlag",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "EdgeOfFlightLine",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Classification",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Synthetic",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "KeyPoint",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Withheld",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Overlap",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanAngleRank",
+            "size": 4,
+            "type": "floating"
+          },
+          {
+            "name": "UserData",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "PointSourceId",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "GpsTime",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "ScanChannel",
+            "size": 1,
+            "type": "unsigned"
+          }
+        ],
+        "pc:encoding": "laz"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/pointcloud/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+      ],
+      "stac_version": "1.1.0"
+    },
+    {
+      "id": "N167E137_LAS_Phase2.copc",
+      "bbox": [
+        -87.329636,
+        36.993168,
+        -87.312229,
+        37.00713
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase2/items/N167E137_LAS_Phase2.copc"
+        }
+      ],
+      "assets": {
+        "pointcloud": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/PointCloud/Phase2/N167E137_LAS_Phase2.copc.laz",
+          "type": "application/octet-stream",
+          "roles": [
+            "data"
+          ],
+          "title": "laz point cloud"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.312229,
+              36.993399
+            ],
+            [
+              -87.312515,
+              37.00713
+            ],
+            [
+              -87.329636,
+              37.006899
+            ],
+            [
+              -87.329346,
+              36.993168
+            ],
+            [
+              -87.312229,
+              36.993399
+            ]
+          ]
+        ]
+      },
+      "collection": "laz-phase2",
+      "properties": {
+        "pc:type": "lidar",
+        "datetime": "2024-02-25T00:00:00Z",
+        "pc:count": 13287067,
+        "proj:bbox": [
+          4460000.0,
+          3524999.99,
+          4464999.99,
+          3529999.99
+        ],
+        "proj:wkt2": "COMPOUNDCRS[\"NAD83 / Kentucky Single Zone (ftUS) + NAVD88 height (ftUS) - Geoid12B (ftUS)\",BOUNDCRS[SOURCECRS[PROJCRS[\"NAD83 / Kentucky Single Zone (ftUS)\",BASEGEOGCRS[\"NAD83\",DATUM[\"North American Datum 1983\",ELLIPSOID[\"GRS 1980\",6378137,298.257222101,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4269]],CONVERSION[\"unnamed\",METHOD[\"Lambert Conic Conformal (2SP)\",ID[\"EPSG\",9802]],PARAMETER[\"Latitude of 1st standard parallel\",37.0833333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8823]],PARAMETER[\"Latitude of 2nd standard parallel\",38.6666666666667,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8824]],PARAMETER[\"Latitude of false origin\",36.3333333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8821]],PARAMETER[\"Longitude of false origin\",-85.75,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8822]],PARAMETER[\"Easting at false origin\",4921250,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8826]],PARAMETER[\"Northing at false origin\",3280833.333,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8827]]],CS[Cartesian,2],AXIS[\"x\",east,ORDER[1],LENGTHUNIT[\"US survey foot\",0.304800609601219]],AXIS[\"y\",north,ORDER[2],LENGTHUNIT[\"US survey foot\",0.304800609601219]],ID[\"EPSG\",3089]]],TARGETCRS[GEOGCRS[\"WGS 84\",DATUM[\"World Geodetic System 1984\",ELLIPSOID[\"WGS 84\",6378137,298.257223563,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4326]]],ABRIDGEDTRANSFORMATION[\"Transformation from NAD83 to WGS84\",METHOD[\"Position Vector transformation (geog2D domain)\",ID[\"EPSG\",9606]],PARAMETER[\"X-axis translation\",0,ID[\"EPSG\",8605]],PARAMETER[\"Y-axis translation\",0,ID[\"EPSG\",8606]],PARAMETER[\"Z-axis translation\",0,ID[\"EPSG\",8607]],PARAMETER[\"X-axis rotation\",0,ID[\"EPSG\",8608]],PARAMETER[\"Y-axis rotation\",0,ID[\"EPSG\",8609]],PARAMETER[\"Z-axis rotation\",0,ID[\"EPSG\",8610]],PARAMETER[\"Scale difference\",1,ID[\"EPSG\",8611]]]],VERTCRS[\"NAVD88 height (ftUS)\",VDATUM[\"North American Vertical Datum 1988\"],CS[vertical,1],AXIS[\"up\",up,LENGTHUNIT[\"US survey foot\",0.304800609601219]],ID[\"EPSG\",6360]]]",
+        "pc:schemas": [
+          {
+            "name": "X",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Y",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Z",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Intensity",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "ReturnNumber",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "NumberOfReturns",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanDirectionFlag",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "EdgeOfFlightLine",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Classification",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Synthetic",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "KeyPoint",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Withheld",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Overlap",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanAngleRank",
+            "size": 4,
+            "type": "floating"
+          },
+          {
+            "name": "UserData",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "PointSourceId",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "GpsTime",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "ScanChannel",
+            "size": 1,
+            "type": "unsigned"
+          }
+        ],
+        "pc:encoding": "laz"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/pointcloud/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+      ],
+      "stac_version": "1.1.0"
+    },
+    {
+      "id": "N167E138_2024_Season1_3IN_cog.tif",
+      "bbox": [
+        -87.31251537868395,
+        36.99339950093657,
+        -87.29511158494174,
+        37.007358465392414
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase3"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase3"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase3/items/N167E138_2024_Season1_3IN_cog.tif"
+        }
+      ],
+      "assets": {
+        "data": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase3/KY_KYAPED_2024_Season1_3IN/N167E138_2024_Season1_3IN_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "eo:bands": [
+            {
+              "name": "b1",
+              "description": "red"
+            },
+            {
+              "name": "b2",
+              "description": "green"
+            },
+            {
+              "name": "b3",
+              "description": "blue"
+            },
+            {
+              "name": "b4",
+              "description": "infrared"
+            }
+          ],
+          "raster:bands": [
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 253.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  4820,
+                  17398,
+                  70088,
+                  252370,
+                  401418,
+                  275067,
+                  26789,
+                  458,
+                  87,
+                  81
+                ]
+              },
+              "statistics": {
+                "mean": 110.66840267181396,
+                "stddev": 25.458816837060724,
+                "maximum": 253,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 19.0,
+                "count": 11,
+                "buckets": [
+                  2991,
+                  24821,
+                  123669,
+                  363647,
+                  384030,
+                  145763,
+                  3256,
+                  250,
+                  71,
+                  78
+                ]
+              },
+              "statistics": {
+                "mean": 112.72435092926025,
+                "stddev": 21.845227753218396,
+                "maximum": 255,
+                "minimum": 19,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 34.0,
+                "count": 11,
+                "buckets": [
+                  11917,
+                  104961,
+                  419397,
+                  440769,
+                  67870,
+                  2954,
+                  512,
+                  91,
+                  38,
+                  67
+                ]
+              },
+              "statistics": {
+                "mean": 99.1338882446289,
+                "stddev": 16.774907997935347,
+                "maximum": 255,
+                "minimum": 34,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 250.0,
+                "min": 27.0,
+                "count": 11,
+                "buckets": [
+                  1800,
+                  3460,
+                  7151,
+                  26263,
+                  114410,
+                  314208,
+                  332547,
+                  239068,
+                  9595,
+                  74
+                ]
+              },
+              "statistics": {
+                "mean": 162.9563798904419,
+                "stddev": 24.72225020442634,
+                "maximum": 250,
+                "minimum": 27,
+                "valid_percent": 9.5367431640625e-05
+              }
+            }
+          ]
+        },
+        "metadata": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase3/KY_KYAPED_2024_Season1_3IN/N167E138_2024_Season1_3IN_cog.tfw",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "world file"
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/orthos-phase3/N167E138_2024_Season1_3IN_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "thumbnail"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.31222875411133,
+              36.99339950093657
+            ],
+            [
+              -87.29511158494174,
+              36.9936281122221
+            ],
+            [
+              -87.29539507015498,
+              37.007358465392414
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.31222875411133,
+              36.99339950093657
+            ]
+          ]
+        ]
+      },
+      "collection": "orthos-phase3",
+      "properties": {
+        "datetime": "2024-02-01T00:00:00Z",
+        "eo:bands": [
+          {
+            "name": "b1",
+            "description": "red"
+          },
+          {
+            "name": "b2",
+            "description": "green"
+          },
+          {
+            "name": "b3",
+            "description": "blue"
+          },
+          {
+            "name": "b4",
+            "description": "infrared"
+          }
+        ],
+        "proj:bbox": [
+          4465000.0,
+          3525000.0,
+          4470000.0,
+          3530000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          20000,
+          20000
+        ],
+        "end_datetime": "2024-04-01T00:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4465000.0,
+                3525000.0
+              ],
+              [
+                4470000.0,
+                3525000.0
+              ],
+              [
+                4470000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3525000.0
+              ]
+            ]
+          ]
+        },
+        "proj:projjson": {
+          "id": {
+            "code": 3089,
+            "authority": "EPSG"
+          },
+          "name": "NAD83 / Kentucky Single Zone (ftUS)",
+          "type": "ProjectedCRS",
+          "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+          "base_crs": {
+            "id": {
+              "code": 4269,
+              "authority": "EPSG"
+            },
+            "name": "NAD83",
+            "datum": {
+              "name": "North American Datum 1983",
+              "type": "GeodeticReferenceFrame",
+              "ellipsoid": {
+                "name": "GRS 1980",
+                "semi_major_axis": 6378137,
+                "inverse_flattening": 298.257222101
+              }
+            },
+            "coordinate_system": {
+              "axis": [
+                {
+                  "name": "Geodetic latitude",
+                  "unit": "degree",
+                  "direction": "north",
+                  "abbreviation": "Lat"
+                },
+                {
+                  "name": "Geodetic longitude",
+                  "unit": "degree",
+                  "direction": "east",
+                  "abbreviation": "Lon"
+                }
+              ],
+              "subtype": "ellipsoidal"
+            }
+          },
+          "conversion": {
+            "name": "unnamed",
+            "method": {
+              "id": {
+                "code": 9802,
+                "authority": "EPSG"
+              },
+              "name": "Lambert Conic Conformal (2SP)"
+            },
+            "parameters": [
+              {
+                "id": {
+                  "code": 8821,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of false origin",
+                "unit": "degree",
+                "value": 36.3333333333333
+              },
+              {
+                "id": {
+                  "code": 8822,
+                  "authority": "EPSG"
+                },
+                "name": "Longitude of false origin",
+                "unit": "degree",
+                "value": -85.75
+              },
+              {
+                "id": {
+                  "code": 8823,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 1st standard parallel",
+                "unit": "degree",
+                "value": 37.0833333333333
+              },
+              {
+                "id": {
+                  "code": 8824,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 2nd standard parallel",
+                "unit": "degree",
+                "value": 38.6666666666667
+              },
+              {
+                "id": {
+                  "code": 8826,
+                  "authority": "EPSG"
+                },
+                "name": "Easting at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 4921250
+              },
+              {
+                "id": {
+                  "code": 8827,
+                  "authority": "EPSG"
+                },
+                "name": "Northing at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 3280833.333
+              }
+            ]
+          },
+          "coordinate_system": {
+            "axis": [
+              {
+                "name": "Easting",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "east",
+                "abbreviation": ""
+              },
+              {
+                "name": "Northing",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "north",
+                "abbreviation": ""
+              }
+            ],
+            "subtype": "Cartesian"
+          }
+        },
+        "proj:transform": [
+          0.25,
+          0.0,
+          4465000.0,
+          0.0,
+          -0.25,
+          3530000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2024-02-01T00:00:00Z"
+      },
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json"
+      ]
+    },
+    {
+      "id": "N167E137_2024_Season1_3IN_cog.tif",
+      "bbox": [
+        -87.32963558202854,
+        36.99316837123334,
+        -87.31222875411133,
+        37.007129811867806
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase3"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase3"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase3/items/N167E137_2024_Season1_3IN_cog.tif"
+        }
+      ],
+      "assets": {
+        "data": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase3/KY_KYAPED_2024_Season1_3IN/N167E137_2024_Season1_3IN_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "eo:bands": [
+            {
+              "name": "b1",
+              "description": "red"
+            },
+            {
+              "name": "b2",
+              "description": "green"
+            },
+            {
+              "name": "b3",
+              "description": "blue"
+            },
+            {
+              "name": "b4",
+              "description": "infrared"
+            }
+          ],
+          "raster:bands": [
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  1573,
+                  4620,
+                  30136,
+                  137364,
+                  304336,
+                  389842,
+                  178971,
+                  1317,
+                  331,
+                  86
+                ]
+              },
+              "statistics": {
+                "mean": 127.32533836364746,
+                "stddev": 25.40700578529555,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 26.0,
+                "count": 11,
+                "buckets": [
+                  1802,
+                  11557,
+                  77807,
+                  229661,
+                  369724,
+                  348657,
+                  8305,
+                  638,
+                  321,
+                  104
+                ]
+              },
+              "statistics": {
+                "mean": 127.2909345626831,
+                "stddev": 21.979154604727746,
+                "maximum": 255,
+                "minimum": 26,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 38.0,
+                "count": 11,
+                "buckets": [
+                  4110,
+                  59975,
+                  302374,
+                  380342,
+                  289903,
+                  9634,
+                  1554,
+                  383,
+                  257,
+                  44
+                ]
+              },
+              "statistics": {
+                "mean": 111.13529586791992,
+                "stddev": 18.727136630244505,
+                "maximum": 255,
+                "minimum": 38,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 251.0,
+                "min": 30.0,
+                "count": 11,
+                "buckets": [
+                  737,
+                  2238,
+                  4096,
+                  14611,
+                  64169,
+                  168959,
+                  536023,
+                  255220,
+                  2455,
+                  68
+                ]
+              },
+              "statistics": {
+                "mean": 171.6577501296997,
+                "stddev": 20.237611303036257,
+                "maximum": 251,
+                "minimum": 30,
+                "valid_percent": 9.5367431640625e-05
+              }
+            }
+          ]
+        },
+        "metadata": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase3/KY_KYAPED_2024_Season1_3IN/N167E137_2024_Season1_3IN_cog.tfw",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "world file"
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/orthos-phase3/N167E137_2024_Season1_3IN_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "thumbnail"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.32934581815441,
+              36.99316837123334
+            ],
+            [
+              -87.31222875411133,
+              36.99339950093657
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.32963558202854,
+              37.006898639460225
+            ],
+            [
+              -87.32934581815441,
+              36.99316837123334
+            ]
+          ]
+        ]
+      },
+      "collection": "orthos-phase3",
+      "properties": {
+        "datetime": "2024-02-01T00:00:00Z",
+        "eo:bands": [
+          {
+            "name": "b1",
+            "description": "red"
+          },
+          {
+            "name": "b2",
+            "description": "green"
+          },
+          {
+            "name": "b3",
+            "description": "blue"
+          },
+          {
+            "name": "b4",
+            "description": "infrared"
+          }
+        ],
+        "proj:bbox": [
+          4460000.0,
+          3525000.0,
+          4465000.0,
+          3530000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          20000,
+          20000
+        ],
+        "end_datetime": "2024-04-01T00:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4460000.0,
+                3525000.0
+              ],
+              [
+                4465000.0,
+                3525000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4460000.0,
+                3530000.0
+              ],
+              [
+                4460000.0,
+                3525000.0
+              ]
+            ]
+          ]
+        },
+        "proj:projjson": {
+          "id": {
+            "code": 3089,
+            "authority": "EPSG"
+          },
+          "name": "NAD83 / Kentucky Single Zone (ftUS)",
+          "type": "ProjectedCRS",
+          "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+          "base_crs": {
+            "id": {
+              "code": 4269,
+              "authority": "EPSG"
+            },
+            "name": "NAD83",
+            "datum": {
+              "name": "North American Datum 1983",
+              "type": "GeodeticReferenceFrame",
+              "ellipsoid": {
+                "name": "GRS 1980",
+                "semi_major_axis": 6378137,
+                "inverse_flattening": 298.257222101
+              }
+            },
+            "coordinate_system": {
+              "axis": [
+                {
+                  "name": "Geodetic latitude",
+                  "unit": "degree",
+                  "direction": "north",
+                  "abbreviation": "Lat"
+                },
+                {
+                  "name": "Geodetic longitude",
+                  "unit": "degree",
+                  "direction": "east",
+                  "abbreviation": "Lon"
+                }
+              ],
+              "subtype": "ellipsoidal"
+            }
+          },
+          "conversion": {
+            "name": "unnamed",
+            "method": {
+              "id": {
+                "code": 9802,
+                "authority": "EPSG"
+              },
+              "name": "Lambert Conic Conformal (2SP)"
+            },
+            "parameters": [
+              {
+                "id": {
+                  "code": 8821,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of false origin",
+                "unit": "degree",
+                "value": 36.3333333333333
+              },
+              {
+                "id": {
+                  "code": 8822,
+                  "authority": "EPSG"
+                },
+                "name": "Longitude of false origin",
+                "unit": "degree",
+                "value": -85.75
+              },
+              {
+                "id": {
+                  "code": 8823,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 1st standard parallel",
+                "unit": "degree",
+                "value": 37.0833333333333
+              },
+              {
+                "id": {
+                  "code": 8824,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 2nd standard parallel",
+                "unit": "degree",
+                "value": 38.6666666666667
+              },
+              {
+                "id": {
+                  "code": 8826,
+                  "authority": "EPSG"
+                },
+                "name": "Easting at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 4921250
+              },
+              {
+                "id": {
+                  "code": 8827,
+                  "authority": "EPSG"
+                },
+                "name": "Northing at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 3280833.333
+              }
+            ]
+          },
+          "coordinate_system": {
+            "axis": [
+              {
+                "name": "Easting",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "east",
+                "abbreviation": ""
+              },
+              {
+                "name": "Northing",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "north",
+                "abbreviation": ""
+              }
+            ],
+            "subtype": "Cartesian"
+          }
+        },
+        "proj:transform": [
+          0.25,
+          0.0,
+          4460000.0,
+          0.0,
+          -0.25,
+          3530000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2024-02-01T00:00:00Z"
+      },
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json"
+      ]
+    },
+    {
+      "id": "N166E138_2024_Season1_3IN_cog.tif",
+      "bbox": [
+        -87.31280210844096,
+        37.007129811867806,
+        -87.29539507015498,
+        37.021088835441574
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase3"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase3"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase3/items/N166E138_2024_Season1_3IN_cog.tif"
+        }
+      ],
+      "assets": {
+        "data": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase3/KY_KYAPED_2024_Season1_3IN/N166E138_2024_Season1_3IN_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "eo:bands": [
+            {
+              "name": "b1",
+              "description": "red"
+            },
+            {
+              "name": "b2",
+              "description": "green"
+            },
+            {
+              "name": "b3",
+              "description": "blue"
+            },
+            {
+              "name": "b4",
+              "description": "infrared"
+            }
+          ],
+          "raster:bands": [
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 252.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  5393,
+                  17500,
+                  69071,
+                  215168,
+                  431803,
+                  289606,
+                  18751,
+                  1016,
+                  184,
+                  84
+                ]
+              },
+              "statistics": {
+                "mean": 110.76875400543213,
+                "stddev": 24.81958050348137,
+                "maximum": 252,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 251.0,
+                "min": 23.0,
+                "count": 11,
+                "buckets": [
+                  4667,
+                  28479,
+                  126217,
+                  296991,
+                  462413,
+                  119936,
+                  9100,
+                  529,
+                  151,
+                  93
+                ]
+              },
+              "statistics": {
+                "mean": 114.39113998413086,
+                "stddev": 21.656879230884464,
+                "maximum": 251,
+                "minimum": 23,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 249.0,
+                "min": 37.0,
+                "count": 11,
+                "buckets": [
+                  13361,
+                  110594,
+                  378142,
+                  480864,
+                  54007,
+                  9707,
+                  1551,
+                  161,
+                  141,
+                  48
+                ]
+              },
+              "statistics": {
+                "mean": 99.80661582946777,
+                "stddev": 16.81719065594962,
+                "maximum": 249,
+                "minimum": 37,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 251.0,
+                "min": 22.0,
+                "count": 11,
+                "buckets": [
+                  2462,
+                  5706,
+                  10051,
+                  26037,
+                  90073,
+                  231880,
+                  386162,
+                  292392,
+                  3758,
+                  55
+                ]
+              },
+              "statistics": {
+                "mean": 165.0713872909546,
+                "stddev": 26.310674052264176,
+                "maximum": 251,
+                "minimum": 22,
+                "valid_percent": 9.5367431640625e-05
+              }
+            }
+          ]
+        },
+        "metadata": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase3/KY_KYAPED_2024_Season1_3IN/N166E138_2024_Season1_3IN_cog.tfw",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "world file"
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/orthos-phase3/N166E138_2024_Season1_3IN_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "thumbnail"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.29539507015498,
+              37.007358465392414
+            ],
+            [
+              -87.29567865940118,
+              37.021088835441574
+            ],
+            [
+              -87.31280210844096,
+              37.020860139675385
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ]
+          ]
+        ]
+      },
+      "collection": "orthos-phase3",
+      "properties": {
+        "datetime": "2024-02-01T00:00:00Z",
+        "eo:bands": [
+          {
+            "name": "b1",
+            "description": "red"
+          },
+          {
+            "name": "b2",
+            "description": "green"
+          },
+          {
+            "name": "b3",
+            "description": "blue"
+          },
+          {
+            "name": "b4",
+            "description": "infrared"
+          }
+        ],
+        "proj:bbox": [
+          4465000.0,
+          3530000.0,
+          4470000.0,
+          3535000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          20000,
+          20000
+        ],
+        "end_datetime": "2024-04-01T00:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4470000.0,
+                3530000.0
+              ],
+              [
+                4470000.0,
+                3535000.0
+              ],
+              [
+                4465000.0,
+                3535000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ]
+            ]
+          ]
+        },
+        "proj:projjson": {
+          "id": {
+            "code": 3089,
+            "authority": "EPSG"
+          },
+          "name": "NAD83 / Kentucky Single Zone (ftUS)",
+          "type": "ProjectedCRS",
+          "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+          "base_crs": {
+            "id": {
+              "code": 4269,
+              "authority": "EPSG"
+            },
+            "name": "NAD83",
+            "datum": {
+              "name": "North American Datum 1983",
+              "type": "GeodeticReferenceFrame",
+              "ellipsoid": {
+                "name": "GRS 1980",
+                "semi_major_axis": 6378137,
+                "inverse_flattening": 298.257222101
+              }
+            },
+            "coordinate_system": {
+              "axis": [
+                {
+                  "name": "Geodetic latitude",
+                  "unit": "degree",
+                  "direction": "north",
+                  "abbreviation": "Lat"
+                },
+                {
+                  "name": "Geodetic longitude",
+                  "unit": "degree",
+                  "direction": "east",
+                  "abbreviation": "Lon"
+                }
+              ],
+              "subtype": "ellipsoidal"
+            }
+          },
+          "conversion": {
+            "name": "unnamed",
+            "method": {
+              "id": {
+                "code": 9802,
+                "authority": "EPSG"
+              },
+              "name": "Lambert Conic Conformal (2SP)"
+            },
+            "parameters": [
+              {
+                "id": {
+                  "code": 8821,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of false origin",
+                "unit": "degree",
+                "value": 36.3333333333333
+              },
+              {
+                "id": {
+                  "code": 8822,
+                  "authority": "EPSG"
+                },
+                "name": "Longitude of false origin",
+                "unit": "degree",
+                "value": -85.75
+              },
+              {
+                "id": {
+                  "code": 8823,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 1st standard parallel",
+                "unit": "degree",
+                "value": 37.0833333333333
+              },
+              {
+                "id": {
+                  "code": 8824,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 2nd standard parallel",
+                "unit": "degree",
+                "value": 38.6666666666667
+              },
+              {
+                "id": {
+                  "code": 8826,
+                  "authority": "EPSG"
+                },
+                "name": "Easting at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 4921250
+              },
+              {
+                "id": {
+                  "code": 8827,
+                  "authority": "EPSG"
+                },
+                "name": "Northing at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 3280833.333
+              }
+            ]
+          },
+          "coordinate_system": {
+            "axis": [
+              {
+                "name": "Easting",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "east",
+                "abbreviation": ""
+              },
+              {
+                "name": "Northing",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "north",
+                "abbreviation": ""
+              }
+            ],
+            "subtype": "Cartesian"
+          }
+        },
+        "proj:transform": [
+          0.25,
+          0.0,
+          4465000.0,
+          0.0,
+          -0.25,
+          3535000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2024-02-01T00:00:00Z"
+      },
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json"
+      ]
+    },
+    {
+      "id": "N166E137_2024_Season1_3IN_cog.tif",
+      "bbox": [
+        -87.32992545223844,
+        37.006898639460225,
+        -87.31251537868395,
+        37.020860139675385
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase3"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase3"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase3/items/N166E137_2024_Season1_3IN_cog.tif"
+        }
+      ],
+      "assets": {
+        "data": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase3/KY_KYAPED_2024_Season1_3IN/N166E137_2024_Season1_3IN_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "eo:bands": [
+            {
+              "name": "b1",
+              "description": "red"
+            },
+            {
+              "name": "b2",
+              "description": "green"
+            },
+            {
+              "name": "b3",
+              "description": "blue"
+            },
+            {
+              "name": "b4",
+              "description": "infrared"
+            }
+          ],
+          "raster:bands": [
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 237.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  2963,
+                  10954,
+                  38058,
+                  167406,
+                  302834,
+                  446795,
+                  75443,
+                  3585,
+                  442,
+                  96
+                ]
+              },
+              "statistics": {
+                "mean": 113.99065113067627,
+                "stddev": 24.16627338610607,
+                "maximum": 237,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 240.0,
+                "min": 20.0,
+                "count": 11,
+                "buckets": [
+                  1573,
+                  14359,
+                  66211,
+                  238854,
+                  442102,
+                  274606,
+                  7836,
+                  2591,
+                  350,
+                  94
+                ]
+              },
+              "statistics": {
+                "mean": 115.97377490997314,
+                "stddev": 20.24789878955174,
+                "maximum": 240,
+                "minimum": 20,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 237.0,
+                "min": 35.0,
+                "count": 11,
+                "buckets": [
+                  6332,
+                  60336,
+                  261908,
+                  539831,
+                  171747,
+                  4723,
+                  2891,
+                  580,
+                  158,
+                  70
+                ]
+              },
+              "statistics": {
+                "mean": 101.3506669998169,
+                "stddev": 16.369828736764436,
+                "maximum": 237,
+                "minimum": 35,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 236.0,
+                "min": 14.0,
+                "count": 11,
+                "buckets": [
+                  8190,
+                  48628,
+                  6360,
+                  9613,
+                  30728,
+                  123436,
+                  346073,
+                  424927,
+                  50297,
+                  324
+                ]
+              },
+              "statistics": {
+                "mean": 158.40661334991455,
+                "stddev": 35.246927023233795,
+                "maximum": 236,
+                "minimum": 14,
+                "valid_percent": 9.5367431640625e-05
+              }
+            }
+          ]
+        },
+        "metadata": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase3/KY_KYAPED_2024_Season1_3IN/N166E137_2024_Season1_3IN_cog.tfw",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "world file"
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/orthos-phase3/N166E137_2024_Season1_3IN_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "thumbnail"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.32963558202854,
+              37.006898639460225
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.31280210844096,
+              37.020860139675385
+            ],
+            [
+              -87.32992545223844,
+              37.02062892456092
+            ],
+            [
+              -87.32963558202854,
+              37.006898639460225
+            ]
+          ]
+        ]
+      },
+      "collection": "orthos-phase3",
+      "properties": {
+        "datetime": "2024-02-01T00:00:00Z",
+        "eo:bands": [
+          {
+            "name": "b1",
+            "description": "red"
+          },
+          {
+            "name": "b2",
+            "description": "green"
+          },
+          {
+            "name": "b3",
+            "description": "blue"
+          },
+          {
+            "name": "b4",
+            "description": "infrared"
+          }
+        ],
+        "proj:bbox": [
+          4460000.0,
+          3530000.0,
+          4465000.0,
+          3535000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          20000,
+          20000
+        ],
+        "end_datetime": "2024-04-01T00:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4460000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3535000.0
+              ],
+              [
+                4460000.0,
+                3535000.0
+              ],
+              [
+                4460000.0,
+                3530000.0
+              ]
+            ]
+          ]
+        },
+        "proj:projjson": {
+          "id": {
+            "code": 3089,
+            "authority": "EPSG"
+          },
+          "name": "NAD83 / Kentucky Single Zone (ftUS)",
+          "type": "ProjectedCRS",
+          "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+          "base_crs": {
+            "id": {
+              "code": 4269,
+              "authority": "EPSG"
+            },
+            "name": "NAD83",
+            "datum": {
+              "name": "North American Datum 1983",
+              "type": "GeodeticReferenceFrame",
+              "ellipsoid": {
+                "name": "GRS 1980",
+                "semi_major_axis": 6378137,
+                "inverse_flattening": 298.257222101
+              }
+            },
+            "coordinate_system": {
+              "axis": [
+                {
+                  "name": "Geodetic latitude",
+                  "unit": "degree",
+                  "direction": "north",
+                  "abbreviation": "Lat"
+                },
+                {
+                  "name": "Geodetic longitude",
+                  "unit": "degree",
+                  "direction": "east",
+                  "abbreviation": "Lon"
+                }
+              ],
+              "subtype": "ellipsoidal"
+            }
+          },
+          "conversion": {
+            "name": "unnamed",
+            "method": {
+              "id": {
+                "code": 9802,
+                "authority": "EPSG"
+              },
+              "name": "Lambert Conic Conformal (2SP)"
+            },
+            "parameters": [
+              {
+                "id": {
+                  "code": 8821,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of false origin",
+                "unit": "degree",
+                "value": 36.3333333333333
+              },
+              {
+                "id": {
+                  "code": 8822,
+                  "authority": "EPSG"
+                },
+                "name": "Longitude of false origin",
+                "unit": "degree",
+                "value": -85.75
+              },
+              {
+                "id": {
+                  "code": 8823,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 1st standard parallel",
+                "unit": "degree",
+                "value": 37.0833333333333
+              },
+              {
+                "id": {
+                  "code": 8824,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 2nd standard parallel",
+                "unit": "degree",
+                "value": 38.6666666666667
+              },
+              {
+                "id": {
+                  "code": 8826,
+                  "authority": "EPSG"
+                },
+                "name": "Easting at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 4921250
+              },
+              {
+                "id": {
+                  "code": 8827,
+                  "authority": "EPSG"
+                },
+                "name": "Northing at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 3280833.333
+              }
+            ]
+          },
+          "coordinate_system": {
+            "axis": [
+              {
+                "name": "Easting",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "east",
+                "abbreviation": ""
+              },
+              {
+                "name": "Northing",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "north",
+                "abbreviation": ""
+              }
+            ],
+            "subtype": "Cartesian"
+          }
+        },
+        "proj:transform": [
+          0.25,
+          0.0,
+          4460000.0,
+          0.0,
+          -0.25,
+          3535000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2024-02-01T00:00:00Z"
+      },
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json"
+      ]
+    },
+    {
+      "id": "N167E138_2022_6IN_cog.tif",
+      "bbox": [
+        -87.31251537868395,
+        36.99339950093657,
+        -87.29511158494174,
+        37.007358465392414
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase2/items/N167E138_2022_6IN_cog.tif"
+        }
+      ],
+      "assets": {
+        "data": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase2/KY_KYAPED_2022_6IN/N167E138_2022_6IN_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "eo:bands": [
+            {
+              "name": "b1",
+              "description": "red"
+            },
+            {
+              "name": "b2",
+              "description": "green"
+            },
+            {
+              "name": "b3",
+              "description": "blue"
+            },
+            {
+              "name": "b4",
+              "description": "infrared"
+            }
+          ],
+          "raster:bands": [
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  54812,
+                  215422,
+                  319973,
+                  199290,
+                  220883,
+                  36824,
+                  1083,
+                  152,
+                  73,
+                  64
+                ]
+              },
+              "statistics": {
+                "mean": 74.01429462432861,
+                "stddev": 31.767957891433255,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  32413,
+                  178506,
+                  341588,
+                  197558,
+                  228659,
+                  66659,
+                  2710,
+                  238,
+                  129,
+                  116
+                ]
+              },
+              "statistics": {
+                "mean": 78.68177795410156,
+                "stddev": 31.778407201981253,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 1.0,
+                "count": 11,
+                "buckets": [
+                  25092,
+                  223703,
+                  429664,
+                  270965,
+                  93163,
+                  5170,
+                  514,
+                  105,
+                  87,
+                  113
+                ]
+              },
+              "statistics": {
+                "mean": 69.32811832427979,
+                "stddev": 23.71010631317233,
+                "maximum": 255,
+                "minimum": 1,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  9177,
+                  49316,
+                  232422,
+                  271601,
+                  226085,
+                  240475,
+                  19299,
+                  118,
+                  43,
+                  40
+                ]
+              },
+              "statistics": {
+                "mean": 98.94298362731934,
+                "stddev": 31.884997654495628,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            }
+          ]
+        },
+        "metadata": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase2/KY_KYAPED_2022_6IN/N167E138_2022_6IN_cog.tfw",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "world file"
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/orthos-phase2/N167E138_2022_6IN_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "thumbnail"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.31222875411133,
+              36.99339950093657
+            ],
+            [
+              -87.29511158494174,
+              36.9936281122221
+            ],
+            [
+              -87.29539507015498,
+              37.007358465392414
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.31222875411133,
+              36.99339950093657
+            ]
+          ]
+        ]
+      },
+      "collection": "orthos-phase2",
+      "properties": {
+        "datetime": "2022-02-01T00:00:00Z",
+        "eo:bands": [
+          {
+            "name": "b1",
+            "description": "red"
+          },
+          {
+            "name": "b2",
+            "description": "green"
+          },
+          {
+            "name": "b3",
+            "description": "blue"
+          },
+          {
+            "name": "b4",
+            "description": "infrared"
+          }
+        ],
+        "proj:bbox": [
+          4465000.0,
+          3525000.0,
+          4470000.0,
+          3530000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          10000,
+          10000
+        ],
+        "end_datetime": "2022-03-20T00:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4465000.0,
+                3525000.0
+              ],
+              [
+                4470000.0,
+                3525000.0
+              ],
+              [
+                4470000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3525000.0
+              ]
+            ]
+          ]
+        },
+        "proj:projjson": {
+          "id": {
+            "code": 3089,
+            "authority": "EPSG"
+          },
+          "name": "NAD83 / Kentucky Single Zone (ftUS)",
+          "type": "ProjectedCRS",
+          "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+          "base_crs": {
+            "id": {
+              "code": 4269,
+              "authority": "EPSG"
+            },
+            "name": "NAD83",
+            "datum": {
+              "name": "North American Datum 1983",
+              "type": "GeodeticReferenceFrame",
+              "ellipsoid": {
+                "name": "GRS 1980",
+                "semi_major_axis": 6378137,
+                "inverse_flattening": 298.257222101
+              }
+            },
+            "coordinate_system": {
+              "axis": [
+                {
+                  "name": "Geodetic latitude",
+                  "unit": "degree",
+                  "direction": "north",
+                  "abbreviation": "Lat"
+                },
+                {
+                  "name": "Geodetic longitude",
+                  "unit": "degree",
+                  "direction": "east",
+                  "abbreviation": "Lon"
+                }
+              ],
+              "subtype": "ellipsoidal"
+            }
+          },
+          "conversion": {
+            "name": "unnamed",
+            "method": {
+              "id": {
+                "code": 9802,
+                "authority": "EPSG"
+              },
+              "name": "Lambert Conic Conformal (2SP)"
+            },
+            "parameters": [
+              {
+                "id": {
+                  "code": 8821,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of false origin",
+                "unit": "degree",
+                "value": 36.3333333333333
+              },
+              {
+                "id": {
+                  "code": 8822,
+                  "authority": "EPSG"
+                },
+                "name": "Longitude of false origin",
+                "unit": "degree",
+                "value": -85.75
+              },
+              {
+                "id": {
+                  "code": 8823,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 1st standard parallel",
+                "unit": "degree",
+                "value": 37.0833333333333
+              },
+              {
+                "id": {
+                  "code": 8824,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 2nd standard parallel",
+                "unit": "degree",
+                "value": 38.6666666666667
+              },
+              {
+                "id": {
+                  "code": 8826,
+                  "authority": "EPSG"
+                },
+                "name": "Easting at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 4921250
+              },
+              {
+                "id": {
+                  "code": 8827,
+                  "authority": "EPSG"
+                },
+                "name": "Northing at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 3280833.333
+              }
+            ]
+          },
+          "coordinate_system": {
+            "axis": [
+              {
+                "name": "Easting",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "east",
+                "abbreviation": ""
+              },
+              {
+                "name": "Northing",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "north",
+                "abbreviation": ""
+              }
+            ],
+            "subtype": "Cartesian"
+          }
+        },
+        "proj:transform": [
+          0.5,
+          0.0,
+          4465000.0,
+          0.0,
+          -0.5,
+          3530000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2022-02-01T00:00:00Z"
+      },
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json"
+      ]
+    },
+    {
+      "id": "N167E137_2022_6IN_cog.tif",
+      "bbox": [
+        -87.32963558202854,
+        36.99316837123334,
+        -87.31222875411133,
+        37.007129811867806
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase2/items/N167E137_2022_6IN_cog.tif"
+        }
+      ],
+      "assets": {
+        "data": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase2/KY_KYAPED_2022_6IN/N167E137_2022_6IN_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "eo:bands": [
+            {
+              "name": "b1",
+              "description": "red"
+            },
+            {
+              "name": "b2",
+              "description": "green"
+            },
+            {
+              "name": "b3",
+              "description": "blue"
+            },
+            {
+              "name": "b4",
+              "description": "infrared"
+            }
+          ],
+          "raster:bands": [
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  13428,
+                  91745,
+                  202606,
+                  244726,
+                  279843,
+                  205660,
+                  9296,
+                  900,
+                  286,
+                  86
+                ]
+              },
+              "statistics": {
+                "mean": 96.10348892211914,
+                "stddev": 32.60118592855217,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  7966,
+                  70316,
+                  189686,
+                  219936,
+                  276397,
+                  259164,
+                  22990,
+                  1123,
+                  702,
+                  296
+                ]
+              },
+              "statistics": {
+                "mean": 101.45553207397461,
+                "stddev": 33.06153941137523,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  2442,
+                  77445,
+                  299343,
+                  304741,
+                  303548,
+                  57545,
+                  2077,
+                  803,
+                  388,
+                  244
+                ]
+              },
+              "statistics": {
+                "mean": 88.54678058624268,
+                "stddev": 26.8319365164444,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  3483,
+                  20950,
+                  108602,
+                  161147,
+                  274089,
+                  456034,
+                  23802,
+                  317,
+                  144,
+                  8
+                ]
+              },
+              "statistics": {
+                "mean": 115.65003776550293,
+                "stddev": 28.447200741324085,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            }
+          ]
+        },
+        "metadata": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase2/KY_KYAPED_2022_6IN/N167E137_2022_6IN_cog.tfw",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "world file"
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/orthos-phase2/N167E137_2022_6IN_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "thumbnail"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.32934581815441,
+              36.99316837123334
+            ],
+            [
+              -87.31222875411133,
+              36.99339950093657
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.32963558202854,
+              37.006898639460225
+            ],
+            [
+              -87.32934581815441,
+              36.99316837123334
+            ]
+          ]
+        ]
+      },
+      "collection": "orthos-phase2",
+      "properties": {
+        "datetime": "2022-02-01T00:00:00Z",
+        "eo:bands": [
+          {
+            "name": "b1",
+            "description": "red"
+          },
+          {
+            "name": "b2",
+            "description": "green"
+          },
+          {
+            "name": "b3",
+            "description": "blue"
+          },
+          {
+            "name": "b4",
+            "description": "infrared"
+          }
+        ],
+        "proj:bbox": [
+          4460000.0,
+          3525000.0,
+          4465000.0,
+          3530000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          10000,
+          10000
+        ],
+        "end_datetime": "2022-03-20T00:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4460000.0,
+                3525000.0
+              ],
+              [
+                4465000.0,
+                3525000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4460000.0,
+                3530000.0
+              ],
+              [
+                4460000.0,
+                3525000.0
+              ]
+            ]
+          ]
+        },
+        "proj:projjson": {
+          "id": {
+            "code": 3089,
+            "authority": "EPSG"
+          },
+          "name": "NAD83 / Kentucky Single Zone (ftUS)",
+          "type": "ProjectedCRS",
+          "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+          "base_crs": {
+            "id": {
+              "code": 4269,
+              "authority": "EPSG"
+            },
+            "name": "NAD83",
+            "datum": {
+              "name": "North American Datum 1983",
+              "type": "GeodeticReferenceFrame",
+              "ellipsoid": {
+                "name": "GRS 1980",
+                "semi_major_axis": 6378137,
+                "inverse_flattening": 298.257222101
+              }
+            },
+            "coordinate_system": {
+              "axis": [
+                {
+                  "name": "Geodetic latitude",
+                  "unit": "degree",
+                  "direction": "north",
+                  "abbreviation": "Lat"
+                },
+                {
+                  "name": "Geodetic longitude",
+                  "unit": "degree",
+                  "direction": "east",
+                  "abbreviation": "Lon"
+                }
+              ],
+              "subtype": "ellipsoidal"
+            }
+          },
+          "conversion": {
+            "name": "unnamed",
+            "method": {
+              "id": {
+                "code": 9802,
+                "authority": "EPSG"
+              },
+              "name": "Lambert Conic Conformal (2SP)"
+            },
+            "parameters": [
+              {
+                "id": {
+                  "code": 8821,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of false origin",
+                "unit": "degree",
+                "value": 36.3333333333333
+              },
+              {
+                "id": {
+                  "code": 8822,
+                  "authority": "EPSG"
+                },
+                "name": "Longitude of false origin",
+                "unit": "degree",
+                "value": -85.75
+              },
+              {
+                "id": {
+                  "code": 8823,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 1st standard parallel",
+                "unit": "degree",
+                "value": 37.0833333333333
+              },
+              {
+                "id": {
+                  "code": 8824,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 2nd standard parallel",
+                "unit": "degree",
+                "value": 38.6666666666667
+              },
+              {
+                "id": {
+                  "code": 8826,
+                  "authority": "EPSG"
+                },
+                "name": "Easting at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 4921250
+              },
+              {
+                "id": {
+                  "code": 8827,
+                  "authority": "EPSG"
+                },
+                "name": "Northing at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 3280833.333
+              }
+            ]
+          },
+          "coordinate_system": {
+            "axis": [
+              {
+                "name": "Easting",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "east",
+                "abbreviation": ""
+              },
+              {
+                "name": "Northing",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "north",
+                "abbreviation": ""
+              }
+            ],
+            "subtype": "Cartesian"
+          }
+        },
+        "proj:transform": [
+          0.5,
+          0.0,
+          4460000.0,
+          0.0,
+          -0.5,
+          3530000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2022-02-01T00:00:00Z"
+      },
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json"
+      ]
+    },
+    {
+      "id": "N166E138_2022_6IN_cog.tif",
+      "bbox": [
+        -87.31280210844096,
+        37.007129811867806,
+        -87.29539507015498,
+        37.021088835441574
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase2/items/N166E138_2022_6IN_cog.tif"
+        }
+      ],
+      "assets": {
+        "data": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase2/KY_KYAPED_2022_6IN/N166E138_2022_6IN_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "eo:bands": [
+            {
+              "name": "b1",
+              "description": "red"
+            },
+            {
+              "name": "b2",
+              "description": "green"
+            },
+            {
+              "name": "b3",
+              "description": "blue"
+            },
+            {
+              "name": "b4",
+              "description": "infrared"
+            }
+          ],
+          "raster:bands": [
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  47150,
+                  197881,
+                  251479,
+                  263027,
+                  222464,
+                  64602,
+                  1608,
+                  163,
+                  107,
+                  95
+                ]
+              },
+              "statistics": {
+                "mean": 78.53661346435547,
+                "stddev": 32.686304575078296,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  30520,
+                  162587,
+                  256707,
+                  249802,
+                  257651,
+                  86264,
+                  4511,
+                  226,
+                  156,
+                  152
+                ]
+              },
+              "statistics": {
+                "mean": 83.4711685180664,
+                "stddev": 32.55926454203523,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  16270,
+                  206020,
+                  380781,
+                  312893,
+                  121550,
+                  9698,
+                  964,
+                  167,
+                  119,
+                  114
+                ]
+              },
+              "statistics": {
+                "mean": 71.96898078918457,
+                "stddev": 24.45835616869912,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  17391,
+                  53420,
+                  181528,
+                  200193,
+                  265284,
+                  313145,
+                  17299,
+                  158,
+                  116,
+                  42
+                ]
+              },
+              "statistics": {
+                "mean": 103.79060649871826,
+                "stddev": 33.44041024516379,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            }
+          ]
+        },
+        "metadata": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase2/KY_KYAPED_2022_6IN/N166E138_2022_6IN_cog.tfw",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "world file"
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/orthos-phase2/N166E138_2022_6IN_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "thumbnail"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.29539507015498,
+              37.007358465392414
+            ],
+            [
+              -87.29567865940118,
+              37.021088835441574
+            ],
+            [
+              -87.31280210844096,
+              37.020860139675385
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ]
+          ]
+        ]
+      },
+      "collection": "orthos-phase2",
+      "properties": {
+        "datetime": "2022-02-01T00:00:00Z",
+        "eo:bands": [
+          {
+            "name": "b1",
+            "description": "red"
+          },
+          {
+            "name": "b2",
+            "description": "green"
+          },
+          {
+            "name": "b3",
+            "description": "blue"
+          },
+          {
+            "name": "b4",
+            "description": "infrared"
+          }
+        ],
+        "proj:bbox": [
+          4465000.0,
+          3530000.0,
+          4470000.0,
+          3535000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          10000,
+          10000
+        ],
+        "end_datetime": "2022-03-20T00:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4470000.0,
+                3530000.0
+              ],
+              [
+                4470000.0,
+                3535000.0
+              ],
+              [
+                4465000.0,
+                3535000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ]
+            ]
+          ]
+        },
+        "proj:projjson": {
+          "id": {
+            "code": 3089,
+            "authority": "EPSG"
+          },
+          "name": "NAD83 / Kentucky Single Zone (ftUS)",
+          "type": "ProjectedCRS",
+          "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+          "base_crs": {
+            "id": {
+              "code": 4269,
+              "authority": "EPSG"
+            },
+            "name": "NAD83",
+            "datum": {
+              "name": "North American Datum 1983",
+              "type": "GeodeticReferenceFrame",
+              "ellipsoid": {
+                "name": "GRS 1980",
+                "semi_major_axis": 6378137,
+                "inverse_flattening": 298.257222101
+              }
+            },
+            "coordinate_system": {
+              "axis": [
+                {
+                  "name": "Geodetic latitude",
+                  "unit": "degree",
+                  "direction": "north",
+                  "abbreviation": "Lat"
+                },
+                {
+                  "name": "Geodetic longitude",
+                  "unit": "degree",
+                  "direction": "east",
+                  "abbreviation": "Lon"
+                }
+              ],
+              "subtype": "ellipsoidal"
+            }
+          },
+          "conversion": {
+            "name": "unnamed",
+            "method": {
+              "id": {
+                "code": 9802,
+                "authority": "EPSG"
+              },
+              "name": "Lambert Conic Conformal (2SP)"
+            },
+            "parameters": [
+              {
+                "id": {
+                  "code": 8821,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of false origin",
+                "unit": "degree",
+                "value": 36.3333333333333
+              },
+              {
+                "id": {
+                  "code": 8822,
+                  "authority": "EPSG"
+                },
+                "name": "Longitude of false origin",
+                "unit": "degree",
+                "value": -85.75
+              },
+              {
+                "id": {
+                  "code": 8823,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 1st standard parallel",
+                "unit": "degree",
+                "value": 37.0833333333333
+              },
+              {
+                "id": {
+                  "code": 8824,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 2nd standard parallel",
+                "unit": "degree",
+                "value": 38.6666666666667
+              },
+              {
+                "id": {
+                  "code": 8826,
+                  "authority": "EPSG"
+                },
+                "name": "Easting at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 4921250
+              },
+              {
+                "id": {
+                  "code": 8827,
+                  "authority": "EPSG"
+                },
+                "name": "Northing at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 3280833.333
+              }
+            ]
+          },
+          "coordinate_system": {
+            "axis": [
+              {
+                "name": "Easting",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "east",
+                "abbreviation": ""
+              },
+              {
+                "name": "Northing",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "north",
+                "abbreviation": ""
+              }
+            ],
+            "subtype": "Cartesian"
+          }
+        },
+        "proj:transform": [
+          0.5,
+          0.0,
+          4465000.0,
+          0.0,
+          -0.5,
+          3535000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2022-02-01T00:00:00Z"
+      },
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json"
+      ]
+    },
+    {
+      "id": "N166E137_2022_6IN_cog.tif",
+      "bbox": [
+        -87.32992545223844,
+        37.006898639460225,
+        -87.31251537868395,
+        37.020860139675385
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/orthos-phase2/items/N166E137_2022_6IN_cog.tif"
+        }
+      ],
+      "assets": {
+        "data": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase2/KY_KYAPED_2022_6IN/N166E137_2022_6IN_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "eo:bands": [
+            {
+              "name": "b1",
+              "description": "red"
+            },
+            {
+              "name": "b2",
+              "description": "green"
+            },
+            {
+              "name": "b3",
+              "description": "blue"
+            },
+            {
+              "name": "b4",
+              "description": "infrared"
+            }
+          ],
+          "raster:bands": [
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 246.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  23159,
+                  119702,
+                  242492,
+                  284238,
+                  281591,
+                  93024,
+                  3996,
+                  302,
+                  57,
+                  15
+                ]
+              },
+              "statistics": {
+                "mean": 84.41810131072998,
+                "stddev": 29.68815195731018,
+                "maximum": 246,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  17063,
+                  106623,
+                  276340,
+                  254155,
+                  298458,
+                  86705,
+                  8766,
+                  292,
+                  137,
+                  37
+                ]
+              },
+              "statistics": {
+                "mean": 88.16127395629883,
+                "stddev": 30.64046002852842,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 255.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  8317,
+                  129696,
+                  396556,
+                  366247,
+                  128922,
+                  17288,
+                  1269,
+                  190,
+                  66,
+                  25
+                ]
+              },
+              "statistics": {
+                "mean": 76.61574649810791,
+                "stddev": 23.329971760858033,
+                "maximum": 255,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            },
+            {
+              "scale": 1.0,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "uint8",
+              "histogram": {
+                "max": 233.0,
+                "min": 0.0,
+                "count": 11,
+                "buckets": [
+                  22963,
+                  49139,
+                  98705,
+                  241571,
+                  229186,
+                  313790,
+                  92259,
+                  899,
+                  46,
+                  18
+                ]
+              },
+              "statistics": {
+                "mean": 101.05973052978516,
+                "stddev": 32.439790662577174,
+                "maximum": 233,
+                "minimum": 0,
+                "valid_percent": 9.5367431640625e-05
+              }
+            }
+          ]
+        },
+        "metadata": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/imagery/orthos/Phase2/KY_KYAPED_2022_6IN/N166E137_2022_6IN_cog.tfw",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "world file"
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/orthos-phase2/N166E137_2022_6IN_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "thumbnail"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.32963558202854,
+              37.006898639460225
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.31280210844096,
+              37.020860139675385
+            ],
+            [
+              -87.32992545223844,
+              37.02062892456092
+            ],
+            [
+              -87.32963558202854,
+              37.006898639460225
+            ]
+          ]
+        ]
+      },
+      "collection": "orthos-phase2",
+      "properties": {
+        "datetime": "2022-02-01T00:00:00Z",
+        "eo:bands": [
+          {
+            "name": "b1",
+            "description": "red"
+          },
+          {
+            "name": "b2",
+            "description": "green"
+          },
+          {
+            "name": "b3",
+            "description": "blue"
+          },
+          {
+            "name": "b4",
+            "description": "infrared"
+          }
+        ],
+        "proj:bbox": [
+          4460000.0,
+          3530000.0,
+          4465000.0,
+          3535000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          10000,
+          10000
+        ],
+        "end_datetime": "2022-03-20T00:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4460000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3535000.0
+              ],
+              [
+                4460000.0,
+                3535000.0
+              ],
+              [
+                4460000.0,
+                3530000.0
+              ]
+            ]
+          ]
+        },
+        "proj:projjson": {
+          "id": {
+            "code": 3089,
+            "authority": "EPSG"
+          },
+          "name": "NAD83 / Kentucky Single Zone (ftUS)",
+          "type": "ProjectedCRS",
+          "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+          "base_crs": {
+            "id": {
+              "code": 4269,
+              "authority": "EPSG"
+            },
+            "name": "NAD83",
+            "datum": {
+              "name": "North American Datum 1983",
+              "type": "GeodeticReferenceFrame",
+              "ellipsoid": {
+                "name": "GRS 1980",
+                "semi_major_axis": 6378137,
+                "inverse_flattening": 298.257222101
+              }
+            },
+            "coordinate_system": {
+              "axis": [
+                {
+                  "name": "Geodetic latitude",
+                  "unit": "degree",
+                  "direction": "north",
+                  "abbreviation": "Lat"
+                },
+                {
+                  "name": "Geodetic longitude",
+                  "unit": "degree",
+                  "direction": "east",
+                  "abbreviation": "Lon"
+                }
+              ],
+              "subtype": "ellipsoidal"
+            }
+          },
+          "conversion": {
+            "name": "unnamed",
+            "method": {
+              "id": {
+                "code": 9802,
+                "authority": "EPSG"
+              },
+              "name": "Lambert Conic Conformal (2SP)"
+            },
+            "parameters": [
+              {
+                "id": {
+                  "code": 8821,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of false origin",
+                "unit": "degree",
+                "value": 36.3333333333333
+              },
+              {
+                "id": {
+                  "code": 8822,
+                  "authority": "EPSG"
+                },
+                "name": "Longitude of false origin",
+                "unit": "degree",
+                "value": -85.75
+              },
+              {
+                "id": {
+                  "code": 8823,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 1st standard parallel",
+                "unit": "degree",
+                "value": 37.0833333333333
+              },
+              {
+                "id": {
+                  "code": 8824,
+                  "authority": "EPSG"
+                },
+                "name": "Latitude of 2nd standard parallel",
+                "unit": "degree",
+                "value": 38.6666666666667
+              },
+              {
+                "id": {
+                  "code": 8826,
+                  "authority": "EPSG"
+                },
+                "name": "Easting at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 4921250
+              },
+              {
+                "id": {
+                  "code": 8827,
+                  "authority": "EPSG"
+                },
+                "name": "Northing at false origin",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "value": 3280833.333
+              }
+            ]
+          },
+          "coordinate_system": {
+            "axis": [
+              {
+                "name": "Easting",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "east",
+                "abbreviation": ""
+              },
+              {
+                "name": "Northing",
+                "unit": {
+                  "name": "US survey foot",
+                  "type": "LinearUnit",
+                  "conversion_factor": 0.304800609601219
+                },
+                "direction": "north",
+                "abbreviation": ""
+              }
+            ],
+            "subtype": "Cartesian"
+          }
+        },
+        "proj:transform": [
+          0.5,
+          0.0,
+          4460000.0,
+          0.0,
+          -0.5,
+          3535000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2022-02-01T00:00:00Z"
+      },
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json"
+      ]
+    },
+    {
+      "id": "N167E138_2020_DEM_Phase2_cog.tif",
+      "bbox": [
+        -87.31251537868395,
+        36.99339950093657,
+        -87.29511158494174,
+        37.007358465392414
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase2/items/N167E138_2020_DEM_Phase2_cog.tif"
+        }
+      ],
+      "assets": {
+        "asset": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/DEM/Phase2/N167E138_2020_DEM_Phase2_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "raster:bands": [
+            {
+              "unit": "US survey foot",
+              "scale": 1.0,
+              "nodata": -999999.0,
+              "offset": 0.0,
+              "sampling": "point",
+              "data_type": "float32",
+              "histogram": {
+                "max": 579.3433227539062,
+                "min": 438.7748107910156,
+                "count": 11,
+                "buckets": [
+                  230383,
+                  113820,
+                  70273,
+                  48279,
+                  44808,
+                  54385,
+                  93659,
+                  140741,
+                  163797,
+                  88431
+                ]
+              },
+              "statistics": {
+                "mean": 506.2184753417969,
+                "stddev": 46.100231210464614,
+                "maximum": 579.3433227539062,
+                "minimum": 438.7748107910156,
+                "valid_percent": 100.0
+              }
+            }
+          ]
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/dem-phase2/N167E138_2020_DEM_Phase2_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "Thumbnail image"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.31222875411133,
+              36.99339950093657
+            ],
+            [
+              -87.29511158494174,
+              36.9936281122221
+            ],
+            [
+              -87.29539507015498,
+              37.007358465392414
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.31222875411133,
+              36.99339950093657
+            ]
+          ]
+        ]
+      },
+      "collection": "dem-phase2",
+      "properties": {
+        "license": "CC-BY-4.0",
+        "datetime": "2019-12-05T00:00:00Z",
+        "proj:bbox": [
+          4465000.0,
+          3525000.0,
+          4470000.0,
+          3530000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          2500,
+          2500
+        ],
+        "end_datetime": "2020-03-06T12:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4465000.0,
+                3525000.0
+              ],
+              [
+                4470000.0,
+                3525000.0
+              ],
+              [
+                4470000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3525000.0
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          2.0,
+          0.0,
+          4465000.0,
+          0.0,
+          -2.0,
+          3530000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2019-12-05T00:00:00Z"
+      },
+      "stac_version": "1.0.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+      ]
+    },
+    {
+      "id": "N167E137_2020_DEM_Phase2_cog.tif",
+      "bbox": [
+        -87.32963558202854,
+        36.99316837123333,
+        -87.31222875411133,
+        37.007129811867806
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase2/items/N167E137_2020_DEM_Phase2_cog.tif"
+        }
+      ],
+      "assets": {
+        "asset": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/DEM/Phase2/N167E137_2020_DEM_Phase2_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "raster:bands": [
+            {
+              "unit": "US survey foot",
+              "scale": 1.0,
+              "nodata": -999999.0,
+              "offset": 0.0,
+              "sampling": "point",
+              "data_type": "float32",
+              "histogram": {
+                "max": 624.4706420898438,
+                "min": 453.25634765625,
+                "count": 11,
+                "buckets": [
+                  50284,
+                  18555,
+                  25233,
+                  27578,
+                  25877,
+                  60002,
+                  233434,
+                  352591,
+                  213175,
+                  41847
+                ]
+              },
+              "statistics": {
+                "mean": 567.9171142578125,
+                "stddev": 36.160658588776684,
+                "maximum": 624.4706420898438,
+                "minimum": 453.25634765625,
+                "valid_percent": 100.0
+              }
+            }
+          ]
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/dem-phase2/N167E137_2020_DEM_Phase2_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "Thumbnail image"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.32934581815441,
+              36.99316837123333
+            ],
+            [
+              -87.31222875411133,
+              36.99339950093657
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.32963558202854,
+              37.006898639460225
+            ],
+            [
+              -87.32934581815441,
+              36.99316837123333
+            ]
+          ]
+        ]
+      },
+      "collection": "dem-phase2",
+      "properties": {
+        "license": "CC-BY-4.0",
+        "datetime": "2019-12-05T00:00:00Z",
+        "proj:bbox": [
+          4460000.0,
+          3525000.0,
+          4465000.0,
+          3530000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          2500,
+          2500
+        ],
+        "end_datetime": "2020-03-06T12:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4460000.0,
+                3525000.0
+              ],
+              [
+                4465000.0,
+                3525000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4460000.0,
+                3530000.0
+              ],
+              [
+                4460000.0,
+                3525000.0
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          2.0,
+          0.0,
+          4460000.0,
+          0.0,
+          -2.0,
+          3530000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2019-12-05T00:00:00Z"
+      },
+      "stac_version": "1.0.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+      ]
+    },
+    {
+      "id": "N166E138_2020_DEM_Phase2_cog.tif",
+      "bbox": [
+        -87.31280210844096,
+        37.007129811867806,
+        -87.29539507015498,
+        37.021088835441574
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase2/items/N166E138_2020_DEM_Phase2_cog.tif"
+        }
+      ],
+      "assets": {
+        "asset": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/DEM/Phase2/N166E138_2020_DEM_Phase2_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "raster:bands": [
+            {
+              "unit": "US survey foot",
+              "scale": 1.0,
+              "nodata": -999999.0,
+              "offset": 0.0,
+              "sampling": "point",
+              "data_type": "float32",
+              "histogram": {
+                "max": 566.2388305664062,
+                "min": 427.5402526855469,
+                "count": 11,
+                "buckets": [
+                  194098,
+                  157580,
+                  74122,
+                  114274,
+                  126995,
+                  92900,
+                  95610,
+                  90055,
+                  76859,
+                  26083
+                ]
+              },
+              "statistics": {
+                "mean": 483.4088134765625,
+                "stddev": 37.38947316966668,
+                "maximum": 566.2388305664062,
+                "minimum": 427.5402526855469,
+                "valid_percent": 100.0
+              }
+            }
+          ]
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/dem-phase2/N166E138_2020_DEM_Phase2_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "Thumbnail image"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.29539507015498,
+              37.007358465392414
+            ],
+            [
+              -87.29567865940118,
+              37.021088835441574
+            ],
+            [
+              -87.31280210844096,
+              37.020860139675385
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ]
+          ]
+        ]
+      },
+      "collection": "dem-phase2",
+      "properties": {
+        "license": "CC-BY-4.0",
+        "datetime": "2019-12-05T00:00:00Z",
+        "proj:bbox": [
+          4465000.0,
+          3530000.0,
+          4470000.0,
+          3535000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          2500,
+          2500
+        ],
+        "end_datetime": "2020-03-06T12:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4470000.0,
+                3530000.0
+              ],
+              [
+                4470000.0,
+                3535000.0
+              ],
+              [
+                4465000.0,
+                3535000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          2.0,
+          0.0,
+          4465000.0,
+          0.0,
+          -2.0,
+          3535000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2019-12-05T00:00:00Z"
+      },
+      "stac_version": "1.0.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+      ]
+    },
+    {
+      "id": "N166E137_2020_DEM_Phase2_cog.tif",
+      "bbox": [
+        -87.32992545223844,
+        37.006898639460225,
+        -87.31251537868395,
+        37.020860139675385
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase2/items/N166E137_2020_DEM_Phase2_cog.tif"
+        }
+      ],
+      "assets": {
+        "asset": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/DEM/Phase2/N166E137_2020_DEM_Phase2_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "raster:bands": [
+            {
+              "unit": "US survey foot",
+              "scale": 1.0,
+              "nodata": -999999.0,
+              "offset": 0.0,
+              "sampling": "point",
+              "data_type": "float32",
+              "histogram": {
+                "max": 565.6453247070312,
+                "min": 434.01776123046875,
+                "count": 11,
+                "buckets": [
+                  58283,
+                  122724,
+                  62099,
+                  70751,
+                  87805,
+                  99835,
+                  115113,
+                  163402,
+                  185416,
+                  83148
+                ]
+              },
+              "statistics": {
+                "mean": 508.0069580078125,
+                "stddev": 36.47256776512823,
+                "maximum": 565.6453247070312,
+                "minimum": 434.01776123046875,
+                "valid_percent": 100.0
+              }
+            }
+          ]
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/dem-phase2/N166E137_2020_DEM_Phase2_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "Thumbnail image"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.32963558202854,
+              37.006898639460225
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.31280210844096,
+              37.020860139675385
+            ],
+            [
+              -87.32992545223844,
+              37.02062892456092
+            ],
+            [
+              -87.32963558202854,
+              37.006898639460225
+            ]
+          ]
+        ]
+      },
+      "collection": "dem-phase2",
+      "properties": {
+        "license": "CC-BY-4.0",
+        "datetime": "2019-12-05T00:00:00Z",
+        "proj:bbox": [
+          4460000.0,
+          3530000.0,
+          4465000.0,
+          3535000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          2500,
+          2500
+        ],
+        "end_datetime": "2020-03-06T12:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4460000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3535000.0
+              ],
+              [
+                4460000.0,
+                3535000.0
+              ],
+              [
+                4460000.0,
+                3530000.0
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          2.0,
+          0.0,
+          4460000.0,
+          0.0,
+          -2.0,
+          3535000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2019-12-05T00:00:00Z"
+      },
+      "stac_version": "1.0.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+      ]
+    },
+    {
+      "id": "N167E138",
+      "bbox": [
+        -87.312515,
+        36.9934,
+        -87.295112,
+        37.007358
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase1"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase1"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase1/items/N167E138"
+        }
+      ],
+      "assets": {
+        "pointcloud": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/PointCloud/Phase1/N167E138.laz",
+          "type": "application/octet-stream",
+          "roles": [
+            "data"
+          ],
+          "title": "laz point cloud"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.295112,
+              36.993628
+            ],
+            [
+              -87.295395,
+              37.007358
+            ],
+            [
+              -87.312515,
+              37.00713
+            ],
+            [
+              -87.312229,
+              36.9934
+            ],
+            [
+              -87.295112,
+              36.993628
+            ]
+          ]
+        ]
+      },
+      "collection": "laz-phase1",
+      "properties": {
+        "pc:type": "lidar",
+        "datetime": "2013-02-01T00:00:00Z",
+        "pc:count": 13430874,
+        "proj:bbox": [
+          4465000.002,
+          3525000.0,
+          4469999.999,
+          3529999.999
+        ],
+        "proj:code": "EPSG:3089",
+        "proj:wkt2": "PROJCRS[\"NAD83 / Kentucky Single Zone (ftUS)\",BASEGEOGCRS[\"NAD83\",DATUM[\"North American Datum 1983\",ELLIPSOID[\"GRS 1980\",6378137,298.257222101,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4269]],CONVERSION[\"unnamed\",METHOD[\"Lambert Conic Conformal (2SP)\",ID[\"EPSG\",9802]],PARAMETER[\"Latitude of false origin\",36.3333333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8821]],PARAMETER[\"Longitude of false origin\",-85.75,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8822]],PARAMETER[\"Latitude of 1st standard parallel\",37.0833333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8823]],PARAMETER[\"Latitude of 2nd standard parallel\",38.6666666666667,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8824]],PARAMETER[\"Easting at false origin\",4921250,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8826]],PARAMETER[\"Northing at false origin\",3280833.333,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8827]]],CS[Cartesian,2],AXIS[\"easting\",east,ORDER[1],LENGTHUNIT[\"US survey foot\",0.304800609601219]],AXIS[\"northing\",north,ORDER[2],LENGTHUNIT[\"US survey foot\",0.304800609601219]],ID[\"EPSG\",3089]]",
+        "pc:schemas": [
+          {
+            "name": "X",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Y",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Z",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Intensity",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "ReturnNumber",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "NumberOfReturns",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanDirectionFlag",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "EdgeOfFlightLine",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Classification",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Synthetic",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "KeyPoint",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Withheld",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Overlap",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanAngleRank",
+            "size": 4,
+            "type": "floating"
+          },
+          {
+            "name": "UserData",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "PointSourceId",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "GpsTime",
+            "size": 8,
+            "type": "floating"
+          }
+        ],
+        "pc:encoding": "laz"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/pointcloud/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+      ],
+      "stac_version": "1.1.0"
+    },
+    {
+      "id": "N167E137",
+      "bbox": [
+        -87.329636,
+        36.993168,
+        -87.312229,
+        37.00713
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase1"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase1"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase1/items/N167E137"
+        }
+      ],
+      "assets": {
+        "pointcloud": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/PointCloud/Phase1/N167E137.laz",
+          "type": "application/octet-stream",
+          "roles": [
+            "data"
+          ],
+          "title": "laz point cloud"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.312229,
+              36.9934
+            ],
+            [
+              -87.312515,
+              37.00713
+            ],
+            [
+              -87.329636,
+              37.006899
+            ],
+            [
+              -87.329346,
+              36.993168
+            ],
+            [
+              -87.312229,
+              36.9934
+            ]
+          ]
+        ]
+      },
+      "collection": "laz-phase1",
+      "properties": {
+        "pc:type": "lidar",
+        "datetime": "2013-02-01T00:00:00Z",
+        "pc:count": 17539099,
+        "proj:bbox": [
+          4460000.001,
+          3525000.0,
+          4465000.0,
+          3529999.999
+        ],
+        "proj:code": "EPSG:3089",
+        "proj:wkt2": "PROJCRS[\"NAD83 / Kentucky Single Zone (ftUS)\",BASEGEOGCRS[\"NAD83\",DATUM[\"North American Datum 1983\",ELLIPSOID[\"GRS 1980\",6378137,298.257222101,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4269]],CONVERSION[\"unnamed\",METHOD[\"Lambert Conic Conformal (2SP)\",ID[\"EPSG\",9802]],PARAMETER[\"Latitude of false origin\",36.3333333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8821]],PARAMETER[\"Longitude of false origin\",-85.75,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8822]],PARAMETER[\"Latitude of 1st standard parallel\",37.0833333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8823]],PARAMETER[\"Latitude of 2nd standard parallel\",38.6666666666667,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8824]],PARAMETER[\"Easting at false origin\",4921250,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8826]],PARAMETER[\"Northing at false origin\",3280833.333,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8827]]],CS[Cartesian,2],AXIS[\"easting\",east,ORDER[1],LENGTHUNIT[\"US survey foot\",0.304800609601219]],AXIS[\"northing\",north,ORDER[2],LENGTHUNIT[\"US survey foot\",0.304800609601219]],ID[\"EPSG\",3089]]",
+        "pc:schemas": [
+          {
+            "name": "X",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Y",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Z",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Intensity",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "ReturnNumber",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "NumberOfReturns",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanDirectionFlag",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "EdgeOfFlightLine",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Classification",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Synthetic",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "KeyPoint",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Withheld",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Overlap",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanAngleRank",
+            "size": 4,
+            "type": "floating"
+          },
+          {
+            "name": "UserData",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "PointSourceId",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "GpsTime",
+            "size": 8,
+            "type": "floating"
+          }
+        ],
+        "pc:encoding": "laz"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/pointcloud/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+      ],
+      "stac_version": "1.1.0"
+    },
+    {
+      "id": "N166E138",
+      "bbox": [
+        -87.312801,
+        37.007127,
+        -87.295394,
+        37.021086
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase1"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase1"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase1/items/N166E138"
+        }
+      ],
+      "assets": {
+        "pointcloud": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/PointCloud/Phase1/N166E138.laz",
+          "type": "application/octet-stream",
+          "roles": [
+            "data"
+          ],
+          "title": "laz point cloud"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.295394,
+              37.007356
+            ],
+            [
+              -87.295677,
+              37.021086
+            ],
+            [
+              -87.312801,
+              37.020857
+            ],
+            [
+              -87.312514,
+              37.007127
+            ],
+            [
+              -87.295394,
+              37.007356
+            ]
+          ]
+        ]
+      },
+      "collection": "laz-phase1",
+      "properties": {
+        "pc:type": "lidar",
+        "datetime": "2013-02-01T00:00:00Z",
+        "pc:count": 17192045,
+        "proj:bbox": [
+          4465000.001,
+          3530000.0,
+          4469999.998,
+          3534999.999
+        ],
+        "proj:code": "EPSG:3089",
+        "proj:wkt2": "PROJCRS[\"NAD83 / Kentucky Single Zone (ftUS)\",BASEGEOGCRS[\"NAD83\",DATUM[\"North American Datum 1983\",ELLIPSOID[\"GRS 1980\",6378137,298.257222101,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4269]],CONVERSION[\"unnamed\",METHOD[\"Lambert Conic Conformal (2SP)\",ID[\"EPSG\",9802]],PARAMETER[\"Latitude of false origin\",36.3333333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8821]],PARAMETER[\"Longitude of false origin\",-85.75,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8822]],PARAMETER[\"Latitude of 1st standard parallel\",37.0833333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8823]],PARAMETER[\"Latitude of 2nd standard parallel\",38.6666666666667,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8824]],PARAMETER[\"Easting at false origin\",4921250,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8826]],PARAMETER[\"Northing at false origin\",3280833.333,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8827]]],CS[Cartesian,2],AXIS[\"easting\",east,ORDER[1],LENGTHUNIT[\"US survey foot\",0.304800609601219]],AXIS[\"northing\",north,ORDER[2],LENGTHUNIT[\"US survey foot\",0.304800609601219]],ID[\"EPSG\",3089]]",
+        "pc:schemas": [
+          {
+            "name": "X",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Y",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Z",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Intensity",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "ReturnNumber",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "NumberOfReturns",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanDirectionFlag",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "EdgeOfFlightLine",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Classification",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Synthetic",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "KeyPoint",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Withheld",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Overlap",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanAngleRank",
+            "size": 4,
+            "type": "floating"
+          },
+          {
+            "name": "UserData",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "PointSourceId",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "GpsTime",
+            "size": 8,
+            "type": "floating"
+          }
+        ],
+        "pc:encoding": "laz"
+      },
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/pointcloud/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+      ]
+    },
+    {
+      "id": "N166E137",
+      "bbox": [
+        -87.329925,
+        37.006899,
+        -87.312515,
+        37.02086
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase1"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase1"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/laz-phase1/items/N166E137"
+        }
+      ],
+      "assets": {
+        "pointcloud": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/PointCloud/Phase1/N166E137.laz",
+          "type": "application/octet-stream",
+          "roles": [
+            "data"
+          ],
+          "title": "laz point cloud"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.312515,
+              37.00713
+            ],
+            [
+              -87.312802,
+              37.02086
+            ],
+            [
+              -87.329925,
+              37.020629
+            ],
+            [
+              -87.329636,
+              37.006899
+            ],
+            [
+              -87.312515,
+              37.00713
+            ]
+          ]
+        ]
+      },
+      "collection": "laz-phase1",
+      "properties": {
+        "pc:type": "lidar",
+        "datetime": "2013-02-01T00:00:00Z",
+        "pc:count": 14759497,
+        "proj:bbox": [
+          4460000.001,
+          3530000.0,
+          4465000.0,
+          3534999.999
+        ],
+        "proj:code": "EPSG:3089",
+        "proj:wkt2": "PROJCRS[\"NAD83 / Kentucky Single Zone (ftUS)\",BASEGEOGCRS[\"NAD83\",DATUM[\"North American Datum 1983\",ELLIPSOID[\"GRS 1980\",6378137,298.257222101,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4269]],CONVERSION[\"unnamed\",METHOD[\"Lambert Conic Conformal (2SP)\",ID[\"EPSG\",9802]],PARAMETER[\"Latitude of false origin\",36.3333333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8821]],PARAMETER[\"Longitude of false origin\",-85.75,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8822]],PARAMETER[\"Latitude of 1st standard parallel\",37.0833333333333,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8823]],PARAMETER[\"Latitude of 2nd standard parallel\",38.6666666666667,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8824]],PARAMETER[\"Easting at false origin\",4921250,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8826]],PARAMETER[\"Northing at false origin\",3280833.333,LENGTHUNIT[\"US survey foot\",0.304800609601219],ID[\"EPSG\",8827]]],CS[Cartesian,2],AXIS[\"easting\",east,ORDER[1],LENGTHUNIT[\"US survey foot\",0.304800609601219]],AXIS[\"northing\",north,ORDER[2],LENGTHUNIT[\"US survey foot\",0.304800609601219]],ID[\"EPSG\",3089]]",
+        "pc:schemas": [
+          {
+            "name": "X",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Y",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Z",
+            "size": 8,
+            "type": "floating"
+          },
+          {
+            "name": "Intensity",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "ReturnNumber",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "NumberOfReturns",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanDirectionFlag",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "EdgeOfFlightLine",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Classification",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Synthetic",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "KeyPoint",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Withheld",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "Overlap",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "ScanAngleRank",
+            "size": 4,
+            "type": "floating"
+          },
+          {
+            "name": "UserData",
+            "size": 1,
+            "type": "unsigned"
+          },
+          {
+            "name": "PointSourceId",
+            "size": 2,
+            "type": "unsigned"
+          },
+          {
+            "name": "GpsTime",
+            "size": 8,
+            "type": "floating"
+          }
+        ],
+        "pc:encoding": "laz"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/pointcloud/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+      ],
+      "stac_version": "1.1.0"
+    },
+    {
+      "id": "N167E138_2011_DEM_Phase1_cog.tif",
+      "bbox": [
+        -87.31251537868395,
+        36.99339950093657,
+        -87.29511158494174,
+        37.007358465392414
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase1"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase1"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase1/items/N167E138_2011_DEM_Phase1_cog.tif"
+        }
+      ],
+      "assets": {
+        "asset": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/DEM/Phase1/N167E138_2011_DEM_Phase1_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "raster:bands": [
+            {
+              "scale": 1.0,
+              "nodata": -3.4028230607370965e+38,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "float32",
+              "histogram": {
+                "max": 579.3597412109375,
+                "min": 432.0317687988281,
+                "count": 11,
+                "buckets": [
+                  88594,
+                  204261,
+                  84261,
+                  51403,
+                  44908,
+                  50520,
+                  86208,
+                  137669,
+                  165675,
+                  86501
+                ]
+              },
+              "statistics": {
+                "mean": 506.061312,
+                "stddev": 46.01636840572164,
+                "maximum": 579.3597412109375,
+                "minimum": 432.0317687988281,
+                "valid_percent": 100.0
+              }
+            }
+          ]
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/dem-phase1/N167E138_2011_DEM_Phase1_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "Thumbnail image"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.31222875411133,
+              36.99339950093657
+            ],
+            [
+              -87.29511158494174,
+              36.9936281122221
+            ],
+            [
+              -87.29539507015498,
+              37.007358465392414
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.31222875411133,
+              36.99339950093657
+            ]
+          ]
+        ]
+      },
+      "collection": "dem-phase1",
+      "properties": {
+        "license": "CC-BY-4.0",
+        "datetime": "2010-04-12T00:00:00Z",
+        "proj:bbox": [
+          4465000.0,
+          3525000.0,
+          4470000.0,
+          3530000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          1000,
+          1000
+        ],
+        "end_datetime": "2011-04-10T00:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4465000.0,
+                3525000.0
+              ],
+              [
+                4470000.0,
+                3525000.0
+              ],
+              [
+                4470000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3525000.0
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          5.0,
+          0.0,
+          4465000.0,
+          0.0,
+          -5.0,
+          3530000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2010-04-12T00:00:00Z"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+      ],
+      "stac_version": "1.1.0"
+    },
+    {
+      "id": "N167E137_2011_DEM_Phase1_cog.tif",
+      "bbox": [
+        -87.32963558202854,
+        36.99316837123333,
+        -87.31222875411133,
+        37.007129811867806
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase1"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase1"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase1/items/N167E137_2011_DEM_Phase1_cog.tif"
+        }
+      ],
+      "assets": {
+        "asset": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/DEM/Phase1/N167E137_2011_DEM_Phase1_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "raster:bands": [
+            {
+              "scale": 1.0,
+              "nodata": -3.4028230607370965e+38,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "float32",
+              "histogram": {
+                "max": 623.95703125,
+                "min": 453.6782531738281,
+                "count": 11,
+                "buckets": [
+                  48715,
+                  17681,
+                  24043,
+                  26090,
+                  24763,
+                  59330,
+                  224566,
+                  333582,
+                  201870,
+                  39360
+                ]
+              },
+              "statistics": {
+                "mean": 567.468736,
+                "stddev": 36.15406420686169,
+                "maximum": 623.95703125,
+                "minimum": 453.6782531738281,
+                "valid_percent": 100.0
+              }
+            }
+          ]
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/dem-phase1/N167E137_2011_DEM_Phase1_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "Thumbnail image"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.32934581815441,
+              36.99316837123333
+            ],
+            [
+              -87.31222875411133,
+              36.99339950093657
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.32963558202854,
+              37.006898639460225
+            ],
+            [
+              -87.32934581815441,
+              36.99316837123333
+            ]
+          ]
+        ]
+      },
+      "collection": "dem-phase1",
+      "properties": {
+        "license": "CC-BY-4.0",
+        "datetime": "2010-04-12T00:00:00Z",
+        "proj:bbox": [
+          4460000.0,
+          3525000.0,
+          4465000.0,
+          3530000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          1000,
+          1000
+        ],
+        "end_datetime": "2011-04-10T00:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4460000.0,
+                3525000.0
+              ],
+              [
+                4465000.0,
+                3525000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4460000.0,
+                3530000.0
+              ],
+              [
+                4460000.0,
+                3525000.0
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          5.0,
+          0.0,
+          4460000.0,
+          0.0,
+          -5.0,
+          3530000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2010-04-12T00:00:00Z"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+      ],
+      "stac_version": "1.1.0"
+    },
+    {
+      "id": "N166E138_2011_DEM_Phase1_cog.tif",
+      "bbox": [
+        -87.31280210844096,
+        37.007129811867806,
+        -87.29539507015498,
+        37.021088835441574
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase1"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase1"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase1/items/N166E138_2011_DEM_Phase1_cog.tif"
+        }
+      ],
+      "assets": {
+        "asset": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/DEM/Phase1/N166E138_2011_DEM_Phase1_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "raster:bands": [
+            {
+              "scale": 1.0,
+              "nodata": -3.4028230607370965e+38,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "float32",
+              "histogram": {
+                "max": 564.4651489257812,
+                "min": 422.65338134765625,
+                "count": 11,
+                "buckets": [
+                  52505,
+                  257596,
+                  77067,
+                  99667,
+                  127990,
+                  94361,
+                  90531,
+                  91293,
+                  77371,
+                  31619
+                ]
+              },
+              "statistics": {
+                "mean": 482.881472,
+                "stddev": 37.46848338176276,
+                "maximum": 564.4651489257812,
+                "minimum": 422.65338134765625,
+                "valid_percent": 100.0
+              }
+            }
+          ]
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/dem-phase1/N166E138_2011_DEM_Phase1_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "Thumbnail image"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.29539507015498,
+              37.007358465392414
+            ],
+            [
+              -87.29567865940118,
+              37.021088835441574
+            ],
+            [
+              -87.31280210844096,
+              37.020860139675385
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ]
+          ]
+        ]
+      },
+      "collection": "dem-phase1",
+      "properties": {
+        "license": "CC-BY-4.0",
+        "datetime": "2010-04-12T00:00:00Z",
+        "proj:bbox": [
+          4465000.0,
+          3530000.0,
+          4470000.0,
+          3535000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          1000,
+          1000
+        ],
+        "end_datetime": "2011-04-10T00:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4470000.0,
+                3530000.0
+              ],
+              [
+                4470000.0,
+                3535000.0
+              ],
+              [
+                4465000.0,
+                3535000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          5.0,
+          0.0,
+          4465000.0,
+          0.0,
+          -5.0,
+          3535000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2010-04-12T00:00:00Z"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+      ],
+      "stac_version": "1.1.0"
+    },
+    {
+      "id": "N166E137_2011_DEM_Phase1_cog.tif",
+      "bbox": [
+        -87.32992545223844,
+        37.006898639460225,
+        -87.31251537868395,
+        37.020860139675385
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase1"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase1"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://spved5ihrl.execute-api.us-west-2.amazonaws.com/collections/dem-phase1/items/N166E137_2011_DEM_Phase1_cog.tif"
+        }
+      ],
+      "assets": {
+        "asset": {
+          "href": "https://kyfromabove.s3.us-west-2.amazonaws.com/elevation/DEM/Phase1/N166E137_2011_DEM_Phase1_cog.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "visual"
+          ],
+          "raster:bands": [
+            {
+              "scale": 1.0,
+              "nodata": -3.4028230607370965e+38,
+              "offset": 0.0,
+              "sampling": "area",
+              "data_type": "float32",
+              "histogram": {
+                "max": 564.724365234375,
+                "min": 432.2712097167969,
+                "count": 11,
+                "buckets": [
+                  54282,
+                  113688,
+                  59493,
+                  66541,
+                  83356,
+                  95156,
+                  108765,
+                  153140,
+                  181033,
+                  84546
+                ]
+              },
+              "statistics": {
+                "mean": 507.366816,
+                "stddev": 36.72323302179612,
+                "maximum": 564.724365234375,
+                "minimum": 432.2712097167969,
+                "valid_percent": 100.0
+              }
+            }
+          ]
+        },
+        "thumbnail": {
+          "href": "https://kyfromabove-stac.s3.us-west-2.amazonaws.com/items/thumbnails/dem-phase1/N166E137_2011_DEM_Phase1_cog.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ],
+          "title": "Thumbnail image"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.32963558202854,
+              37.006898639460225
+            ],
+            [
+              -87.31251537868395,
+              37.007129811867806
+            ],
+            [
+              -87.31280210844096,
+              37.020860139675385
+            ],
+            [
+              -87.32992545223844,
+              37.02062892456092
+            ],
+            [
+              -87.32963558202854,
+              37.006898639460225
+            ]
+          ]
+        ]
+      },
+      "collection": "dem-phase1",
+      "properties": {
+        "license": "CC-BY-4.0",
+        "datetime": "2010-04-12T00:00:00Z",
+        "proj:bbox": [
+          4460000.0,
+          3530000.0,
+          4465000.0,
+          3535000.0
+        ],
+        "proj:epsg": 3089,
+        "proj:shape": [
+          1000,
+          1000
+        ],
+        "end_datetime": "2011-04-10T00:00:00Z",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                4460000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3530000.0
+              ],
+              [
+                4465000.0,
+                3535000.0
+              ],
+              [
+                4460000.0,
+                3535000.0
+              ],
+              [
+                4460000.0,
+                3530000.0
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          5.0,
+          0.0,
+          4460000.0,
+          0.0,
+          -5.0,
+          3535000.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "start_datetime": "2010-04-12T00:00:00Z"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+      ],
+      "stac_version": "1.1.0"
+    }
+  ],
+  "numberReturned": 24
+}

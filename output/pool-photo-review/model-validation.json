@@ -1,0 +1,14 @@
+{
+  "status": "BOUNDED_FINISH_REVISION_PASSED_GEOMETRY_INCOMPLETE",
+  "native_reopen": "Passed by RefinePoolFromPhoto",
+  "geometry_and_visibility_objects_checked": 1145,
+  "untouched_objects_checked": 1137,
+  "finish_objects_changed": 8,
+  "previous_asset_payloads_preserved": 408,
+  "original_source_files_unchanged": true,
+  "photo_copy_sha256_matches": true,
+  "embedded_references": "All resolve",
+  "zip_crc": "Passed",
+  "physical_accuracy": "Existing approximate geometry retained; representative colors only. Pavilion roofs and spa elevation remain unfinished.",
+  "native_preview": "pool-finish-comparison.png: visually inspected; water and wood finishes changed; original framing and unresolved spa water level remain visible"
+}

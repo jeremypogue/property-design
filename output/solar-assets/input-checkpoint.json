@@ -1,0 +1,85 @@
+{
+  "input_file": "C:\\Users\\jeremypogue\\repos\\property-design\\output\\property-proposed-building.sh3d",
+  "input_sha256": "8fff83d8ab088f271bd20cfc62bcfe3013cd275d03755738e32ca41edb7ca2b3",
+  "checkpoint": "C:\\Users\\jeremypogue\\repos\\property-design\\output\\checkpoints\\property-before-solar-20260929-112306.sh3d",
+  "saved_local": "2026-09-29T11:23:06.906861",
+  "owner_objects": [
+    {
+      "id": "pieceOfFurniture-e7033dd0-4ecc-487c-b003-b1e32a7845ce",
+      "name": "Site terrain - LiDAR + Bing building-area aerial",
+      "properties": {
+        "propertyDesign.role": "registered_terrain",
+        "propertyDesign.source": "KyFromAbove 2019-2020 bare-earth terrain; local building pads provisionally fitted. Bing/Vexcel imagery around buildings, acquisition date unexposed; KyFromAbove spring 2024 elsewhere."
+      },
+      "geometry": {
+        "x": "870.3944",
+        "y": "2183.9126",
+        "angle": null,
+        "width": "110168.664",
+        "depth": "110168.664",
+        "height": "3806.7354",
+        "elevation": "299.21396",
+        "level": "level-721b3a30-56ea-479f-8eec-78ba3c33f37b"
+      }
+    },
+    {
+      "id": "pieceOfFurniture-1c546f8a-d07a-4a4c-abc9-6e9d2a80e987",
+      "name": "Hay 25x50 ft - roofed placement study",
+      "properties": {
+        "propertyDesign.accuracy": "Footprint dimensions confirmed. Placement/orientation retained from marked provisional outlines. Roof height, pitch, openings and shell arrangement approximate; hay side-wing interpretation unresolved.",
+        "propertyDesign.componentKey": "storage-0",
+        "propertyDesign.geometryRevision": "2026-09-29 photo reconstruction",
+        "propertyDesign.source": "Jeremy confirmed roofed 25x50-ft hay and 30x40-ft bedding, southeast of barn; 20260507_060628.jpg"
+      },
+      "geometry": {
+        "x": "-5715.176",
+        "y": "-3155.7275",
+        "angle": "4.5672274",
+        "width": "1637.4647",
+        "depth": "933.9313",
+        "height": "486.70764",
+        "elevation": "3587.506",
+        "level": "level-c982819f-e7b8-4b01-a6b2-66540c938082"
+      }
+    },
+    {
+      "id": "pieceOfFurniture-7623cd26-2c15-46ff-a9f9-608fb226684a",
+      "name": "Bedding 30x40 ft - roofed placement study",
+      "properties": {
+        "propertyDesign.accuracy": "Footprint dimensions confirmed. Placement/orientation retained from marked provisional outlines. Roof height, pitch, openings and shell arrangement approximate; hay side-wing interpretation unresolved.",
+        "propertyDesign.componentKey": "storage-1",
+        "propertyDesign.geometryRevision": "2026-09-29 photo reconstruction",
+        "propertyDesign.source": "Jeremy confirmed roofed 25x50-ft hay and 30x40-ft bedding, southeast of barn; 20260507_060628.jpg"
+      },
+      "geometry": {
+        "x": "-6411.8066",
+        "y": "-5392.586",
+        "angle": null,
+        "width": "1351.0057",
+        "depth": "1052.3502",
+        "height": "459.28036",
+        "elevation": "3562.9978",
+        "level": "level-c982819f-e7b8-4b01-a6b2-66540c938082"
+      }
+    },
+    {
+      "id": "pieceOfFurniture-c2a274c6-5305-4030-b847-58ab7c014c70",
+      "name": "PROPOSED - 25 x 100 ft - MOVE ME",
+      "properties": {
+        "propertyDesign.confirmedFootprintFt": "25 x 100",
+        "propertyDesign.role": "proposed_movable_building",
+        "propertyDesign.verticalGeometry": "PROVISIONAL_12_FT_EAVES_3_12_GABLE"
+      },
+      "geometry": {
+        "x": "-2741.995",
+        "y": "-5167.4614",
+        "angle": "6.1744366",
+        "width": "3048.0",
+        "depth": "762.0",
+        "height": "461.01",
+        "elevation": null,
+        "level": "level-3d45f1ab-9657-414c-af77-db4b182fcfd7"
+      }
+    }
+  ]
+}

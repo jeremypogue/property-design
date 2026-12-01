@@ -1,0 +1,82 @@
+{
+  "saved_file": "C:\\Users\\jeremypogue\\repos\\property-design\\output\\property-photo-rebuilt.sh3d",
+  "checkpoint": "C:\\Users\\jeremypogue\\repos\\property-design\\output\\checkpoints\\property-user-storage-20260929-103839.sh3d",
+  "sha256": "693cd1f92ab6f397faa21fb7da92f48ffc1d548ebd8a8a284d1ec38a44d2e963",
+  "saved_local": "2026-09-29T10:38:39.259676",
+  "source_file_modified_by_agent": false,
+  "authority": "Use owner-edited model as baseline for future model work. Do not reset to generated placements.",
+  "storage": [
+    {
+      "component_key": "storage-0",
+      "id": "pieceOfFurniture-1c546f8a-d07a-4a4c-abc9-6e9d2a80e987",
+      "name": "Hay 25x50 ft - roofed placement study",
+      "placement_status": "OWNER_POSITION_CONFIRMED",
+      "source": "Jeremy relocated these buildings in Sweet Home 3D and stated they are at their actual locations.",
+      "current": {
+        "x": -5715.176,
+        "y": -3155.7275,
+        "angle": 4.5672274,
+        "elevation": 3587.506,
+        "width": 1637.4647,
+        "depth": 933.9313,
+        "height": 486.70764
+      },
+      "previous_generated": {
+        "x": -3337.8945000000003,
+        "y": -5143.1805,
+        "angle": 0,
+        "elevation": 3587.506,
+        "width": 1637.4647060463285,
+        "depth": 933.9312606701305,
+        "height": 486.7076563169944
+      },
+      "level": {
+        "id": "level-c982819f-e7b8-4b01-a6b2-66540c938082",
+        "name": "STORAGE - roofed size studies / placement provisional",
+        "elevation": "0.0",
+        "floorThickness": "0.0",
+        "height": "0.0",
+        "elevationIndex": "5"
+      }
+    },
+    {
+      "component_key": "storage-1",
+      "id": "pieceOfFurniture-7623cd26-2c15-46ff-a9f9-608fb226684a",
+      "name": "Bedding 30x40 ft - roofed placement study",
+      "placement_status": "OWNER_POSITION_CONFIRMED",
+      "source": "Jeremy relocated these buildings in Sweet Home 3D and stated they are at their actual locations.",
+      "current": {
+        "x": -6411.8066,
+        "y": -5392.586,
+        "angle": 0.0,
+        "elevation": 3562.9978,
+        "width": 1351.0057,
+        "depth": 1052.3502,
+        "height": 459.28036
+      },
+      "previous_generated": {
+        "x": -5123.369000000001,
+        "y": -4913.965,
+        "angle": 0,
+        "elevation": 3562.9977,
+        "width": 1351.005708324804,
+        "depth": 1052.3502803532447,
+        "height": 459.2803573176325
+      },
+      "level": {
+        "id": "level-c982819f-e7b8-4b01-a6b2-66540c938082",
+        "name": "STORAGE - roofed size studies / placement provisional",
+        "elevation": "0.0",
+        "floorThickness": "0.0",
+        "height": "0.0",
+        "elevationIndex": "5"
+      }
+    }
+  ],
+  "remaining_limits": [
+    "Heights, roof and wall details remain approximate.",
+    "Model elevations were not changed in this owner placement edit; fit to ground at the new locations is not yet checked.",
+    "Old orange LOCATION CHECK outlines, labels and dimensions remain at the former positions; they are superseded and need alignment during the next model revision.",
+    "Earlier validation and previews refer to the prior generated file, not this owner-edited file."
+  ]
+}

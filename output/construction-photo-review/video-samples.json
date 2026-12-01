@@ -1,0 +1,317 @@
+[
+  {
+    "path": "C:\\Users\\jeremypogue\\repos\\property-design\\sources\\construction-photos\\Three Oaks\\20251126_193534.mp4",
+    "fps": 29.95478466831658,
+    "frames": 670,
+    "duration_seconds": 22.367044444444446,
+    "sampled_frames": [
+      {
+        "frame": 13,
+        "seconds": 0.4339874295190713
+      },
+      {
+        "frame": 93,
+        "seconds": 3.104679303482587
+      },
+      {
+        "frame": 174,
+        "seconds": 5.808754825870647
+      },
+      {
+        "frame": 254,
+        "seconds": 8.479446699834163
+      },
+      {
+        "frame": 335,
+        "seconds": 11.183522222222223
+      },
+      {
+        "frame": 415,
+        "seconds": 13.854214096185737
+      },
+      {
+        "frame": 495,
+        "seconds": 16.524905970149252
+      },
+      {
+        "frame": 576,
+        "seconds": 19.228981492537315
+      },
+      {
+        "frame": 656,
+        "seconds": 21.899673366500828
+      }
+    ],
+    "contact_sheet": "C:\\Users\\jeremypogue\\repos\\property-design\\output\\construction-photo-review\\video-01.jpg"
+  },
+  {
+    "path": "C:\\Users\\jeremypogue\\repos\\property-design\\sources\\construction-photos\\Three Oaks\\overwatch - October 26, 2025, 09_27_23 AM.mp4",
+    "fps": 20.0,
+    "frames": 405,
+    "duration_seconds": 20.25,
+    "sampled_frames": [
+      {
+        "frame": 8,
+        "seconds": 0.4
+      },
+      {
+        "frame": 56,
+        "seconds": 2.8
+      },
+      {
+        "frame": 105,
+        "seconds": 5.25
+      },
+      {
+        "frame": 153,
+        "seconds": 7.65
+      },
+      {
+        "frame": 202,
+        "seconds": 10.1
+      },
+      {
+        "frame": 251,
+        "seconds": 12.55
+      },
+      {
+        "frame": 299,
+        "seconds": 14.95
+      },
+      {
+        "frame": 348,
+        "seconds": 17.4
+      },
+      {
+        "frame": 396,
+        "seconds": 19.8
+      }
+    ],
+    "contact_sheet": "C:\\Users\\jeremypogue\\repos\\property-design\\output\\construction-photo-review\\video-02.jpg"
+  },
+  {
+    "path": "C:\\Users\\jeremypogue\\repos\\property-design\\sources\\construction-photos\\Three Oaks\\20250220_183136.mp4",
+    "fps": 29.9482178411534,
+    "frames": 3024,
+    "duration_seconds": 100.97428888888889,
+    "sampled_frames": [
+      {
+        "frame": 60,
+        "seconds": 2.0034581128747795
+      },
+      {
+        "frame": 423,
+        "seconds": 14.124379695767196
+      },
+      {
+        "frame": 786,
+        "seconds": 26.245301278659614
+      },
+      {
+        "frame": 1149,
+        "seconds": 38.36622286155203
+      },
+      {
+        "frame": 1512,
+        "seconds": 50.487144444444446
+      },
+      {
+        "frame": 1874,
+        "seconds": 62.57467505878895
+      },
+      {
+        "frame": 2237,
+        "seconds": 74.69559664168136
+      },
+      {
+        "frame": 2600,
+        "seconds": 86.81651822457378
+      },
+      {
+        "frame": 2963,
+        "seconds": 98.9374398074662
+      }
+    ],
+    "contact_sheet": "C:\\Users\\jeremypogue\\repos\\property-design\\output\\construction-photo-review\\video-03.jpg"
+  },
+  {
+    "path": "C:\\Users\\jeremypogue\\repos\\property-design\\sources\\construction-photos\\Three Oaks\\20240925_234214.mp4",
+    "fps": 29.917158271152186,
+    "frames": 928,
+    "duration_seconds": 31.01898888888889,
+    "sampled_frames": [
+      {
+        "frame": 18,
+        "seconds": 0.6016614224137932
+      },
+      {
+        "frame": 129,
+        "seconds": 4.311906860632184
+      },
+      {
+        "frame": 241,
+        "seconds": 8.055577933429118
+      },
+      {
+        "frame": 352,
+        "seconds": 11.76582337164751
+      },
+      {
+        "frame": 464,
+        "seconds": 15.509494444444446
+      },
+      {
+        "frame": 575,
+        "seconds": 19.219739882662836
+      },
+      {
+        "frame": 686,
+        "seconds": 22.929985320881226
+      },
+      {
+        "frame": 798,
+        "seconds": 26.67365639367816
+      },
+      {
+        "frame": 909,
+        "seconds": 30.38390183189655
+      }
+    ],
+    "contact_sheet": "C:\\Users\\jeremypogue\\repos\\property-design\\output\\construction-photo-review\\video-04.jpg"
+  },
+  {
+    "path": "C:\\Users\\jeremypogue\\repos\\property-design\\sources\\construction-photos\\Three Oaks\\20250413_173721.mp4",
+    "fps": 30.013874009123846,
+    "frames": 287,
+    "duration_seconds": 9.562244444444444,
+    "sampled_frames": [
+      {
+        "frame": 5,
+        "seconds": 0.16658962446767325
+      },
+      {
+        "frame": 40,
+        "seconds": 1.332716995741386
+      },
+      {
+        "frame": 74,
+        "seconds": 2.465526442121564
+      },
+      {
+        "frame": 109,
+        "seconds": 3.631653813395277
+      },
+      {
+        "frame": 143,
+        "seconds": 4.764463259775455
+      },
+      {
+        "frame": 177,
+        "seconds": 5.897272706155633
+      },
+      {
+        "frame": 212,
+        "seconds": 7.063400077429345
+      },
+      {
+        "frame": 246,
+        "seconds": 8.196209523809523
+      },
+      {
+        "frame": 281,
+        "seconds": 9.362336895083237
+      }
+    ],
+    "contact_sheet": "C:\\Users\\jeremypogue\\repos\\property-design\\output\\construction-photo-review\\video-05.jpg"
+  },
+  {
+    "path": "C:\\Users\\jeremypogue\\repos\\property-design\\sources\\construction-photos\\Three Oaks\\20250226_094011.mp4",
+    "fps": 29.988467445236303,
+    "frames": 1568,
+    "duration_seconds": 52.286766666666665,
+    "sampled_frames": [
+      {
+        "frame": 31,
+        "seconds": 1.033730718537415
+      },
+      {
+        "frame": 219,
+        "seconds": 7.302807334183673
+      },
+      {
+        "frame": 407,
+        "seconds": 13.571883949829932
+      },
+      {
+        "frame": 595,
+        "seconds": 19.84096056547619
+      },
+      {
+        "frame": 784,
+        "seconds": 26.143383333333333
+      },
+      {
+        "frame": 972,
+        "seconds": 32.41245994897959
+      },
+      {
+        "frame": 1160,
+        "seconds": 38.68153656462585
+      },
+      {
+        "frame": 1348,
+        "seconds": 44.95061318027211
+      },
+      {
+        "frame": 1536,
+        "seconds": 51.21968979591837
+      }
+    ],
+    "contact_sheet": "C:\\Users\\jeremypogue\\repos\\property-design\\output\\construction-photo-review\\video-06.jpg"
+  },
+  {
+    "path": "C:\\Users\\jeremypogue\\repos\\property-design\\sources\\construction-photos\\Three Oaks\\Untitled video (3).mp4",
+    "fps": 30.0,
+    "frames": 6641,
+    "duration_seconds": 221.36666666666667,
+    "sampled_frames": [
+      {
+        "frame": 132,
+        "seconds": 4.4
+      },
+      {
+        "frame": 929,
+        "seconds": 30.966666666666665
+      },
+      {
+        "frame": 1726,
+        "seconds": 57.53333333333333
+      },
+      {
+        "frame": 2523,
+        "seconds": 84.1
+      },
+      {
+        "frame": 3320,
+        "seconds": 110.66666666666667
+      },
+      {
+        "frame": 4117,
+        "seconds": 137.23333333333332
+      },
+      {
+        "frame": 4914,
+        "seconds": 163.8
+      },
+      {
+        "frame": 5711,
+        "seconds": 190.36666666666667
+      },
+      {
+        "frame": 6508,
+        "seconds": 216.93333333333334
+      }
+    ],
+    "contact_sheet": "C:\\Users\\jeremypogue\\repos\\property-design\\output\\construction-photo-review\\video-07.jpg"
+  }
+]

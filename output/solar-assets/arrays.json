@@ -1,0 +1,365 @@
+{
+  "installed_count": 84,
+  "sections": 2,
+  "panels_per_section": 42,
+  "owner_count_confirmed": true,
+  "columns": 14,
+  "rows": 3,
+  "arrangement_basis": "Three portrait rows observed in supplied construction photos; 14 columns follows owner-confirmed 42 per section.",
+  "tilt_degrees": 30.0,
+  "tilt_status": "PROVISIONAL - not measured or owner confirmed",
+  "heading_status": "PROVISIONAL - south facing for starting placement",
+  "location_status": "APPROXIMATE - near gap east of barn and north of owner-positioned storage; not surveyed",
+  "support_status": "Representative timber posts and steel rails/trusses; member sizes and spacing unmeasured",
+  "module_dimensions_mm": [
+    2278,
+    1134,
+    30
+  ],
+  "module_bounds": {
+    "width_cm": 113.4,
+    "depth_cm": 198.78058698209514,
+    "height_cm": 116.49807621135331,
+    "tilt_degrees": 30.0
+  },
+  "width_cm": 1620.1000000000001,
+  "slope_length_cm": 688.4000000000001,
+  "projected_depth_cm": 596.1718879652077,
+  "clearance_cm": 60.96,
+  "gap_cm": 2.5,
+  "arrays": [
+    {
+      "name": "SOLAR 1 - 42 panels - position approximate",
+      "x": -4778.384704942557,
+      "y": -962.1424514408546,
+      "angle": -2.775330659901649,
+      "ground_elevation_cm": 3495.7471,
+      "terrain_samples_cm": [
+        3495.7471,
+        3490.6293,
+        3501.5142,
+        3488.7187,
+        3502.143
+      ]
+    },
+    {
+      "name": "SOLAR 2 - 42 panels - position approximate",
+      "x": -5193.182727019078,
+      "y": 119.2744424910863,
+      "angle": -2.775330659901649,
+      "ground_elevation_cm": 3466.8818,
+      "terrain_samples_cm": [
+        3466.8818,
+        3468.3664,
+        3478.9555,
+        3453.411,
+        3466.8167
+      ]
+    }
+  ],
+  "panels": [
+    {
+      "row": 1,
+      "column": 1,
+      "x": -753.35,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "x": -637.45,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "x": -521.55,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "x": -405.65,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "x": -289.75,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "x": -173.85000000000002,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "x": -57.94999999999993,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 1,
+      "column": 8,
+      "x": 57.950000000000045,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 1,
+      "column": 9,
+      "x": 173.85000000000002,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 1,
+      "column": 10,
+      "x": 289.7500000000001,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 1,
+      "column": 11,
+      "x": 405.65,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 1,
+      "column": 12,
+      "x": 521.5500000000001,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 1,
+      "column": 13,
+      "x": 637.4500000000002,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 1,
+      "column": 14,
+      "x": 753.35,
+      "y": -199.44565049155628,
+      "elevation": 291.26
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "x": -753.35,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "x": -637.45,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "x": -521.55,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "x": -405.65,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "x": -289.75,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "x": -173.85000000000002,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "x": -57.94999999999993,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 2,
+      "column": 8,
+      "x": 57.950000000000045,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 2,
+      "column": 9,
+      "x": 173.85000000000002,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 2,
+      "column": 10,
+      "x": 289.7500000000001,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 2,
+      "column": 11,
+      "x": 405.65,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 2,
+      "column": 12,
+      "x": 521.5500000000001,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 2,
+      "column": 13,
+      "x": 637.4500000000002,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 2,
+      "column": 14,
+      "x": 753.35,
+      "y": -2.461392238570962e-14,
+      "elevation": 176.11
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "x": -753.35,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "x": -637.45,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "x": -521.55,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "x": -405.65,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "x": -289.75,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "x": -173.85000000000002,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "x": -57.94999999999993,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    },
+    {
+      "row": 3,
+      "column": 8,
+      "x": 57.950000000000045,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    },
+    {
+      "row": 3,
+      "column": 9,
+      "x": 173.85000000000002,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    },
+    {
+      "row": 3,
+      "column": 10,
+      "x": 289.7500000000001,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    },
+    {
+      "row": 3,
+      "column": 11,
+      "x": 405.65,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    },
+    {
+      "row": 3,
+      "column": 12,
+      "x": 521.5500000000001,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    },
+    {
+      "row": 3,
+      "column": 13,
+      "x": 637.4500000000002,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    },
+    {
+      "row": 3,
+      "column": 14,
+      "x": 753.35,
+      "y": 199.44565049155622,
+      "elevation": 60.96000000000003
+    }
+  ],
+  "supports": {
+    "x": 0.0,
+    "y": 0.0,
+    "elevation": -30.0,
+    "width": 1620.1000000000001,
+    "depth": 598.6718879652077,
+    "height": 430.32506350946113
+  },
+  "ground_status": "Existing historic LiDAR terrain at center; posts and current grade need field alignment. No pad changes."
+}

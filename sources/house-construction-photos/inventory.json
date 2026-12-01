@@ -1,0 +1,1076 @@
+{
+  "album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+  "complete_album": false,
+  "images": [
+    {
+      "number": 1,
+      "file": "house-001.jpg",
+      "width": 570,
+      "height": 428,
+      "sha256": "2e829956af5a47cf7394596dbf779e94eebce1c83142b96ae39742afb7555d05",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPpXrkjJqgjaD9tX5EItjQ7pLg2SdH6TpWflMudGlRHPHMNhmm1rEfiPpBxYnkiWXOWeWRDn11H3poWaa1wsm4SUT5giT4QwhiPk4vwQJYbiYKLqx_f=w570-h428-n-k-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 2,
+      "file": "house-002.jpg",
+      "width": 657,
+      "height": 370,
+      "sha256": "462a7e8823926ead4c7470a52396215593792f0b6c7906b1154e53c8fbcc4388",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNjqRPdCSFVIS6735V8mLO7ouyf6qu8JnSHhw9zmGxxj8YgukMWJ1Qjao8y7tlOXIZABt_joCSRLNt72n1sdIE5tBhBmOr2C_NGdmTV6Pe8VhWCqRoM=w657-h370-k-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 3,
+      "file": "house-003.jpg",
+      "width": 519,
+      "height": 389,
+      "sha256": "d039c2fa35715a0a46c6545983bea906076e03faa4d2c595617df7b40c047178",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPgUh6hsmXkZS7qpQxApr51yd-AAmy7VGx-onuXRhAyEzW1Uy8xm7QWldKPvnq9ChfWwUmz5aQb1I3M5N1065DergRFeDOxWWb7PnkrOKh8ke54Aj-f=w519-h389-n-k-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 4,
+      "file": "house-004.jpg",
+      "width": 642,
+      "height": 428,
+      "sha256": "2d30f75761ebe63b68dc81a749b5442e45510c57cac750d4c1f9b57d6120aa15",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczObgurEuz-WVpKLLOe6mjT72RiUOAi6A75yebsi9ezgROD-oTbn5LlQ42qot_jov0ZYbt6T5_1-6JpbCD5YIk3l_fG244qiGjIVWBmzRuZK-o2f0wQV=w642-h428-k-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 5,
+      "file": "house-005.jpg",
+      "width": 555,
+      "height": 370,
+      "sha256": "b076de9438322b4b51d327068700a55754768c0719e20a045bbc323f4af157d0",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMymeyuQHfFTWY8KFPVvA4aAVlMCQO8cyssEK8S6J-0l1FuwA30bbfB6tS51UONIbCIOUMgFVKvFL41-3R7nBOhZkJ7EKi__meBbxsYKJdi_M93CXhQ=w555-h370-k-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 6,
+      "file": "house-006.jpg",
+      "width": 692,
+      "height": 389,
+      "sha256": "ccf70824cd3fa7b86675b918a5745d37e129bdb0bcd70e4b63ab7213be0b7922",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczN9oBAkvZxzDPrC6B0WqYPGkEU0kAh1-7RP0AW5I5IR9xdq2JH5a3FKggymEEUG8r-BweW2Lcl2VTPGNj0Pg8c1x8sI8am5GDZcxaT5EPaGNcX_FlO9=w693-h389-k-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 7,
+      "file": "house-007.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "e944a9333daf6abe45e59cac0d6b225a347e3791972fa79c352060367ce5e175",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOsA361Pb8Ra_-zts7IHJNjttLKg01gv-l0P8idpnmcWtdcVD_Q_rfGXmln7ruAmluWdYxj30QmF0rlVTr-ipd0c8HrCUwKD6JzSknpL6Wt_0SIZgJ1=w403-h302-n-k-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 8,
+      "file": "house-008.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "96fafa0c96a1d4c21fc8e35d1a1a378d162b10f5a2817663c02fc59db5c81bba",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMM9k9edcp6USyB3NLr2phQGz9Dl0hTRd8k9XD6b7Uiufew7pXvQu2tFcK4mZuKy_GBsIepoRU85Si5Wj5VcWXPVncA_DmI4cNT7BmZxVynhHwVv6gV=w403-h302-n-k-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 9,
+      "file": "house-009.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "7337402b38ea31650c56026c768248db343d6faa081ced26d8478c4097e9c75f",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczP1U827bdFP6CkuZjPtzymEXYCyn7DY9viG4wI6jr3dap_NInoM7uYzn8oJ70Y0pyd53V0CN5JoatAQQb2gaTPv4umVYQLoMHcSDY5Mz_fbdPCD9hKo=w403-h302-n-k-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 10,
+      "file": "house-010.jpg",
+      "width": 606,
+      "height": 341,
+      "sha256": "c61f0f1c36969894250e356c4750302d27f294ee31ee8fcc474c844473f45178",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNhTvaN6vqQAB0vwEJqq6jQMGTgunoZPO24a8lDwUzWQFEyZfAD5Kd5mG_TiRIqQw2izO86_UwT6UYVtkK1OPIJcWs2JBNTiisiaPAdAhX7AYcKYj34=w606-h341-k-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 11,
+      "file": "house-011.jpg",
+      "width": 606,
+      "height": 341,
+      "sha256": "47fe11d03e47331a9f18e88436a64272ade44b9639cc47eb184cbc56279b2e6d",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNGeGisfqJVORiiRQCgmobRXKwW2NXuUUA36dUnbWWDUfTTbMXO0zSlBrckIaYGyq5cGtwveN1TEtpeskofSoBYUErFpZQgr05qfBCS6f0ZMTgzw0dp=w606-h341-k-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 12,
+      "file": "house-012.jpg",
+      "width": 399,
+      "height": 299,
+      "sha256": "9735fe890e0aacacba5dfd7abfec9bbccbb92a105783fb961ee279e845bfa770",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNsVe8w0PlB8L1ouGw5588aQTyvN5o84JqwqgmpvQcnqPdJmn2zyQa8yndjyx-D8tz1dP7-YzT2RBbNWLaV7z8LwAtVOYO1w-qNC2Q5t6sdcz_AfSwl=w399-h300-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 13,
+      "file": "house-013.jpg",
+      "width": 606,
+      "height": 341,
+      "sha256": "1970a863e998a6a8f97772650ffa9768cadd1d67b132d6130e660bdb72f2e4a4",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOk35YwL97YQ7FypbiONlcEFDqqWGvfm7jfht-v64kEbz_c7BjJ5Irps8OGG_-ctPNNChg_Gm1GwrSeGx5Lkpj6R9DHHnxXDZ0_EGfBRzfLpbsGM75X=w606-h341-k-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 14,
+      "file": "house-014.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "b29b37147625c7a4df57f84c5ec86f78eb3aca85732e834a29dd8a30c7bfcfaf",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOPRaQu1CSr9xHPEivwOBjX29Hd-DycgOTr-qFo6nkCBKhjHW3Z44m5H9R7BkYo4QzADIhyZGy_micpfQgFZfRl0rLV9csj-JyeLQXJ59WYgnMRWD6D=w403-h302-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 15,
+      "file": "house-015.jpg",
+      "width": 606,
+      "height": 341,
+      "sha256": "08cd1e03e0bc90c902e0af68e40e4e686949092cd2ecc7df4ae361401af12358",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOYU1cqxK51F4PYZfoSxCHj-T1cgzKyTsI2TOYHkStP3Twb8Jcdnn0eDxgYRRH21UgATEcjZPHzyzbf7FEg_PrcWp_n94XNwcpkE67A7FgNLmS0zBC9=w606-h341-k-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 16,
+      "file": "house-016.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "eac2d0c7122827211e9e13343f74f83db3238dc144da1a15d9ddfee480bdee9f",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczP9Ib_0DvvabuBURDAnQhQ82dEFud1QWUHVksCO9L-ECCcAAf3UaYVjlmAHZqvod10VnpjmgoiatLXsIAdLq9VwkbmNvINgXO7SfbPua-U3e0ZCFjQL=w403-h302-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 17,
+      "file": "house-017.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "f78dfd81a19c3d39a669879c9369dbb1fa264e467b18036838f99f7308ef0f15",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOQw_u2H4-ujOQtZxrbMcZbFUB1JxYxiF3QX8uQ1izfzq1OMpH1l3hfvGMmfC8Y21VJr_iCtVVvb0NpS5j-OoXu0ACIvifgYndOFOWPT2AeZnwxzr2-=w403-h302-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 18,
+      "file": "house-018.jpg",
+      "width": 813,
+      "height": 300,
+      "sha256": "614b79d89fbbb2777c18423718daba3683acd25d9f5b51ad604d588374525c47",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczM0G3Sb3VCoRCUVL_lQPyWFcqiIJCXa0A6cvfVZpB_is_um03YNnRMmwslryZmXRky9L_O_fDCYZTOF7D-1eG4TFc7eYb0OKXtbJhfFFPtj4AsU2Fmk=w813-h300-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 19,
+      "file": "house-019.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "cf262ad3e74822050fc77e5685e3e89c5c4b742b928ebe2f22d0c382c30028e0",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczM4iEZanL-cnqF9_qfJeFd3hJT0px6zYQdA59l-zUbHq1LBvdwQmsTqltSDvjsfV5ZDYZFswn48P0GLCrZsh3OtZRZ4I3ZbZqghnnL2mbj7gVE0H8mC=w403-h302-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 20,
+      "file": "house-020.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "785145de1af0a14badc401493ba285cb5a173d96e06d10a0556c2cb910ed9611",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNWCDmHBrJC0_4GSiCUL1FpeGCQ5ORCF_u7cGvvlEpjd5qrURQXcM4lvaK_xJ-SrRFAY-m0E2T4rHw1oNC78P9pmdZzWB8F_OmQukyM6LIpchHB1MPA=w403-h302-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 21,
+      "file": "house-021.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "8b4102e9fca588f152d1acac117f5e8e69e2045c09a6a8b0cbf0c35420e412f7",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNOQvWCemjvjt-ABEEJpEMRSm9sIrWawQ15NTyXf82kscgUd7xUZxi2Ont8c5WDHEU-VIGvkpCqwPGcvqCSfVTrm-tVqYl6deAoiB3qtysb4xHPQPVA=w403-h302-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 22,
+      "file": "house-022.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "bee4065836e4a191f6581219ec3248278ca8b31de896c0a92b5c7c0db439b20a",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczME_i0YkowsyQ218P6JIEYHpHbEBF6FWXhNO3EtGJfUK8bqoz6jbQE7M9q0Cr1Em6MJX4Mgz94beYlb3zLTHmbPIhTmbxDucvXBMdIZ2qHY41ZMh6lC=w403-h302-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 23,
+      "file": "house-023.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "74eacc5fbb7f9b9b4cdbecd7b8dd403296723d1f111b9885e1c176f119f03cbe",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMkYbABcSRhRu3YLMJKp43YIq4EAC4RN0XOk8yxXEHTrFueIMvajjN42H53wNOTdbPyfE-Efe2EsLBetLnhsElYrNIxwcVwjD87Ni-U1_6GPpSuBmls=w403-h303-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 24,
+      "file": "house-024.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "1813b020906931ff225f5feb25c6dfb90054d73cd249e9fb1519be805a8c0f80",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPb06rQjTvpuyiy-3aXIDws2k93J8467lt-dMiBLBnYMvz0HyvScqrGTN-1FwiHaoYSmKiPC1TOlLu2k6Jtyq7YX0zYT0LiFDpsPv-lAvf4nOLszSnj=w403-h303-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 25,
+      "file": "house-025.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "aa2df8e70b88ed71e0298bfcd1ca2008ed4e86ab9fd0c9274d7b303eeb0a57c5",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPvPi_N6mU8wrDDXyfPY4HnWHZgeUUdrnCihuNAPYOecBRdtCjCOCdmdQyvRQ3VakkGvEJuk_cJLhcopcE6TlSyd9YTZsQaAIA56rblhedCVmUhKYOK=w403-h302-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 26,
+      "file": "house-026.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "beedee655646b8051b2516895147f24ec7f2677073a4a4b4c93c4b192caf5365",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNXCFHNg5FNaB_CxqvjqecKHWAyy3eXH-R3sepW0Z1cGLSQAjd-E8fUvaoGm06UY2RP6QZ1kc6y2ieVS6nTVYB-KsSFqXX5811BsHZlFsElEruIEH9F=w403-h303-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 27,
+      "file": "house-027.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "dc4cb26c8f1d3151f78a18502e2861b59b39157d2f212af34354c0434eaaa74b",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczO5AZ3Og520KdQI1TkSk9drwFYxcXphkpCpI2F1Cr3OQO5HV6TIs-1-5XyFMhxQFqFWQAEMmu5wVx0bRYQpq9QKbjccGQcBBI4n-ae82bp_E16V4t6Y=w403-h302-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 28,
+      "file": "house-028.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "d6ceaef8e041f810b8b7faf11b0772b8f8c09f53f4c70240a62c9a370678163b",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczN19MCLgkA4iwCUbc3ioI0sN0YJ7HODHTzMpWAfhjkq2jhldu-DWautag_genkAsuNEMqyNdGK12_rBVpzIuEOnEvaaZmQ5aoLom3sGWAurT8BYD5vv=w403-h302-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 29,
+      "file": "house-029.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "5017fe6aae9c78f1b4b31e3ef04ff6402f048206450db682779ea17634be7937",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNwwBHlmIqZjvsTcBtSSi_HMAGcvD01uft3IK6JmR-pqs2GxBzYQhS6892lzDSTKGTgUdbk2ke5ozJQ2KyA9iZCJUItQ5RZ4fBnckka44PxfSZrm-KR=w403-h302-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 30,
+      "file": "house-030.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "8a5e3c9a7b2c5ae180e2dddc84f9ffe87cd71bf825ea2302ab08f6f373f6fa7e",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMaabbYQMKTHsBO3rn5xecXoKjSjyjxQEqncq2zDec3JVHjja3dNpvkqDH8FHexB3DYvcpHTAqy0znGqG8yKViie4dfTjUsTycl0dm0AgJ-deSLoiHf=w403-h302-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 31,
+      "file": "house-031.jpg",
+      "width": 338,
+      "height": 254,
+      "sha256": "8f0a12ea771f8864b8af90897a312a423a4288562d04ac267468dafc9ad726eb",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNoR33-pW9uUl8HBdNEfDFU3AVrAIdiNcpSDwc9IkQ3jgcNInqbf8jb91X-9tmZPQ9z8iaWVVR8JkCCV9dI3-tc7vz1urJ6JYwIu2NrLlAL7FYzmFyc=w338-h254-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 32,
+      "file": "house-032.jpg",
+      "width": 339,
+      "height": 254,
+      "sha256": "a84fb5d2f0204c06a4c11e6b1b6534653616d498fdf433c7e992ea5cdd7de8bc",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPgvHoTncqFI3prA7e2-QZH4iwqa44WhNfRibHQ4_9w_FCWpm0awug3kGh1YTpN8SaK5jaAjhIt3i1d45tuOO-mCTbgmwU9GixKJ7BtNGEQXdE1XD06=w339-h254-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 33,
+      "file": "house-033.jpg",
+      "width": 338,
+      "height": 254,
+      "sha256": "bbedf1c96aa3297b3f08b823a21a8538a39df313207aace05bcb24ffbd15818b",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOSmnV2liYB6v3-I-0rpQHOUFWlCBPBKd98CPrVbzrhOppi9Gd2iiY9F9ipFEWLohZLUmDUBhs5PKqrheolt3GUirXmDF8n3Evby7W6MrjLKsMU4Iai=w338-h254-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 34,
+      "file": "house-034.jpg",
+      "width": 190,
+      "height": 254,
+      "sha256": "dfe19fc1032f977c4a275efd2d4e48659e109564e6d84cf1a385e11dc273aba0",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczP2UJm7Nu556T4g01kCd4UHIPb8LaA3sD-tu6kPVhjc3yma80c43NKaDeSbEme3NfUyemZ3QRuDK8MlfCftcuHA2kvHMl6YNnzhOxdlIT7J6zESGZQv=w190-h254-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 35,
+      "file": "house-035.jpg",
+      "width": 1217,
+      "height": 226,
+      "sha256": "2eff18d4c4d912ea711efa18f17bd3864fff1296a4b5e713d2bbcf259260a873",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMM41MF0sNHQoEVznbcWLf_E1l1_LNkFPrs7GzFJv5e9UMkomrX7EBF000dIO7_nh376HBYMT3ouae9IM7CBdpCwR-7rLBQjRx33fjaQImD7oCZzhCb=w1217-h226-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 36,
+      "file": "house-036.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "3d7c75bf686292c954e6aa9d27837b0e96a40837902a7bc8b493cbbe552edcdd",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPSh-kgVhxJLZO8sj1CU1sOx2AJSwQ2sbd4iliij15srH_eAZkMPIPnGSptVSygv1PqW8MTz3pd_9k8Wd52C3befMzI4qAWCX-9Oh1kz5Aihi8bdZSt=w403-h303-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 37,
+      "file": "house-037.jpg",
+      "width": 417,
+      "height": 313,
+      "sha256": "0cfc4e351b5b813399168db7fb5f99a40fc78223de03cebccf23fc26707396f3",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPVaWHNJUW3wexW_5fMlE1gx1UDmKe38m2lAOoNO8kCIchghSIfh_Mg9B0_2ifnFRp_qHPrn7GkuDNDXZDQ3FP9HDyDi6Zy9N0_tvuv4BQuo45ocy5C=w418-h313-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 38,
+      "file": "house-038.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "84ff770c76dabc67c5d737fb3a89776e460b173fc20cdcccc0e809046ee9c989",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMBX8Hw-nAiD4RV6KanoKKOfirUdoy9O02WR86ZWzyVCHLw-X--PkoQRz-70MR61FfRSDv3PweNfnLWA1iNjRcFH_Jd6Ls6bFNV5oZUfSFpYzHAD9mS=w403-h303-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 39,
+      "file": "house-039.jpg",
+      "width": 235,
+      "height": 313,
+      "sha256": "7ca82bd3c99fa795744b1a9966e76b038362212dd5e155974c0c61014fe4dc88",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNwzJKr3sX-0T0OJc5UnSfhxx1h2lGs_ahiofN_CLGLBQA14Cb7vjMUxo_RKczHyfmENGkXG_yPCFSyXHAuxGR4_msXxDzbsAQmk61HFT7UjCnP3K4O=w235-h313-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 40,
+      "file": "house-040.jpg",
+      "width": 403,
+      "height": 302,
+      "sha256": "14e17fcc39f4576146eb1d982e6707831313850f6baa51493e9fe8aa067ec0a4",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOU_U4GU1kSK1PmY6iWnuc4AasJJIhWB7hvYAtthA4HYVwFDckU1zXKSbU-DDatCsIh24LgK7APmLmGnfTgfgREkNRwUNsD-bRvl-5hMKVCK1yKDNyd=w403-h303-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 41,
+      "file": "house-041.jpg",
+      "width": 301,
+      "height": 226,
+      "sha256": "d77a763ef48afaba09bccaebbdfb4a2a10b5c46686307a8ca31eeafa8b226a7e",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNzl8HAtC3WrpH66oLZh6-urt_TsqX7PkRItUgwYrtWEaS1D5nMIRRTZce21xpv2Xt8BcG57Qu1NbTf0T4BUTmTNjewvaIcUu5wTiqzyCf7FNDV9Sxj=w301-h226-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 42,
+      "file": "house-042.jpg",
+      "width": 556,
+      "height": 313,
+      "sha256": "8bcefbcce7fb05e7292a3fb8e6d2b329185d2650972cb865ed51870c4711167c",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczP06FgyWkgz2dXY7LNI6OixMdFTR73wXCGJAZuChzoh0idzo0H4IffhM90-iFl0xzx7qzunHDIiidbfmSpBcA8pvgF_gMrhpn66jZ2N6OKYnZu8fA7J=w556-h313-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 43,
+      "file": "house-043.jpg",
+      "width": 302,
+      "height": 226,
+      "sha256": "afb83130b37d64a590e078448dc7fdff933653b752439d0f53a4f1c28d4d1ce6",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOkXf7fGFS4hGQ8_cslQpDJxLV_Qk9ULJZa24uQxMqHreqDbSVRKJ4tNqpuovLKVLujZmsDIoCyjFdEMcjxlBd5YVQmIpqQNYqiMsA4T4zBc8pol8HW=w302-h226-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 44,
+      "file": "house-044.jpg",
+      "width": 301,
+      "height": 226,
+      "sha256": "44d9c198cbc7132d5aef60a87401c833d4377f416107cbeeee24c151e48002f7",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOqzzUO_hfyh5H1kMrXyQqtVa9K9AlSNLDyEuI0OTEJqwkQh8mmMMOoc-9SdWaRyYwSDFVBR7ga7mYBPFD4GWtfWJ46iI-qScLlJ5kIvnPzDhrKhXV6=w301-h226-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 45,
+      "file": "house-045.jpg",
+      "width": 301,
+      "height": 226,
+      "sha256": "9a16bd6da6a7df1d2a9a7ac1c6621a33c309f90bfffd464c9f852d6a30c60fca",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPL_cdaN1I21xGgjebvb_NHF6LOdDyyntuKz5gL-3IBpXfG373LyNk4753fUVTxGXf3WUf7bjVorCZg0DnR2jxBEYw2Qk1dTYxEwlBlfroKp5nERyfe=w301-h226-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 46,
+      "file": "house-046.jpg",
+      "width": 522,
+      "height": 294,
+      "sha256": "b065682eb1555404272e6e7bb15af08ac865737c7add47577b18c235f74c461d",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPK0j0ZuWRCnbH_ISoE5qTdT8iJvoO09_uzp4NU9kevCKYQevu96JIi3t3vUt5AetOrnMaXNJcoErETyEBf6gqEzFeWwvhm-Tfae1F1p2hSGsglCS8S=w522-h294-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 47,
+      "file": "house-047.jpg",
+      "width": 168,
+      "height": 297,
+      "sha256": "f10c8ca43d70a5fe24f99fb8150d76a55373c77ad8c25e373f5f3460da91a466",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOF7BjG0XiJ48m2BxeIF0Jew3rfL5hHzSngdk_k86svqLgQt_pd7nhCmdRw_CUIFsybmSQfNq-ExCxKdGHOwv6OOXJgd-TGriIjzciTaN6MmtS7L5WH=w168-h297-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 48,
+      "file": "house-048.jpg",
+      "width": 522,
+      "height": 294,
+      "sha256": "cf80ac68f046a178d2b4b128aeebe188a6224e0099ee6b8084df9adbf2c39ae8",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPUFbiwA0Mtssr3hZuj1ru5-EZ_Vx4PBvlES0RZGJh9bTsg09ys02VZMAesVl-DssCLUko_PaUIEYEtv8WL8i_qQbD3fUALhe44crk1CZGpwVXMcu5z=w522-h294-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 49,
+      "file": "house-049.jpg",
+      "width": 168,
+      "height": 297,
+      "sha256": "1c2d5192bc085678052f83a53df3c6951e4438cd2ab29b2eadd790c6e942600f",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPXAHznM_JESJlhEkp-MnNZm-UXnBVihtxuI7MLw0KJEi58zGUBtKtdjUUgYciyr40iRHmI3BGfMSQ2JJeiURXuZ1idFPD9DltGonk4sCVaXSeTzcWf=w168-h297-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 50,
+      "file": "house-050.jpg",
+      "width": 528,
+      "height": 297,
+      "sha256": "73ab9a8416cef163d4a47c7373dcaf7e120ba2f5643a81bb0bd1aabf4107e5d0",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPIG9a2sqZwnGLOX1ea0gvmXSLI663sVn3nB05ovFdNMDwGyVrEKH1OBJKkRP2zydL4VqqAynhN2YRNA7xmGaLelqMKhrD7_coTgpXnOPqMNBySWYg5=w529-h297-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 51,
+      "file": "house-051.jpg",
+      "width": 165,
+      "height": 292,
+      "sha256": "064ca30190b9907d90528097d3d79c76b7b265e0e6da8f7a2c7db4af32deb12d",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOBuElgfGyiK9Be6TCYC6ZvYD1RQB54zcV-drb9qwy4WvjwG-nYpphntfrCP4LL1FOgTu3dgYls1FdA0BsFnMJzb6CwfrpbKGQzw2WlSX9XIOjrjcCD=w165-h294-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 52,
+      "file": "house-052.jpg",
+      "width": 168,
+      "height": 297,
+      "sha256": "ece8fddb1e05b8cc1f5733f841fc2b49d285b7e39e97557e41c243f32e8fdbbc",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczP7vCljdMVKXv-JCvabgAKEJDXvyhnwGZgH8nZ71qNSpvP2glFilWWKCYN2tke3EefGwtwyKam1_iNFTGya16sIVbEpsSUiOJ7T8DQO3gmObwEZ8m-n=w168-h297-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 53,
+      "file": "house-053.jpg",
+      "width": 168,
+      "height": 297,
+      "sha256": "a983fb0b1031364295c63fc92577841a6b92944be15ad1092be16c776d808827",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMtgf7D7SxgtFC__Bdony69h0qm8cCq57Y-k_VGkzFTMtj76rVfuKjazOO5w-KUMjyLqB4gVEPZ-yXXyy6wJbKzYZo5sFViSAzJrQLW7j-H8rnaWf82=w168-h297-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 54,
+      "file": "house-054.jpg",
+      "width": 403,
+      "height": 268,
+      "sha256": "a618804eb16c93dfdf9b33e97ff0fd17536ed5833c1ba8afe463e8c5d08e54e4",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOmWylWN7jhneuuCNxa1PDQykm9Z365VMxox15wV6u8FS3DJrCghjqFW_aKwWmOwGrrDA7VhfBTtQiKtMbVzQNxnSI_GMgpsiaiq9WlLC5DgpUYIkmX=w403-h268-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 55,
+      "file": "house-055.jpg",
+      "width": 403,
+      "height": 268,
+      "sha256": "57424c782318417da87365ba3197bc63e6480862d81f42f1e75282cc7e7e1957",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNh6lmeli4frfsiNniHfnjla6YTDY2rDEZH9y1rMJUrisY6kiyF_hDB92Mlbt5NguHJtMVU54x8BO00q5YDV69ApxWNJUoV5RPrpaQZaOUgnhKh22H8=w403-h268-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 56,
+      "file": "house-056.jpg",
+      "width": 403,
+      "height": 268,
+      "sha256": "70d3c6bb37e0940ed5571a777323f72e26b8f3e04705fb7ec166367d7350aacd",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMtttBW4FCx3uhOHgk5hKObILyh2vz536CgeuCUhJoQwBhIe_VQRlAk9c9gG-sT2SXD_L_LPHW9dMu0Neqd_gyk5uf29U9Xx5jhXuS6w-iaOv6ccrIZ=w403-h268-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 57,
+      "file": "house-057.jpg",
+      "width": 606,
+      "height": 342,
+      "sha256": "3e1f9580784c1898356cf83cf57c0b26a4e4b6080938af836f946943d0b2a2ab",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczObgS4l0LeFT2iOUyKvPtVVgz0SVUe9UavnwTHmwXow_3aBMxNRF7n26fUES-WV05Mk9lquz_x2UJ-KFdsLKM3hl93Myp3DDW0Ql6JHsPmU6zpdeXGf=w606-h342-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 58,
+      "file": "house-058.jpg",
+      "width": 403,
+      "height": 268,
+      "sha256": "88b00ec291a44d509a9d54268f0b6485c0aa9e92e1a2b53e3572409dabaf934d",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMjJZTKPu1h93k6QK7UqkrtxZvfSyQFl08C7ctNOPJxOIaVkVZu6mILkiqCXx7To7onbkz5QXdA28D1iEUMzNOmpElghjoA0JPSve5ECl60TtaPF6br=w403-h268-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 59,
+      "file": "house-059.jpg",
+      "width": 403,
+      "height": 268,
+      "sha256": "a8165f79b0e0560b3fa120f15f9a1a3d737bc84c6e6a3971a688cecfa6769ab6",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMBk4KksRAcTbeOkSfxlz0oCO2ed-V2FIn8ch6tSmhIr1ke2BZ1HjwynfI2X8zMTpAclQx0fYtjYC6V1CoEKjKP4_LsU86xC4gbcVKdQzjrH2YqjABC=w403-h268-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 60,
+      "file": "house-060.jpg",
+      "width": 403,
+      "height": 268,
+      "sha256": "a4a0c639cde24fc87b2a47d2fa6675b6c7916c78d6babbc25c3ab5cdb07c55e0",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczM63MBFWNgWhHiabFm7WSIFp957SShAxtaxqXRErecRjvueqfsti_hT8vLJJyp9Ymo9PmJpbS-lIsXO6XBFL5JpUPEWGTVaxrsEeG43EDKzCy1KlTqi=w403-h268-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 61,
+      "file": "house-061.jpg",
+      "width": 266,
+      "height": 354,
+      "sha256": "a12aa17fb8fc7971a20c80ef4c1b3b8d4150476198ed285d4d3ad7a9297e4c4d",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPI3EyXG7vEsIlOsPgBKgTzVU9-3znQfkzyrqmgZMtE86WvB6kol7gyFcmcRdlIF6qK4cLiDkWJ8t6tdP-_z5V2Y5H5S_9pZdnODHUuyD9Jz9kjEApH=w266-h354-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 62,
+      "file": "house-062.jpg",
+      "width": 472,
+      "height": 354,
+      "sha256": "59999f6c879937a3f0c82dfce76ac33c4615e9a49ca1fc78957560b72a138ea7",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOtvlwzX-hDGOewOImegwr1PYP-RtAQUnGYDHmMg9q4z6aQ2WWJWyUf6W8tSucyIPlU0kFKu481QUGdRVK2CiK-dRyKWTtbDdrc0hSKWo4uTA2P9q8r=w472-h354-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 63,
+      "file": "house-063.jpg",
+      "width": 471,
+      "height": 353,
+      "sha256": "8c8ce7352dc2348608a1006c7981d41eb07813f7d087df164f305a7f25f452e4",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPkG0bbGiy3tJvOY5uCeca3C0IGmTvNL77NxkV7HADxGBoqJVbPmbkKv-F0V8vQAsjLhVOe2dLJM1JR4WPQpdOA7fWjpFl4nkWH-qI5-8D0a7BEMFwk=w471-h354-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 64,
+      "file": "house-064.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "aee683686512ca4745abc60f48b0b35aacc51f9f979f5307e1adec059630dc04",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOM4BjSOt1ARgGmA-FO-n0z0w23AgNSNuPGpiwfeIKKg7i_zCF3GN4tTvi7R-FWLa76ycha0v4V-Cfhatq66tzl87uhQOvSvZvk_7xB4GuavlPVm3ie=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 65,
+      "file": "house-065.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "f100482fb070909fd08fbbbfbf32b2ffdc229b44aecda627d64f9a91cbca4da4",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPDofvRW6xcNqrUEcQaJfnboj4Z3rORVQDamCRULzyK7lw3vj_zQSV-hsPPfva11W7KRH1VVMpVERq7Q-QUjADGp-WLKsa3DPBPeqh8ZZp5AM5POGgS=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 66,
+      "file": "house-066.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "4253c41b7f6321aaf088848aafbc8280e341311355aaed4ef1c5a0a8d6cddaa9",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMFjd5uikewfCTXqiKfxDn4W67cooPrZ7SiIj8fIcLnlBvmSLmjBCf4eWG7IdhrF3U_fU1t495fBW1800i6fWxWdOLY1iinJstg4QW_stsX_BAHCVQM=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 67,
+      "file": "house-067.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "7286f303e31d5aa625f8d41d5745999d9bed63d954202fa770bb1c4bab2924a5",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMj1n0qX-STQIB8Cl5uklcQ9DvAYx5rIJoCg8PkAh6KiQVgA2q54Oq14y96TfREDvPtdD0y4eMK16UeKlnHz4NDSHogVplJsyjkYMczOwWNkRWyEqUw=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 68,
+      "file": "house-068.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "b016b9d0633185b7771bce829f97f824537fcbebd9f579f3b7add36618e9651f",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNsUvXmCLVZXmgE-xoykB7XDM-ARgM1s4YLdqj1BTHXX7D6VOUuVF9ulEkQ-MFmQ90oVjxemKtKMakfxLsaj3SfQwLC0hAgav28oAgKrileBNOhop8t=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 69,
+      "file": "house-069.jpg",
+      "width": 395,
+      "height": 296,
+      "sha256": "302b5603528db523cdfd18de2504fbb6975e4960bfeab4ea609c7aa5e8f22f7a",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMq-1fRmfXYHuWiJa_M7EGdJPio89dMd_xR28EqPfWu9b0zallEG4qKSKEboUX-oLZ2ZbAn0IA-Qkrl-lDgcxNCcAzhA2AuaGQpmtjpSKGRlClmH-BA=w395-h296-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 70,
+      "file": "house-070.jpg",
+      "width": 407,
+      "height": 296,
+      "sha256": "2ac95821d7cd5658a4710136884832031772f97c3e36cefdc9450b1d7d753d36",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNusSTZ4TsvdxZxtaKS5AMH9VZlO8bW-pxMTZJkk4hMRche8Q9Ujekn78HerADm30DKGhXIH92Tjmglbs3Q38gGoVyWbZXvIG67mrRJY7G_tbl3KDYS=w407-h296-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 71,
+      "file": "house-071.jpg",
+      "width": 407,
+      "height": 296,
+      "sha256": "814c28087ab1588ff340dc2d5ff2431f69e255926bb9098a04ffb6d5676a2bdc",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOBA_d12XCzWfPosdvu35VWEYhFRuR6Tzv3DFRuBoomlHQi_wIlm3k57xyJTE_f45G4lX7MVn6KqbsGV4l3F9jxB-vwByvs5I1DQ5tdzwoX2HZriz5A=w407-h296-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 72,
+      "file": "house-072.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "952b4569d883dddbd48814634180e8f166bebcab6f59f04894e73671dea1d198",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMLA05Tj-G_XgNRe4_fg2JwVGpxAm-H64nSmIMCUsXQKejwIWFGKNjwAQoYbW7VCvLKCCpw-_WDB6IJCDJZjxMDl3-W8k9zGvODUk4NqyTXwbNADjnL=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 73,
+      "file": "house-073.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "6c336b80050aed3535764d8247c2451f7da80c8ad9edb5dc2572e86e3d4ef6e8",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMqZPtGhOeWmtGmwKKIbMSjfewZPt3eWrqQdvmsYVt46AJY99L8RyAILdF3Eqk2Cd5-3iVf-Aedb67DPrZgxTH6l0lNX7iDTqVsC8yRAExr8IMpnKgH=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 74,
+      "file": "house-074.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "8b28cb8f2de99c84ac00cc8ea3f0c9a4a8d1eb210e1046751dfa41aad44407e2",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczO8a3x1JwdJ0wlsfDhxoqj5auVLMGxhuklhDBMv8EKao0Qs07uN3aAfQEGVNRwL27WQVvWTgHSXTeJx8mgcfo2LpTmNOozPuipvZPXGjpXTwRm16xvz=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 75,
+      "file": "house-075.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "beef2459b51b48a154b91328f4eb3bbb89220565eda4382a74424116afc2e4db",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNl__u1DFAKkNcw3G6W1AG8ZX9eAwAjBVUoiMTbNicmaJ6UjDKGo0bIacO3GoN3lUsQ4lCYsJRuApPLVQqRFuDA-l9bpw2w3Pl0GRqGGueepWsYDnDd=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 76,
+      "file": "house-076.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "a616c3df1390b981117fea791628d07ef7818cd640360e5dd9fa7611f559c965",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczP0YwTvHLkg2qjQvxKfntkW3RpB980VKhI7Psy2Z2o3y84_Y6sPpRI_aXdVDI3Fczjt8aqgPBsRJ6171TPpbxb_RtJpcJCnUPmjIMBODq5F4Z0CqPYC=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 77,
+      "file": "house-077.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "847b13ebb8b08dfcff7eb0c2bc6c18caecf940257b80ace29fa9af01e33b0183",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczO9Miv23GSk2WG5SHIYchiJzbvNus9El1eE-sKXcZ4pCvgL86UVtlU5LWxT3xVrKlu6MOoiQXgrEWF-LyNGUYV4d3UZXZdhpgiWmjP5qeKyVpf0A6I3=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 78,
+      "file": "house-078.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "fb542de6bc32e6225ada4088f751008dcfa06149274bd5e16ba11c07aa66fd11",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPH5ReIMPMjFQTT6zuzftrpu5g0M-HJin28BRElkn9_pIIcgtTeYSRXMG2NtPRNn61rBE_gIuJ98n2pqe-OnmFXw7x8vXX6oc_yd1P5ulDhOY4Nke5j=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 79,
+      "file": "house-079.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "a951fe179a07312cf93d7f608451c38356495a449437bd2707a664045bdc42c7",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMkSc1VDDNMgsks1lyKu01xYV3GCaKhzEyXpNRJYvjYdbux-zBPuwr3JFeJkqYwOVPAWT_2fFNHPznvSZNQEdCEUKNAZuwRywvNsfjgNeUFeW5o_cLA=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 80,
+      "file": "house-080.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "ea2cfdb7a9893fa05682b2d16a53cd52a375dfc934e150bb7112d9f323412551",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczN-9h1r2bh1rguWeqQC-RCYv6WFgHuMenqAUh8HK9UnRbriqWZb_Wy_ffz_x0bhVLbojK58JdIdw9iS-EoUIIph7EVdM1LFtAIDpmn_eluSslwphriV=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 81,
+      "file": "house-081.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "53579b33d9b4001d2239dbc4d14d58ceb76205228ca2fe894000561460be397f",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPvxGdI5nnzjrn-A6UUTy7TXa-UsdDAu82HISNjf3zeY--OIqle4M-cKrBR2YLFGl-n2cdOOORDtV_S6Tc_yRZHSPP3JEoq8sRW3lxovejcma0o1tb0=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 82,
+      "file": "house-082.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "244213163b941cda2ad99f01c8d761de6b5fb0e44c94620cf6f34de6a1cd63d8",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczN1CYivJMeMJo8QOL73z--7G4v0A5M6A23hXdXYkDqjZjDONjLrPBcjKX6Vr1zQbMLB3PeuvmCfWfo1Nyiu1Nt0lUfdSlIKx3nb-d9EpUfV3Y8Qs0Ih=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 83,
+      "file": "house-083.jpg",
+      "width": 410,
+      "height": 298,
+      "sha256": "d729adca5b6d226890fbf62e10e739441e04f5d6e5dc903752276395e2ce9926",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMpWkIlfGa_ijDTMxz2JlIgnQWxuXTX9PvIayGevyfXdoSeNXzxO8Yccl7mmoOLkCBHwCipWE_6ZERnAD4SmakUHkKnNK4B4kR7fte2hB7-8rIjZ55f=w410-h298-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 84,
+      "file": "house-084.jpg",
+      "width": 400,
+      "height": 298,
+      "sha256": "353fb41c6d6a4a6653d567c32d8c75e34bccd9c2704500bd023ef40ca143dc57",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczO9chcKp2mXuDLT4mLoDL9bxd3nyB3t-cpKKLG3Al8RfKjd7DSUIMxwbnt9same-YTruu_PJWt4NM2BWviSgbwVpz-HC6ANha7xuTu5S8YFkTWFyS_K=w400-h298-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 85,
+      "file": "house-085.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "f51621d89dbd8199ee1c078e5f3152e259f6ae9a6d5e1d4e0a72bb0d924af7c5",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNaJ0w3PphoAcE01TtNqnM2OflVLQR7P7DN-0sQ1rr-rCWCccJt5QivLFOtF9Howw-xKKtZHs85IM5sf_qc0VFJmPUdoGA-R4Nz-E4tkNS7aa8FfqDQ=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 86,
+      "file": "house-086.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "9c64996bda2125bb7f9266f1eeea007e2083c3f9818a9989a405e2ba5b127ad9",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczORWlZm1odML6VrDbKz8N4-sDn9blsiQm2pleGjTZ7OZZ2ChlHtm8kv3BlHUiR69O16F5dTznIviNzwsJq-WClCB7bVBT_1ZIANx_XXoKx6O4Yw3Xsw=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 87,
+      "file": "house-087.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "32b62b51592d52bd15626111e1510589ab12ff43fff4b0e073a860ead1892475",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczP0Lh-2t64iV-xWBk2jTeWQRG1KkjprZUQ5N1Xo8a7yLzp30R8cnNGZfYJPODCusEsOXleV5L7Y2w3eRUP22Lmkzey-8fSpPu2vuWAInf0g6yk9HqbE=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 88,
+      "file": "house-088.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "4c3b9299336c0d9b8834a513a167a45e56fcf58a543aff8938ef89e435949710",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMsvBG7xiXp3NuwawJ3ouc9uzfAT-UrFJelvv9gN4PgEE0zMytn7dyApwiVI9hlk2TttldGDyC5HjOqFy9iMqWCIVLkaHscxV_jc1Fe5sinrxsFf042=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 89,
+      "file": "house-089.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "2cf58586a20b419db05d0577fefd78a3d3b3c91fbb2681615744dcc0da3a8874",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMfDs76l_ywkZrVWdKjS9Tp8Wt-V_keFvX61WUPV64efPIs8WtdemDnSFYFwa0CG1l72BPzrYVr5XvvefqZzynpz3KRsgyRJDnlLA1JjLAAxjTKwFGD=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 90,
+      "file": "house-090.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "ab9bc2bc3d84de66d496a08b36a03f8bf848a8811454498ac0f5c615dbd23c71",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMyn59bX2xMZlQI2TppDS_G9hayIpnfnIC0EyXcYQmZMLweBAgIC6_v5MJHvfCieyik67JsSDDDwhaSRJLvxAlH2zU10hsoOppEW_fuzJfN6a0xuFup=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 91,
+      "file": "house-091.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "fd658d7be632c256ae008036a2456bf7ce33f78c36d8c72125820da985ac614b",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNSBiklXcmYIUJqSXw9v-wIXLQQKDjIlkJNHjiTV2dFxYjNUJRHkc6r2SIVYwUjBCBQ1qj_3KpAFwJfXRdR6DYj56BGHpMSYBixyy5cPGTInc51lJU8=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 92,
+      "file": "house-092.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "c6515160afa2cf8837ac5cafd433ff6ca7a581258adf6b4c04301c38f6501f30",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNOM5LMcUvce6ltCf08c7fcHdSuPx1y6OomnjT5CDg6e2mml_Z74wVxJM0EcaE_GW_67L33wRW9WbNImwVRRy2ocYki6kl1whKjt1R92QDvoFMMuzNE=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 93,
+      "file": "house-093.jpg",
+      "width": 403,
+      "height": 293,
+      "sha256": "2d1fa016c71ce7e667a5f067bad4153f61f5c0f774f1d4e47842fc8f4c719538",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMNJrGT3dHj1hNkoRbdCdHSZ_xAxQ9e0BP_f8kGZSRgsh516dP-9UGq1RUZxw4J5ear3Igx8s6IgZT_LUu8JS70dVGs-U6gzmOGzOrBoE5MaXfrXxaZ=w403-h293-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 94,
+      "file": "house-094.jpg",
+      "width": 403,
+      "height": 301,
+      "sha256": "54eb0b33a6167a54aa94eb9d98b2367015f69f6ac060686b130f5f884d07f639",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczM-e8t8IjsMBIO1jAFGl9-s4xnVqo95xPeh63qveRbuoZJdMFX76zrlTz7zyEtFYuZYkrzAqsgxwcvEQS7vPybxJC6zmTIfdFU7_XOc8hXLlJaMEmcR=w403-h301-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 95,
+      "file": "house-095.jpg",
+      "width": 465,
+      "height": 278,
+      "sha256": "bdfffc83f345995dc24193cb90250443ca6d0ce30d8164856c2903a9ab8d0ae7",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczM5MLLR57s4F2li0WkuxQwDAl8TBALdPdYXW3JToHGN9Tvxbc5rKTc7yqoqlwpL4J3wsr83vWYv8Xh7469DXRvOmjk26U-S0Ir0ysXcMp66KJQM_5-X=w465-h278-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 96,
+      "file": "house-096.jpg",
+      "width": 372,
+      "height": 278,
+      "sha256": "167933d707ab84410c98dcd7c7a1b83a894b76fbc83971226ed4f1b5da5f7977",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczP4LJ38rnpGhLS6TzAUpp45AGHGl5qBxjInp4e80rQOMqaiUaq5IYtP3oxidJ4uQ9FW9QD9f2TgexL0Ph6M69QGXr-YlSXA-74fmya25zvxBJ_p7qgK=w372-h278-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 97,
+      "file": "house-097.webp",
+      "width": 250,
+      "height": 188,
+      "sha256": "611ea0ebaace899ccd9d64d867a3cb963453f89bc62874bf87bb2f1c83b59ec3",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOihaYRq66riHM9K1EEiUKFReaF0KbY7rYeiGRec0Up9GS-NXn3ZjJ6pYAvfVUtylzCuqNQQXIt0X5wM61n9CAVkwd0y0jSGprbI-0iHt_DT38ZFljl=s250-k-rw-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 98,
+      "file": "house-098.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "46de9f6c0ae88cd5bf1d59951f257aeea09e87f477cacb5433916f2f6253396a",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOYEZaWUaW7QsRC3WPxzxSA8zOdRMfotZQHrj2-QW3nBO1xRzp3bYn634vM0AQPf2vaj2IbpymBb38lk0nc0TOEOY_yNlBgp3DMrE4rUDIlxhabnPeSnxXk2jPTF-gDGe8xgeKrRTtiuEj35QscUwSFBQ=w960-h720-s-no-gm",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 99,
+      "file": "house-099.jpg",
+      "width": 920,
+      "height": 690,
+      "sha256": "0a601e769e986d3fcbf6b52a94286696de6ecd3386b740091c92a7bc29a6cd6c",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOYEZaWUaW7QsRC3WPxzxSA8zOdRMfotZQHrj2-QW3nBO1xRzp3bYn634vM0AQPf2vaj2IbpymBb38lk0nc0TOEOY_yNlBgp3DMrE4rUDIlxhabnPeSnxXk2jPTF-gDGe8xgeKrRTtiuEj35QscUwSFBQ=w920-h690-s-no-gm",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 100,
+      "file": "house-100.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "52af556111ebb3254e49b4ebe262196ac134ad03355722cf5567140cd47b8f4b",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOiQ_bvLb8gQvMpGJOOjpbraKwvXLgObN1dqh6ndk7c9INL0nlP9-CKbILppiwBhGKftPHY_Z94ePs1Mdw9l4JUREo2Bn7czH-u8elRjE4wylaXs5dK=w960-h720-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 101,
+      "file": "house-101.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "be3626dfb36b97a1d8a99c186ed9a2ce085bba9c9b6781daa1cb67fe92dc26e8",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPBt8ylss2SW_yB1oBfmRAZoUsXBzIg-EtdCOlAzB7Ja3XY0s9c92m6AoaIu12xck--h6hzxt45qSrvMIYMYlNaAZrD3FDLlVYzLbdgz2bqZ5vZueGA=w960-h720-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 102,
+      "file": "house-102.jpg",
+      "width": 920,
+      "height": 690,
+      "sha256": "05b10c4af22aa0c87e07280fde8a6c00d9a312ebc5b4657c77ed4b3edcd95618",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNtcHy_I0VkQGRkdZT0a1KgPzBynA73rooX-2OsoeoIYQYMBK4eKT-o0eKIUI1T1C3JIWYlr5b3n73ZgN8Nk5FzfgfmdqESFefJb2umyzxbMLTZ74z5k-0-vGKTwUmhK6KrB4MVFZyRLjVmc6Kr1sSqiA=w920-h690-s-no-gm",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 103,
+      "file": "house-103.jpg",
+      "width": 920,
+      "height": 690,
+      "sha256": "fcfa99ba3e052ebc3f070fb80412a4c5ef91ce969616eb35e1664a68513d0054",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMyuNNDnXm6mL7CK0AfKvEYK127k-4rDj66qGx_mM5oSoCpgGsoujguLT6rX6XPRPDmsdRa9K1paI0RdqcRNdOXcDGHdUwNFxuioOeSTevXF7aWhiwogKRgQtI7IPG2YDyoDT-3UnVB1SQXZd4zSkSL2Q=w920-h690-s-no-gm",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 104,
+      "file": "house-104.webp",
+      "width": 250,
+      "height": 188,
+      "sha256": "6b799f012af320486c042dc36d956caa2992209e15d8512cf6bc655c5ac51d3c",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczPW7OlH4QtrNGFDaFrUr-MewGC2V7jAX4pgPuDSpSBpD0tW2fxwQRIyesoHdVJ4cRVq5kBBXO0ZE3HBXhWTcYPoR5ZpVNNsG8uWgW9yP784NcQ-mN6M=s250-k-rw-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 105,
+      "file": "house-105.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "23969e8385ebcced7eb647cd5fca3e893587cb039d9f72c7367e8d5bf3a14d47",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczNQhgn80cbCNIuvDv8FqgiTXxjlOmNI4lupgGLk5f8DTmgYy22TW-wbL5AuTEKyTxfUouZsxQRj2kXJJlyn1GAryBarxMbop_X3ycaK_W614vavIgyzxw_N2ujW9SwVqi54YUNH1i3Ub7MURqqVerRVtQ=w960-h720-s-no-gm",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 106,
+      "file": "house-106.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "a63fb8219e153250acf2a82ca28a5eac29f0842654c996d115621d9d2ccc9838",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczOjhiKsCikQCHCVxWAR6N9GTFBnNNV3nsEsZV10NXRN9KPmT8oyKrFenC2DXlrM02u1Za9hAvTGZ_k5aBzkMMPJqwIH_MhpsUOjtcVP_5EltZpaXPNw=w960-h720-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    },
+    {
+      "number": 107,
+      "file": "house-107.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "00310b63796024a659febe6b018b42f299d97bae6d0855fda8d51b09bc6a819e",
+      "source_asset_url": "https://lh3.googleusercontent.com/pw/AP1GczMgHN0cdcvfjwKLgU0-KAxHg4R6v2vbJPm1zYCmE4uV1b0khj9-8-f36Hgyk9cFS0QxcQtBx5yPcx3FC0meZFsDyJaHOpdMNpQObXFfk-NNi_JYGaqB=w960-h720-no",
+      "source_album": "https://photos.app.goo.gl/eC6Qt98dL7xqvNmcA",
+      "status": "Browser preview; original file not acquired"
+    }
+  ]
+}

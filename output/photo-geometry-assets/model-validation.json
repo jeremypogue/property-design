@@ -1,0 +1,42 @@
+{
+  "status": "GEOMETRY_REVISION_FILE_CHECKS_PASSED_NOT_SURVEYED",
+  "native_reopen": "Passed by IntegratePhotoGeometry",
+  "new_geometry_components": 26,
+  "original_geometry_objects_checked": 1145,
+  "untouched_objects_checked": 1116,
+  "superseded_furniture_hidden": 9,
+  "original_walls_archived": 7,
+  "original_assets_preserved": 408,
+  "source_files_unchanged": true,
+  "storage_footprints_ft": [
+    [
+      25,
+      50
+    ],
+    [
+      30,
+      40
+    ]
+  ],
+  "embedded_references": "All resolve",
+  "zip_crc": "Passed",
+  "visual_inspection": "Native pool, barn entrance and storage previews inspected. Solid pavilion roofs, timber, bases and raised spa visible; barn roof/porch geometry and two storage shells visible. Overlapping roof ribs replaced with continuous folded surface. House and storage accuracy limitations remain as documented.",
+  "accuracy": "Photograph-derived shapes, existing layout anchors and documented barn roof dimensions. Pavilion/porch details and storage position/height remain approximate; house ceilings and several other as-built details remain incomplete.",
+  "upper_barn_walls_clipped_to_roof": 12,
+  "model_sha256": "33d706e3410cf6e14f543ae23c0fd91da42f338b5b19f1297856cfc5eec53f86",
+  "native_mesh_loading": "All 26 replacement models loaded successfully using Sweet Home 3D ModelManager",
+  "previews": {
+    "pool-rebuilt.png": {
+      "bytes": 2000100,
+      "sha256": "115013db17230e2b7f837fd72cb0715bab3c914ea6241f0bb0e01e5933fc8c0a"
+    },
+    "barn-rebuilt.png": {
+      "bytes": 1875538,
+      "sha256": "8a9d3153c7d567b5c8997037b97e044a485dbd2ccad310fc8248ab6640e499ec"
+    },
+    "storage-rebuilt.png": {
+      "bytes": 2564197,
+      "sha256": "f63d50a0662e38c8df91b23889ff05d56e60ab4508ff669d0556d0be62833d0b"
+    }
+  }
+}

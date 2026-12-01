@@ -1,0 +1,23 @@
+{
+  "status": "TERRAIN_INTEGRATED_WITH_PROVISIONAL_SITE_REGISTRATION",
+  "native_format": 7400,
+  "all_previous_object_ids_preserved": true,
+  "prior_dimensions_and_relative_elevations_preserved": true,
+  "uniform_vertical_datum_shift_cm": 3261.3665227330457,
+  "prior_embedded_content_preserved": true,
+  "terrain_and_texture_embedded": true,
+  "terrain_vertices": 251001,
+  "terrain_triangles": 500000,
+  "native_contours": 215,
+  "contours_have_correct_model_elevations": true,
+  "blueprint_comparison_remains_hidden": true,
+  "original_user_files_unchanged": true,
+  "field_floor_elevations_verified": false,
+  "parcel_boundary_verified": false,
+  "post_2020_grading_verified": false,
+  "complete_property_reconstruction": false,
+  "artifact_bytes": 23774003,
+  "artifact_sha256": "ce825248205b437332447749e84beb0423463d2ef5a9a3c8907f3065fe0b2860",
+  "native_reader_reopen": "Passed in Sweet Home 3D 7.4",
+  "native_3d_render": "House and wider site views rendered from saved file and visually inspected"
+}

@@ -1,0 +1,234 @@
+<metadata>
+  <idinfo>
+    <citation>
+      <citeinfo>
+        <origin>Quantum Spatial, Inc.</origin>
+        <pubdate>20200916</pubdate>
+        <title>KY Fluorspar 2019 Lidar Work Unit 182966; DEM</title>
+        <geoform>Raster digital data</geoform>
+      </citeinfo>
+    </citation>
+    <descript>
+      <abstract> Product: These are Digital Elevation Model (DEM) data for Kentucky as part of the
+        required deliverables for the KY Fluorspar 2019 Lidar Work Unit 182966 project. Class 2
+        (ground) LiDAR points in conjunction with the hydro breaklines were used to create a 1 meter
+        hydro-flattened Raster DEM. Geographic Extent: 25 counties in Kentucky, covering
+        approximately 3770 total square miles. Dataset Description: The KY Fluorspar 2019 Lidar Work
+        Unit 182966 project called for the planning, acquisition, processing, and derivative
+        products of lidar data to be collected at a nominal pulse spacing (NPS) of 0.71 meters.
+        Project specifications are based on the U.S. Geological Survey National Geospatial Program
+        Base LiDAR Specification, Version 1.3. The data were developed based on a horizontal
+        projection/datum of NAD 1983 2011 UTM Zone 16N, Meter and vertical datum of NAVD88 Geoid
+        12b, Meter. LiDAR data were delivered as processed Classified LAS 1.4 files formatted to
+        10178 individual 1000 m x 1000 m tiles, as tiled intensity imagery, and as tiled bare earth
+        DEMs; all tiled to the same 1000 m x 1000 m schema. Continuous breaklines were produced in
+        Esri file geodatabase format. Ground Conditions: LiDAR was collected in winter 2019 and
+        2020, while no snow was on the ground and rivers were at or below normal levels. In order to
+        post process the LiDAR data to meet task order specifications and meet ASPRS vertical
+        accuracy guidelines, Quantum Spatial, Inc. utilized a total of 79 ground control points that
+        were used to calibrate the LiDAR to known ground locations established throughout the
+        project area. An additional 168 independent accuracy checkpoints, 96 in Bare Earth and Urban
+        landcovers (96 NVA points), 72 in Tall Weeds categories (72 VVA points), were used to assess
+        the vertical accuracy of the data. These checkpoints were not used to calibrate or post
+        process the data.</abstract>
+      <purpose>To acquire detailed surface elevation data for use in conservation planning, design,
+        research, floodplain mapping, dam safety assessments and elevation modeling, etc. Classified
+        LAS files are used to show the manually reviewed bare earth surface. This allows the user to
+        create intensity images, breaklines and raster DEMs. The purpose of these LiDAR data was to
+        produce high accuracy 3D hydro-flattened digital elevation models (DEMs) with a 1 meter cell
+        size. These raw LiDAR point cloud data were used to create classified LiDAR LAS files,
+        intensity images, 3D breaklines, and hydro-flattened DEMs as necessary.</purpose>
+      <supplinf>Raster File Type = GeoTIFF; Bit Depth/Pixel Type = 32-bit float; Raster Cell Size =
+        1 meter; Interpolation or Resampling Technique = Triangulated Irregular Network (TIN),
+        Linear Interpolation, Proprietary; Required Vertical Accuracy = 0.196</supplinf>
+    </descript>
+    <timeperd>
+      <timeinfo>
+        <rngdates>
+          <begdate>20191205</begdate>
+          <enddate>20200208</enddate>
+        </rngdates>
+      </timeinfo>
+      <current>Ground condition</current>
+    </timeperd>
+    <status>
+      <progress>Complete</progress>
+      <update>None planned </update>
+    </status>
+    <spdom>
+      <bounding>
+        <westbc>-88.5886368474</westbc>
+        <eastbc>-87.253101283</eastbc>
+        <northbc>37.9841217075</northbc>
+        <southbc>36.6165194499</southbc>
+      </bounding>
+      <lboundng>
+        <leftbc>360467.698697</leftbc>
+        <rightbc>477370.342583</rightbc>
+        <topbc>4204084.61237</topbc>
+        <bottombc>4053466.40084</bottombc>
+      </lboundng>
+    </spdom>
+    <keywords>
+      <theme>
+        <themekt>None</themekt>
+        <themekey>Model</themekey>
+        <themekey>Raster</themekey>
+        <themekey>DEM</themekey>
+        <themekey>Remote Sensing</themekey>
+        <themekey>Elevation Data</themekey>
+        <themekey>Lidar</themekey>
+      </theme>
+      <place>
+        <placekt>None</placekt>
+        <placekey>Kentucky</placekey>
+        <placekey>Caldwell County</placekey>
+        <placekey>Calloway County</placekey>
+        <placekey>Christian County</placekey>
+        <placekey>Crittenden County</placekey>
+        <placekey>Daviess County</placekey>
+        <placekey>Gallatin County</placekey>
+        <placekey>Hardin County</placekey>
+        <placekey>Henderson County</placekey>
+        <placekey>Hopkins County</placekey>
+        <placekey>Livingston County</placekey>
+        <placekey>Lyon County</placekey>
+        <placekey>Marshall County</placekey>
+        <placekey>Massac County</placekey>
+        <placekey>McCracken County</placekey>
+        <placekey>Montgomery County</placekey>
+        <placekey>Muhlenberg County</placekey>
+        <placekey>Pope County</placekey>
+        <placekey>Posey County</placekey>
+        <placekey>Stewart County</placekey>
+        <placekey>Todd County</placekey>
+        <placekey>Trigg County</placekey>
+        <placekey>Union County</placekey>
+        <placekey>Vanderburgh County</placekey>
+        <placekey>Warrick County</placekey>
+        <placekey>Webster County</placekey>
+      </place>
+    </keywords>
+    <accconst>No restrictions apply to these data.</accconst>
+    <useconst>None. However, users should be aware that temporal changes may have occurred since
+      this dataset was collected and that some parts of these data may no longer represent actual
+      surface conditions. Users should not use these data for critical applications without a full
+      awareness of their limitations. Acknowledgement of the organization providing these data to
+      the public would be appreciated for products derived from these data.</useconst>
+  </idinfo>
+  <dataqual>
+    <logic>Data cover the entire area specified for this project.</logic>
+    <complete>Datasets contain complete coverage of tiles. No points have been removed or excluded.
+      A visual qualitative assessment was performed to ensure data completeness. There are no void
+      areas or missing data. The raw point cloud is of good quality and data pass Non-Vegetated
+      Vertical Accuracy specifications.</complete>
+    <posacc> 
+
+   <!-- Positional Accuracy - an assessment of the accuracy of the positions of spatial objects. Type: compound. --> 
+
+   <vertacc> 
+
+    <!-- Vertical Positional Accuracy - an estimate of accuracy of the vertical positions in the data set. Type: compound. --> 
+
+    <vertaccr>This data set was produced to meet ASPRS Positional Accuracy Standard for Digital Geospatial Data (2014) for a 10-cm RMSEz Vertical Accuracy Class.</vertaccr> 
+
+    <!-- Vertical Positional Accuracy Report - Please see ground survey report. Type: text. Domain: free text. --> 
+
+   </vertacc> 
+
+  </posacc> 
+    <lineage>
+      <procstep>
+        <procdesc>Hydro-Flattened Raster DEM Processing: Class 2 (Ground) LiDAR points in
+          conjunction with the hydro-breaklines were used to create a 1 meter hydro-flattened raster
+          DEM. Using automated scripting routines in proprietary software, GeoTIFF files were
+          created for each tile. Each surface was reviewed using Global Mapper to check for any
+          surface anomalies or incorrect elevations found within the surface.</procdesc>
+        <procdate>2020</procdate>
+      </procstep>
+    </lineage>
+  </dataqual>
+  <spdoinfo>
+    <direct>Raster</direct>
+    <rastinfo>
+      <rasttype>Pixel</rasttype>
+      <rowcount>1000</rowcount>
+      <colcount>1000</colcount>
+    </rastinfo>
+  </spdoinfo>
+  <spref>
+    <horizsys>
+      <planar>
+        <gridsys>
+          <gridsysn>Universal Transverse Mercator</gridsysn>
+          <utm>
+            <utmzone>16</utmzone>
+            <transmer>
+              <sfctrmer>0.9996</sfctrmer>
+              <longcm>-87</longcm>
+              <latprjo>0.0</latprjo>
+              <feast>500000</feast>
+              <fnorth>0.0</fnorth>
+            </transmer>
+          </utm>
+        </gridsys>
+        <planci>
+          <plance>coordinate pair</plance>
+          <coordrep>
+            <absres>1.0</absres>
+            <ordres>1.0</ordres>
+          </coordrep>
+          <plandu>Meter</plandu>
+        </planci>
+      </planar>
+      <geodetic>
+        <horizdn>D NAD 1983 2011</horizdn>
+        <ellips>Geodetic Reference System 80</ellips>
+        <semiaxis>6378137.0</semiaxis>
+        <denflat>298.257222101</denflat>
+      </geodetic>
+    </horizsys>
+    <vertdef>
+      <altsys>
+        <altdatum>NAVD88 Geoid 12b</altdatum>
+        <altres>0.001</altres>
+        <altunits>Meter</altunits>
+        <altenc>Explicit elevation coordinate included with horizontal coordinates</altenc>
+      </altsys>
+    </vertdef>
+  </spref>
+  <metainfo>
+    <metd>20200916</metd>
+    <metc>
+      <cntinfo>
+        <cntorgp>
+          <cntorg>Quantum Spatial, Inc.</cntorg>
+        </cntorgp>
+        <cntaddr>
+          <addrtype>mailing and physical</addrtype>
+          <address>523 Wellington Way</address>
+          <city>Lexington</city>
+          <state>KY</state>
+          <postal>40503</postal>
+          <country>USA</country>
+        </cntaddr>
+        <cntvoice>859-277-8700</cntvoice>
+        <cntfax>859-277-8901</cntfax>
+        <hours>Monday through Friday 8:00 AM to 5:00 PM (Eastern Time)</hours>
+      </cntinfo>
+    </metc>
+    <metstdn>FGDC Content Standard for Digital Geospatial Metadata</metstdn>
+    <metstdv>FGDC-STD-001-1998</metstdv>
+    <metac>None.</metac>
+    <metuc>None.</metuc>
+    <metsi>
+      <metscs>None.</metscs>
+      <metsc>Unclassified</metsc>
+      <metshd>NONE</metshd>
+    </metsi>
+    <metextns>
+      <onlink>None.</onlink>
+      <metprof>None.</metprof>
+    </metextns>
+  </metainfo>
+</metadata>

@@ -1,0 +1,1333 @@
+{
+  "operationalLayers": [
+    {
+      "id": "VectorTile_6451",
+      "opacity": 1,
+      "title": "World Topographic Map",
+      "visibility": false,
+      "layerType": "VectorTileLayer",
+      "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/7dc6cea0b1764a1f9af2e679f642f0f5/resources/styles/root.json"
+    },
+    {
+      "id": "Ky_DEM_KYAPED_5FT_WGS84WM_7487",
+      "opacity": 0,
+      "title": "Digital Elevation Model (DEM) - Phase1",
+      "url": "https://kyraster.ky.gov/arcgis/rest/services/ElevationServices/Ky_DEM_KYAPED_5FT_WGS84WM/ImageServer",
+      "visibility": true,
+      "layerType": "ArcGISImageServiceLayer",
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields"
+          },
+          {
+            "type": "attachments",
+            "displayType": "auto"
+          }
+        ],
+        "showAttachments": true,
+        "fieldInfos": [
+          {
+            "fieldName": "OBJECTID",
+            "isEditable": true,
+            "label": "OBJECTID",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "Shape",
+            "isEditable": true,
+            "label": "Shape",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "Name",
+            "isEditable": true,
+            "label": "Name",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "MinPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "MinPS",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "MaxPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "MaxPS",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "LowPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "LowPS",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "HighPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "HighPS",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "Category",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "Category",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "Tag",
+            "isEditable": true,
+            "label": "Tag",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "GroupName",
+            "isEditable": true,
+            "label": "GroupName",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "ProductName",
+            "isEditable": true,
+            "label": "ProductName",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "CenterX",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "CenterX",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "CenterY",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "CenterY",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "ZOrder",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "ZOrder",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "Shape_Length",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Shape_Length",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "Shape_Area",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Shape_Area",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "Raster.ServicePixelValue",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Elevation in Feet (AMSL)",
+            "tooltip": "",
+            "visible": true
+          },
+          {
+            "fieldName": "Raster.ItemPixelValue",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Item Pixel Value",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "Raster.ServicePixelValue.Raw",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Raw Service Pixel Value",
+            "visible": false
+          }
+        ],
+        "layerOptions": {
+          "returnTopmostRaster": false,
+          "showNoDataRecords": true
+        },
+        "title": "Phase1 Elevation Value"
+      }
+    },
+    {
+      "id": "Ky_DEM_KYAPED_2FT_Phase2_WGS84WM_640",
+      "opacity": 0,
+      "title": "Digital Elevation Model (DEM) - Phase2",
+      "url": "https://kyraster.ky.gov/arcgis/rest/services/ElevationServices/Ky_DEM_KYAPED_2FT_Phase2_WGS84WM/ImageServer",
+      "visibility": false,
+      "compressionQuality": 75,
+      "format": "jpgpng",
+      "layerType": "ArcGISImageServiceLayer",
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields"
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "OBJECTID",
+            "isEditable": false,
+            "label": "OBJECTID",
+            "visible": false
+          },
+          {
+            "fieldName": "Shape",
+            "isEditable": false,
+            "label": "Shape",
+            "visible": false
+          },
+          {
+            "fieldName": "Name",
+            "isEditable": false,
+            "label": "Name",
+            "visible": false
+          },
+          {
+            "fieldName": "MinPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "MinPS",
+            "visible": false
+          },
+          {
+            "fieldName": "MaxPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "MaxPS",
+            "visible": false
+          },
+          {
+            "fieldName": "LowPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "LowPS",
+            "visible": false
+          },
+          {
+            "fieldName": "HighPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "HighPS",
+            "visible": false
+          },
+          {
+            "fieldName": "Category",
+            "isEditable": false,
+            "label": "Category",
+            "visible": false
+          },
+          {
+            "fieldName": "Tag",
+            "isEditable": false,
+            "label": "Tag",
+            "visible": false
+          },
+          {
+            "fieldName": "GroupName",
+            "isEditable": false,
+            "label": "GroupName",
+            "visible": false
+          },
+          {
+            "fieldName": "ProductName",
+            "isEditable": false,
+            "label": "ProductName",
+            "visible": false
+          },
+          {
+            "fieldName": "CenterX",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "CenterX",
+            "visible": false
+          },
+          {
+            "fieldName": "CenterY",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "CenterY",
+            "visible": false
+          },
+          {
+            "fieldName": "ZOrder",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": false,
+            "label": "ZOrder",
+            "visible": false
+          },
+          {
+            "fieldName": "Shape_Length",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Shape_Length",
+            "visible": false
+          },
+          {
+            "fieldName": "Shape_Area",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Shape_Area",
+            "visible": false
+          },
+          {
+            "fieldName": "Raster.ServicePixelValue",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Elevation in Feet (AMSL)",
+            "visible": true
+          },
+          {
+            "fieldName": "Raster.ServicePixelValue.Raw",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Elevation in Feet (AMSL)",
+            "visible": false
+          },
+          {
+            "fieldName": "Raster.ItemPixelValue",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Item Pixel Value",
+            "visible": false
+          }
+        ],
+        "layerOptions": {
+          "returnTopmostRaster": false,
+          "showNoDataRecords": true
+        },
+        "title": "Phase2 Elevation Value"
+      }
+    },
+    {
+      "id": "Ky_DEM_KYAPED_2FT_Phase3_WGS84WM_1861",
+      "opacity": 0,
+      "title": "Digital Elevation Model (DEM) - Phase3",
+      "url": "https://kyraster.ky.gov/arcgis/rest/services/ElevationServices/Ky_DEM_KYAPED_2FT_Phase3_WGS84WM/ImageServer",
+      "visibility": false,
+      "layerType": "ArcGISImageServiceLayer",
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields"
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "OBJECTID",
+            "isEditable": false,
+            "label": "OBJECTID",
+            "visible": false
+          },
+          {
+            "fieldName": "Shape",
+            "isEditable": false,
+            "label": "Shape",
+            "visible": false
+          },
+          {
+            "fieldName": "Name",
+            "isEditable": false,
+            "label": "Name",
+            "visible": false
+          },
+          {
+            "fieldName": "MinPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "MinPS",
+            "visible": false
+          },
+          {
+            "fieldName": "MaxPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "MaxPS",
+            "visible": false
+          },
+          {
+            "fieldName": "LowPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "LowPS",
+            "visible": false
+          },
+          {
+            "fieldName": "HighPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "HighPS",
+            "visible": false
+          },
+          {
+            "fieldName": "Category",
+            "isEditable": false,
+            "label": "Category",
+            "visible": false
+          },
+          {
+            "fieldName": "Tag",
+            "isEditable": false,
+            "label": "Tag",
+            "visible": false
+          },
+          {
+            "fieldName": "GroupName",
+            "isEditable": false,
+            "label": "GroupName",
+            "visible": false
+          },
+          {
+            "fieldName": "ProductName",
+            "isEditable": false,
+            "label": "ProductName",
+            "visible": false
+          },
+          {
+            "fieldName": "CenterX",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "CenterX",
+            "visible": false
+          },
+          {
+            "fieldName": "CenterY",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "CenterY",
+            "visible": false
+          },
+          {
+            "fieldName": "ZOrder",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": false,
+            "label": "ZOrder",
+            "visible": false
+          },
+          {
+            "fieldName": "Shape_Length",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Shape_Length",
+            "visible": false
+          },
+          {
+            "fieldName": "Shape_Area",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Shape_Area",
+            "visible": false
+          },
+          {
+            "fieldName": "Raster.ServicePixelValue",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Elevation in Feet (AMSL)",
+            "visible": true
+          },
+          {
+            "fieldName": "Raster.ServicePixelValue.Raw",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Raw Service Pixel Value",
+            "visible": false
+          },
+          {
+            "fieldName": "Raster.ItemPixelValue",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Item Pixel Value",
+            "visible": false
+          }
+        ],
+        "layerOptions": {
+          "returnTopmostRaster": false,
+          "showNoDataRecords": true
+        },
+        "title": "Phase3 Elevation Value"
+      }
+    },
+    {
+      "id": "18c0c8542cc-layer-6",
+      "opacity": 1,
+      "title": "Shaded Relief (Phase 1)",
+      "url": "https://kyraster.ky.gov/arcgis/rest/services/ElevationServices/Ky_DEM_KYAPED_5FT_ShadedRelief_WGS84WM/ImageServer",
+      "visibility": false,
+      "compressionQuality": 75,
+      "format": "jpgpng",
+      "layerType": "ArcGISImageServiceLayer",
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields"
+          },
+          {
+            "type": "attachments",
+            "displayType": "auto"
+          }
+        ],
+        "showAttachments": true,
+        "fieldInfos": [
+          {
+            "fieldName": "OBJECTID",
+            "isEditable": false,
+            "label": "OBJECTID",
+            "visible": true
+          },
+          {
+            "fieldName": "Name",
+            "isEditable": true,
+            "label": "Name",
+            "visible": true
+          },
+          {
+            "fieldName": "Category",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "Category",
+            "visible": true
+          },
+          {
+            "fieldName": "CenterX",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "CenterX",
+            "visible": true
+          },
+          {
+            "fieldName": "CenterY",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "CenterY",
+            "visible": true
+          },
+          {
+            "fieldName": "GroupName",
+            "isEditable": true,
+            "label": "GroupName",
+            "visible": true
+          },
+          {
+            "fieldName": "HighPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "HighPS",
+            "visible": true
+          },
+          {
+            "fieldName": "Raster.ItemPixelValue",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": false,
+            "label": "Item Pixel Value",
+            "visible": false
+          },
+          {
+            "fieldName": "LowPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "LowPS",
+            "visible": true
+          },
+          {
+            "fieldName": "MaxPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "MaxPS",
+            "visible": true
+          },
+          {
+            "fieldName": "MinPS",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "MinPS",
+            "visible": true
+          },
+          {
+            "fieldName": "ProductName",
+            "isEditable": true,
+            "label": "ProductName",
+            "visible": true
+          },
+          {
+            "fieldName": "Raster.ServicePixelValue.Raw",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": false,
+            "label": "Raw Service Pixel Value",
+            "visible": false
+          },
+          {
+            "fieldName": "Raster.ServicePixelValue",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": false,
+            "label": "Service Pixel Value",
+            "visible": true
+          },
+          {
+            "fieldName": "Shape_Area",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Shape_Area",
+            "visible": true
+          },
+          {
+            "fieldName": "Shape_Length",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Shape_Length",
+            "visible": true
+          },
+          {
+            "fieldName": "Tag",
+            "isEditable": true,
+            "label": "Tag",
+            "visible": true
+          },
+          {
+            "fieldName": "ZOrder",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "ZOrder",
+            "visible": true
+          }
+        ],
+        "title": "Ky DEM KYAPED 5FT ShadedRelief WGS84WM: {Name}"
+      }
+    },
+    {
+      "id": "VectorTile_9749",
+      "opacity": 1,
+      "title": "Human Geography Label",
+      "visibility": true,
+      "itemId": "ba52238d338745b1a355407ec9df6768",
+      "layerType": "VectorTileLayer",
+      "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/ba52238d338745b1a355407ec9df6768/resources/styles/root.json"
+    },
+    {
+      "id": "Ky_DEM_KYAPED_2FT_Phase2_ShadedRelief_WGS84WM_611",
+      "opacity": 1,
+      "title": "Shaded Relief (Phase 2)",
+      "url": "https://kyraster.ky.gov/arcgis/rest/services/ElevationServices/Ky_DEM_KYAPED_2FT_Phase2_ShadedRelief_WGS84WM/ImageServer",
+      "visibility": false,
+      "layerType": "ArcGISImageServiceLayer"
+    },
+    {
+      "id": "Ky_DEM_KYAPED_2FT_Phase2_MultiDirectionalHillshade_4559",
+      "opacity": 1,
+      "title": "MultiDirectional Hillshade (Phase 2)",
+      "url": "https://kyraster.ky.gov/arcgis/rest/services/ElevationServices/Ky_DEM_KYAPED_2FT_Phase2_MultiDirectionalHillshade/ImageServer",
+      "visibility": false,
+      "layerType": "ArcGISImageServiceLayer"
+    },
+    {
+      "id": "1a0c5754199-layer-11",
+      "title": "Kentucky DEM Tile Index",
+      "url": "https://services3.arcgis.com/ghsX9CKghMvyYjBU/arcgis/rest/services/Ky_DEM_Tile_Index_WM_gdb/FeatureServer/0",
+      "itemId": "7d20dbd5d6e54f729781fc1d5eae9b8a",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "alias": "Phase1 AWS url",
+            "name": "phase1_aws_url"
+          },
+          {
+            "alias": "Phase1 Comments",
+            "name": "phase1_comments"
+          },
+          {
+            "alias": "Phase1 Year",
+            "name": "phase1_year"
+          },
+          {
+            "alias": "Phase2 AWS url",
+            "name": "phase2_aws_url"
+          },
+          {
+            "alias": "Phase2 Comments",
+            "name": "phase2_comments"
+          },
+          {
+            "alias": "Phase2 Year",
+            "name": "phase2_year"
+          },
+          {
+            "alias": "Phase3 AWS url",
+            "name": "phase3_aws_url"
+          },
+          {
+            "alias": "Phase3 Comments",
+            "name": "phase3_comments"
+          },
+          {
+            "alias": "Phase3 Year",
+            "name": "phase3_year"
+          },
+          {
+            "name": "Shape__Area",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape__Length",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "alias": "Tile Name",
+            "name": "tile_name"
+          },
+          {
+            "name": "OBJECTID_1",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSFS",
+              "color": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  99,
+                  232,
+                  37,
+                  255
+                ],
+                "width": 1.5,
+                "style": "esriSLSSolid"
+              },
+              "style": "esriSFSSolid"
+            }
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "description": "",
+            "fieldInfos": [
+              {
+                "fieldName": "tile_name",
+                "isEditable": true,
+                "label": "Tile Name",
+                "visible": true
+              },
+              {
+                "fieldName": "phase1_aws_url",
+                "isEditable": true,
+                "label": "Phase1 AWS url",
+                "visible": true
+              },
+              {
+                "fieldName": "phase1_comments",
+                "isEditable": true,
+                "label": "Phase1 Comments",
+                "visible": true
+              },
+              {
+                "fieldName": "phase1_year",
+                "isEditable": true,
+                "label": "Phase1 Year",
+                "visible": true
+              },
+              {
+                "fieldName": "phase2_aws_url",
+                "isEditable": true,
+                "label": "Phase2 AWS url",
+                "visible": true
+              },
+              {
+                "fieldName": "phase2_comments",
+                "isEditable": true,
+                "label": "Phase2 Comments",
+                "visible": true
+              },
+              {
+                "fieldName": "phase2_year",
+                "isEditable": true,
+                "label": "Phase2 Year",
+                "visible": true
+              },
+              {
+                "fieldName": "phase3_aws_url",
+                "isEditable": true,
+                "label": "Phase3 AWS url",
+                "visible": true
+              },
+              {
+                "fieldName": "phase3_comments",
+                "isEditable": true,
+                "label": "Phase3 Comments",
+                "visible": true
+              },
+              {
+                "fieldName": "phase3_year",
+                "isEditable": true,
+                "label": "Phase3 Year",
+                "visible": true
+              }
+            ],
+            "title": ""
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "OBJECTID",
+            "isEditable": false,
+            "label": "OBJECTID",
+            "visible": false
+          },
+          {
+            "fieldName": "phase1_aws_url",
+            "isEditable": true,
+            "label": "Phase1 AWS url",
+            "visible": true
+          },
+          {
+            "fieldName": "phase1_comments",
+            "isEditable": true,
+            "label": "Phase1 Comments",
+            "visible": true
+          },
+          {
+            "fieldName": "phase1_year",
+            "isEditable": true,
+            "label": "Phase1 Year",
+            "visible": true
+          },
+          {
+            "fieldName": "phase2_aws_url",
+            "isEditable": true,
+            "label": "Phase2 AWS url",
+            "visible": true
+          },
+          {
+            "fieldName": "phase2_comments",
+            "isEditable": true,
+            "label": "Phase2 Comments",
+            "visible": true
+          },
+          {
+            "fieldName": "phase2_year",
+            "isEditable": true,
+            "label": "Phase2 Year",
+            "visible": true
+          },
+          {
+            "fieldName": "phase3_aws_url",
+            "isEditable": true,
+            "label": "Phase3 AWS url",
+            "visible": true
+          },
+          {
+            "fieldName": "phase3_comments",
+            "isEditable": true,
+            "label": "Phase3 Comments",
+            "visible": true
+          },
+          {
+            "fieldName": "phase3_year",
+            "isEditable": true,
+            "label": "Phase3 Year",
+            "visible": true
+          },
+          {
+            "fieldName": "Shape__Area",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Shape__Area",
+            "visible": false
+          },
+          {
+            "fieldName": "Shape__Length",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": false,
+            "label": "Shape__Length",
+            "visible": false
+          },
+          {
+            "fieldName": "tile_name",
+            "isEditable": true,
+            "label": "Tile Name",
+            "visible": true
+          },
+          {
+            "fieldName": "OBJECTID_1",
+            "isEditable": true,
+            "label": "objectid",
+            "visible": false
+          }
+        ],
+        "title": " {Tile_Name}"
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "Ky_MultiDirectional_Hillshade_WGS84WM_3994",
+        "showLegend": true,
+        "opacity": 1,
+        "title": "Ky_MultiDirectional_Hillshade_WGS84WM",
+        "url": "https://kygisserver.ky.gov/arcgis/rest/services/WGS84WM_Services/Ky_MultiDirectional_Hillshade_WGS84WM/MapServer",
+        "visibility": true,
+        "layerType": "ArcGISTiledMapServiceLayer"
+      },
+      {
+        "id": "VectorTile_6492",
+        "opacity": 1,
+        "title": "Human Geography Detail",
+        "visibility": true,
+        "itemId": "97fa1365da1e43eabb90d0364326bc2d",
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/97fa1365da1e43eabb90d0364326bc2d/resources/styles/root.json"
+      }
+    ],
+    "title": "Topographic"
+  },
+  "authoringApp": "ArcGISMapViewer",
+  "authoringAppVersion": "2026.2",
+  "bookmarks": [
+    {
+      "name": "Eastern Ky Mining",
+      "extent": {
+        "spatialReference": {
+          "wkid": 102100
+        },
+        "xmin": -9171107.01542039,
+        "ymin": 4488995.218289762,
+        "xmax": -9162641.614537818,
+        "ymax": 4495950.987863704
+      },
+      "viewpoint": {
+        "rotation": 0,
+        "targetGeometry": {
+          "spatialReference": {
+            "wkid": 102100
+          },
+          "xmin": -9171107.01542039,
+          "ymin": 4488995.218289762,
+          "xmax": -9162641.614537818,
+          "ymax": 4495950.987863704
+        }
+      }
+    },
+    {
+      "name": "Western Ky Mining",
+      "extent": {
+        "spatialReference": {
+          "wkid": 102100
+        },
+        "xmin": -9726431.580540735,
+        "ymin": 4478325.086872587,
+        "xmax": -9724315.230320033,
+        "ymax": 4480064.029266121
+      },
+      "viewpoint": {
+        "rotation": 0,
+        "targetGeometry": {
+          "spatialReference": {
+            "wkid": 102100
+          },
+          "xmin": -9726431.580540735,
+          "ymin": 4478325.086872587,
+          "xmax": -9724315.230320033,
+          "ymax": 4480064.029266121
+        }
+      }
+    },
+    {
+      "name": "Landslide",
+      "extent": {
+        "spatialReference": {
+          "wkid": 102100
+        },
+        "xmin": -9427666.706530951,
+        "ymin": 4509019.331043415,
+        "xmax": -9426608.531420719,
+        "ymax": 4509888.802240085
+      },
+      "viewpoint": {
+        "rotation": 0,
+        "targetGeometry": {
+          "spatialReference": {
+            "wkid": 102100
+          },
+          "xmin": -9427666.706530951,
+          "ymin": 4509019.331043415,
+          "xmax": -9426608.531420719,
+          "ymax": 4509888.802240085
+        }
+      }
+    },
+    {
+      "name": "The Backbone",
+      "extent": {
+        "spatialReference": {
+          "wkid": 102100
+        },
+        "xmin": -9445377.404850446,
+        "ymin": 4611296.852203201,
+        "xmax": -9441144.704409044,
+        "ymax": 4614774.736990268
+      },
+      "viewpoint": {
+        "rotation": 0,
+        "targetGeometry": {
+          "spatialReference": {
+            "wkid": 102100
+          },
+          "xmin": -9445377.404850446,
+          "ymin": 4611296.852203201,
+          "xmax": -9441144.704409044,
+          "ymax": 4614774.736990268
+        }
+      }
+    },
+    {
+      "name": "Fishtrap Lake Dam",
+      "extent": {
+        "spatialReference": {
+          "wkid": 102100
+        },
+        "xmin": -9175342.104518717,
+        "ymin": 4498838.874338616,
+        "xmax": -9173225.754298015,
+        "ymax": 4500577.81673215
+      },
+      "viewpoint": {
+        "rotation": 0,
+        "targetGeometry": {
+          "spatialReference": {
+            "wkid": 102100
+          },
+          "xmin": -9175342.104518717,
+          "ymin": 4498838.874338616,
+          "xmax": -9173225.754298015,
+          "ymax": 4500577.81673215
+        }
+      }
+    },
+    {
+      "name": "Mining Impoundment",
+      "extent": {
+        "spatialReference": {
+          "wkid": 102100
+        },
+        "xmin": -9198710.337259771,
+        "ymin": 4478743.1018710155,
+        "xmax": -9196593.987039069,
+        "ymax": 4480482.044264549
+      },
+      "viewpoint": {
+        "rotation": 0,
+        "targetGeometry": {
+          "spatialReference": {
+            "wkid": 102100
+          },
+          "xmin": -9198710.337259771,
+          "ymin": 4478743.1018710155,
+          "xmax": -9196593.987039069,
+          "ymax": 4480482.044264549
+        }
+      }
+    },
+    {
+      "name": "Jeptha Knob",
+      "extent": {
+        "spatialReference": {
+          "wkid": 102100
+        },
+        "xmin": -9477282.698187975,
+        "ymin": 4602867.281177575,
+        "xmax": -9473049.997746574,
+        "ymax": 4606345.165964643
+      },
+      "viewpoint": {
+        "rotation": 0,
+        "targetGeometry": {
+          "spatialReference": {
+            "wkid": 102100
+          },
+          "xmin": -9477282.698187975,
+          "ymin": 4602867.281177575,
+          "xmax": -9473049.997746574,
+          "ymax": 4606345.165964643
+        }
+      }
+    },
+    {
+      "name": "Round Knob",
+      "extent": {
+        "spatialReference": {
+          "wkid": 102100
+        },
+        "xmin": -9526223.894204672,
+        "ymin": 4515595.304133033,
+        "xmax": -9524107.54398397,
+        "ymax": 4517334.246526567
+      },
+      "viewpoint": {
+        "rotation": 0,
+        "targetGeometry": {
+          "spatialReference": {
+            "wkid": 102100
+          },
+          "xmin": -9526223.894204672,
+          "ymin": 4515595.304133033,
+          "xmax": -9524107.54398397,
+          "ymax": 4517334.246526567
+        }
+      }
+    },
+    {
+      "name": "Quarry",
+      "extent": {
+        "spatialReference": {
+          "wkid": 102100
+        },
+        "xmin": -9737770.535955243,
+        "ymin": 4412405.31594809,
+        "xmax": -9735654.18573454,
+        "ymax": 4414144.2583416235
+      },
+      "viewpoint": {
+        "rotation": 0,
+        "targetGeometry": {
+          "spatialReference": {
+            "wkid": 102100
+          },
+          "xmin": -9737770.535955243,
+          "ymin": 4412405.31594809,
+          "xmax": -9735654.18573454,
+          "ymax": 4414144.2583416235
+        }
+      }
+    }
+  ],
+  "initialState": {
+    "viewpoint": {
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100
+        },
+        "xmin": -9525325.23503243,
+        "ymin": 4588919.47019599,
+        "xmax": -9460124.449905263,
+        "ymax": 4673153.075366141
+      }
+    }
+  },
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100
+  },
+  "timeZone": "system",
+  "version": "2.37"
+}

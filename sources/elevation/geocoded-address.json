@@ -1,0 +1,26 @@
+{
+  "spatialReference": {
+    "wkid": 4326,
+    "latestWkid": 4326
+  },
+  "candidates": [
+    {
+      "address": "14995 Bluff Springs Rd, Hopkinsville, Kentucky, 42240",
+      "location": {
+        "x": -87.314513450169,
+        "y": 37.006917575843
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "14995 Bluff Springs Rd, Hopkinsville, Kentucky, 42240",
+        "Addr_type": "PointAddress"
+      },
+      "extent": {
+        "xmin": -87.315513450169,
+        "ymin": 37.005917575843,
+        "xmax": -87.313513450169,
+        "ymax": 37.007917575843
+      }
+    }
+  ]
+}

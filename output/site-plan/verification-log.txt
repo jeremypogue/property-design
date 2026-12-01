@@ -1,0 +1,22 @@
+LIVE ENTITIES [Barn - whole building, Shed - whole building, Hay storage - 25 x 50 ft, Bedding storage - 30 x 40 ft, Proposed building - 25 x 100 ft, Horse Training Ring, Solar section 1 - 42 panels, Solar section 2 - 42 panels]
+Move/rotate/undo Barn - whole building passed; max float difference cm/rad 0.0
+Redo/undo Barn - whole building passed; max float difference cm/rad 0.0
+Move/rotate/undo Shed - whole building passed; max float difference cm/rad 0.0
+Redo/undo Shed - whole building passed; max float difference cm/rad 0.0
+Move/rotate/undo Hay storage - 25 x 50 ft passed; max float difference cm/rad 0.0
+Redo/undo Hay storage - 25 x 50 ft passed; max float difference cm/rad 0.0
+Move/rotate/undo Bedding storage - 30 x 40 ft passed; max float difference cm/rad 0.0
+Redo/undo Bedding storage - 30 x 40 ft passed; max float difference cm/rad 0.0
+Move/rotate/undo Proposed building - 25 x 100 ft passed; max float difference cm/rad 0.0
+Redo/undo Proposed building - 25 x 100 ft passed; max float difference cm/rad 0.0
+Move/rotate/undo Horse Training Ring passed; max float difference cm/rad 0.0
+Redo/undo Horse Training Ring passed; max float difference cm/rad 0.0
+Move/rotate/undo Solar section 1 - 42 panels passed; max float difference cm/rad 5.4931640625E-4
+Redo/undo Solar section 1 - 42 panels passed; max float difference cm/rad 5.4931640625E-4
+Move/rotate/undo Solar section 2 - 42 panels passed; max float difference cm/rad 5.4931640625E-4
+Redo/undo Solar section 2 - 42 panels passed; max float difference cm/rad 5.4931640625E-4
+Projected model footprints: 47; fallbacks: 0
+Save/reopen moved model passed; max float difference cm/rad 0.0
+Mouse drag and shared undo passed; max float difference cm/rad 5.4931640625E-4
+Cancel interrupted drag passed; max float difference cm/rad 5.4931640625E-4
+PASS: Combined view, actual mouse-event drag to same 3D Home, stable elevations, shared undo/redo, cancel, native save/reopen.

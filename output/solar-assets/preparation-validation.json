@@ -1,0 +1,24 @@
+{
+  "state": "INTEGRATED_IN_PROPERTY_WITH_SOLAR",
+  "installed_sections": 2,
+  "confirmed_panels_per_section": 42,
+  "native_module_count": 84,
+  "native_module_dimensions_cm": [
+    227.8,
+    113.4,
+    3.0
+  ],
+  "native_load_save_reopen": "passed",
+  "group_movement_and_rotation": "passed on clone",
+  "native_preview_visually_inspected": true,
+  "source_property_changed": false,
+  "provisional": [
+    "30 degree tilt",
+    "south-facing heading",
+    "initial array positions",
+    "3 x 14 arrangement inferred from count and photos",
+    "rack member dimensions and mounting clearances",
+    "historical terrain heights"
+  ],
+  "combined_property": "output/property-with-solar.sh3d"
+}

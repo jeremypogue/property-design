@@ -1,0 +1,26 @@
+{
+  "state": "INSTALLED_AND_TESTED_USER_CONFIRMED_RESTART",
+  "installed_path": "C:\\Users\\jeremypogue\\AppData\\Roaming\\eTeks\\Sweet Home 3D\\plugins\\WholeProperty2D-1.0.0.sh3p",
+  "package_sha256": "34f22546d4a8eefba6e0b6092214c73e19a5f1236a7da1dd6d488ec62949cbb4",
+  "menu": "Tools > Whole property 2D",
+  "native_runtime_tested": "Installed Sweet Home 3D 7.2 libraries",
+  "live_model_binding": "PluginManager confirms original Home and HomeController, plus shared undo support",
+  "move_rotate_undo_redo_entities": 8,
+  "native_mesh_footprints": 47,
+  "footprint_loading_failures": 0,
+  "canvas_mouse_drag_updates_same_home_used_by_3d_renderer": true,
+  "elevations_levels_and_dimensions_preserved": true,
+  "undo_redo_checked": true,
+  "escape_cancel_checked": true,
+  "native_save_reopen_checked": true,
+  "user_source_file_written_by_tests": false,
+  "test_3d_images_visually_inspected": true,
+  "combined_view_visually_inspected": true,
+  "desktop_ui_gate": "User confirmed restart and was directed to Tools > Whole property 2D; menu use not directly observed because desktop-control runtime failed.",
+  "limits": [
+    "house and pool complex are visible reference, edited in regular plan tabs",
+    "no automatic terrain grading or height following",
+    "native room layers projected together in interior-detail mode"
+  ],
+  "user_confirmed_save_and_restart": true
+}

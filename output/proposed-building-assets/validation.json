@@ -1,0 +1,23 @@
+{
+  "status": "FILE_AND_NATIVE_MOVEMENT_CHECKS_PASSED",
+  "input_sha256": "693cd1f92ab6f397faa21fb7da92f48ffc1d548ebd8a8a284d1ec38a44d2e963",
+  "output_sha256": "d778f5a38cc3dc0cbb28dcf290b76c94286a966c0c433bc360d5be060c87acf8",
+  "new_buildings": 1,
+  "footprint_ft": [
+    25,
+    100
+  ],
+  "area_sq_ft": 2500,
+  "single_movable_object": true,
+  "prior_objects_checked": 1267,
+  "prior_assets_retained": 447,
+  "owner_storage_placements_unchanged": true,
+  "storage_reference_objects_aligned": 8,
+  "source_file_unchanged": true,
+  "native_reopen_and_embedded_model_load": "Passed in AddProposedBuilding",
+  "native_translation_rotation_on_clone": "Passed; exact footprint retained",
+  "visual_inspection": "Native preview inspected: proposed blue gabled building visible south of barn, separated from existing structures; both owner-relocated storage buildings retained. Initial ground level is a planning approximation, not a grading design.",
+  "vertical_geometry": "Provisional 12-ft eaves / 3:12 gable; center elevation from prior terrain model",
+  "terrain_export_flag": "Restored modelCenteredAtOrigin=false for unchanged absolute-coordinate OBJ; native dimensions, position and payload retained.",
+  "preview_sha256": "b82b8e7632040edd0e8979f1af3456938f0ebf2e9076e0e5b3817bd9a5ac679c"
+}

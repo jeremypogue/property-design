@@ -1,0 +1,110 @@
+LINEAR PERFORMANCE WARRANTY
+COMPREHENSIVE CERTIFICATES
+ISO 9001: 
+ISO 14001:
+ISO 45001: Quality Management System
+Environmental Management System Standard
+International Occupational Health and 
+Safety Assessment System Standard 
+* Different markets have different certiﬁ  cation requirements. Also,  the products are under rapid innovation.   
+   Please conﬁ  rm the certiﬁ  cation status with regional sales representatives.Enhanced light trapping and optimized 
+current collection contribute to the 
+improvement of both module power 
+output and reliability.
+2400Pa/5400PaIndustry leading lowest thermal 
+coefﬁ  cient of power.Excellent low irradiance performance.
+100% triple EL test 
+enables remarkable reduction of 
+module hidden crack rate.Bifacial technology allows for the 
+harvesting of up to an additional 25% 
+energy from the rear side of the module.
+Design optimized for lower operating 
+current, resulting in minimized hot 
+spot loss and improved temperature 
+coefﬁ  cient.
+Certiﬁ  ed to withstand: 
+wind load (2400 Pa) and 
+snow load (5400 Pa).
+* Optional performance warranty insurance. Please contact our local sales staff for more information.RE  INSURANCE
+Made in Indonesia
+PERC High efficiency Bifacial Dual Glass Module
+TS-BG72 (545-565 )
+15 years
+Product quality & 
+process warranty0.45 %
+Annual degradation 
+Over 30 yearsyears
+Linear power 
+guarantee30yearsAdditional value from Thornova Solar's linear warranty
+3084.95%98%100% 
+15 1 5Guaranteed 
+Power 
+Performance
+www.thornova-solar.com
+Power tolerance (W) (0,+5)
+Maximum system voltage (V) 1500
+Maximum rated fuse current (A) 30
+Current operating temperature ( ℃) -40~+185 °F (-40~+85 ℃)
+Bifaciality 70±5 %
+Fire performance Type 29Model of modules TS-BG72(545) TS-BG72(550) TS-BG72(555) TS-BG72(560) TS-BG72(565)
+STC NMOT STC NMOT STC NMOT STC NMOT STC NMOT
+Peak power - Pmp (W) 545 406 550 410 555 414 560 417 565 421 
+Open circuit voltage - Voc (V) 49.51 46.73 49.60 46.82 49.68 46.90 49.76 46.97 49.84 47.04 
+Short circuit current - Isc (A) 13.94 11.26 14.04 11.34 14.13 11.42 14.25 11.51 14.37 11.60 
+MPP voltage - Vmp (V) 40.76 38.16 40.83 38.22 40.89 38.28 40.95 38.33 41.01 38.38 
+MPP current - Imp (A) 13.38 10.65 13.48 10.73 13.58 10.81 13.68 10.89 13.78 10.97 
+Module efﬁ  ciency - ηm (%) 21.1 21.3 21.5 21.7 21.9
+Temperature coefﬁ  cient (Pmax) -0.33 %/K                         
+Temperature coefﬁ  cient (Voc) -0.26 %/K
+Temperature coefﬁ  cient (Isc) +0.06 %/K
+Nominal Module Operating Temperature 109.4±35.6 °F (43±2 ℃)Peak power - Pmp (W) 597 602 608 613 619 
+Open circuit voltage - Voc (V) 49.51 49.60 49.68 49.76 49.84 
+Short circuit current - Isc (A) 15.26 15.37 15.47 15.60 15.75 
+MPP voltage - Vmp (V) 40.76 40.83 40.89 40.95 41.01 
+MPP current - Imp (A) 14.64 14.75 14.86 14.97 15.08 
+Irradiance ratio (rear/front) 13.5 %ELECTRIC CHARACTERISTICS
+ELECTRICAL CHARACTERISTICS WITH DIFFERENT POWER BIN (REFERENCE TO 13.5% IRRADIANCE RATIO) 
+TEMPERATURE RATINGS
+MODULE DIMENSIONS (MM)
+Temperature Dependence
+of lsc,Voc,Pmax2×72cells
+Current-Voltage & Power-Voltage
+Curves (560 W)OPERATING PARAMETERS
+0100200300400500600
+0246810121416
+0 5 1015202530354045
+Power(W)Current(A)
+Volta ge(V)
+1000 800 600 400 200Front side maximum static loading (Pa) 5400
+Rear side maximum static loading (Pa) 2400
+Hailstone test (mm) 45MECHANICAL LOADING
+Scan the QR code to
+get more information* The parameters delineated within this datasheet, both technical and monetary, may exhibit variations contingent upon the region. Thornova Solar provides no warranty as to 
+their absolute accuracy. Owing to our unceasing commitment to innovation, research, development, and product enhancement, Thornova Solar retains the discretion to amend 
+any information encapsulated in this datasheet without any preceding notiﬁ  cation. Clients are urged to procure the most recent iteration of this datasheet and incorporate 
+it as an intrinsic component of the legally binding agreement ratiﬁ  ed by both parties. The English rendition of this datasheet serves purely as a point of reference. Should 
+discrepancies arise between the English text and versions rendered in other languages, the stipulations of the English version shall take precedence.STC   (Standard Testing Conditions): Irradiance 1000W/m2, Cell Temperature 25 ℃, Spectra at AM1.5
+NMOT  (Nominal Module Operating Temperature): Irradiance 800W/m2, Ambient Temperature 20 ℃, Spectra at AM1.5, Wind at 1m/s
+Module dimension (L*W*H) 89.69 x 44.65 x 1.18 inch (2278 x 1134 x 30 mm)
+Weight 69.45 lbs (31.5 kg)
+Number of cells 144 cells
+Cell PERC monocrystalline (M10)
+Front Glass 2.0mm, Anti-Reﬂ  ection Coating
+Back Glass 2.0mm, Heat Strengthened Glass
+Frame Anodized aluminum alloy
+Junction box IP68 rated (3 diodes)
+Output wire 4mm² (IEC),12 AWG (UL)
+Wire length (Including Connector) +400/-200mm (+15.75/-7.87in.)or customized 
+Connector MC4 Compatible
+Pieces per Pallet 36 pcs/Pallet
+Pieces per Container
+(Normal/Weight-limited area)720/576 pcs/40’HQSTRUCTURAL CHARACTERISTICS
+v20250619
+1231134±22278±212335140123
+400±1
+1100±1
+1400±1149 107
+123Label30
+* The unmarked tolerance is ±1 mm
+Length shown in mmFront Side Back
+Web: www.thornova-solar.com                                       E-mail: info@thornova-solar.com

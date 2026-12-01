@@ -1,0 +1,56 @@
+object_id	action	detail
+pieceOfFurniture-901cb085-12e6-4d8b-a6d5-809d18d8e5ee	hidden-original	Superseded by roofed photo-derived pavilion components
+pieceOfFurniture-2fba56b3-5ef6-4789-8626-3c43d37bea9e	hidden-original	Superseded by roofed photo-derived pavilion components
+pieceOfFurniture-8715653a-c126-42d5-932c-3467a93bbe15	hidden-original	Superseded by roofed photo-derived pavilion components
+pieceOfFurniture-1a9ad725-a7a0-4b33-bf66-68404217df40	hidden-original	Superseded by continuous documented roof geometry
+pieceOfFurniture-f9ed59fb-3f75-4ca2-968d-199d18e3c0ea	hidden-original	Superseded by continuous documented roof geometry
+pieceOfFurniture-cb33deb4-2b82-4b90-bce1-0811ae0a1b82	hidden-original	Superseded by continuous documented roof geometry
+pieceOfFurniture-1f7ca37f-4c01-48f1-9f69-a70bf3895c51	hidden-original	Superseded by continuous documented roof geometry
+pieceOfFurniture-041c83d4-6ef2-4288-90c8-1f6d75050cb9	hidden-original	Superseded by continuous documented roof geometry
+pieceOfFurniture-5cdc3553-df05-49a1-ac8c-9d1bbd4765d3	hidden-original	Superseded by continuous documented roof geometry
+wall-b1ea067f-07c6-46c6-99d3-9a16dc7b2ca6	archived-original	Original geometry retained on hidden level at the same elevation; replaced by detailed fence or spa shell
+wall-1abce046-e73a-4699-bed9-d2bea58493f6	archived-original	Original geometry retained on hidden level at the same elevation; replaced by detailed fence or spa shell
+wall-ca0522f5-2fff-4638-9994-bbf7e713e9e5	archived-original	Original geometry retained on hidden level at the same elevation; replaced by detailed fence or spa shell
+wall-77b5b09a-011c-4318-8382-c8d286b60d91	archived-original	Original geometry retained on hidden level at the same elevation; replaced by detailed fence or spa shell
+wall-01efe013-59c8-4473-aae0-334c25315ee2	archived-original	Original geometry retained on hidden level at the same elevation; replaced by detailed fence or spa shell
+wall-034b15a2-e560-47ff-9004-00cea5014391	archived-original	Original geometry retained on hidden level at the same elevation; replaced by detailed fence or spa shell
+wall-ea63ef36-23e2-4a31-b1a0-d9e89d413434	archived-original	Original geometry retained on hidden level at the same elevation; replaced by detailed fence or spa shell
+wall-52019e80-4d33-4ea0-99dd-ad1db6cda826	roof-clearance-height	Upper wall tops lowered where required to clear documented roof pitches; plan positions retained. Original endpoint heights cm: 121.92,243.84
+wall-eeb3cf49-0ec6-4bbc-8686-818062b9ff44	roof-clearance-height	Upper wall tops lowered where required to clear documented roof pitches; plan positions retained. Original endpoint heights cm: 243.84,121.92
+wall-e3e2c05a-1ff5-4c33-9fac-b89a0a455ab0	roof-clearance-height	Upper wall tops lowered where required to clear documented roof pitches; plan positions retained. Original endpoint heights cm: 91.44,0.0
+wall-91fc7f9d-2ea8-4a4c-b82d-54f3ef3061ed	roof-clearance-height	Upper wall tops lowered where required to clear documented roof pitches; plan positions retained. Original endpoint heights cm: 243.84,121.92
+wall-02f971c6-075d-427d-a5c0-bab7b44cb4de	roof-clearance-height	Upper wall tops lowered where required to clear documented roof pitches; plan positions retained. Original endpoint heights cm: 0.0,91.44
+wall-9a59c92a-6a58-42d7-93a7-39b1242d89a4	roof-clearance-height	Upper wall tops lowered where required to clear documented roof pitches; plan positions retained. Original endpoint heights cm: 121.92,243.84
+wall-2e6011ad-668b-43c4-9bf1-5baf65b09c21	roof-clearance-height	Upper wall tops lowered where required to clear documented roof pitches; plan positions retained. Original endpoint heights cm: 0.0,91.44
+wall-09686420-5cf0-4286-84fb-e1d0d8b4561d	roof-clearance-height	Upper wall tops lowered where required to clear documented roof pitches; plan positions retained. Original endpoint heights cm: 121.92,243.84
+wall-f9dc2431-3237-4a2f-b9ab-8cd922aa9b2d	roof-clearance-height	Upper wall tops lowered where required to clear documented roof pitches; plan positions retained. Original endpoint heights cm: 243.84,121.92
+wall-bb96d6f8-48f5-473a-b59c-c05022b0e3c5	roof-clearance-height	Upper wall tops lowered where required to clear documented roof pitches; plan positions retained. Original endpoint heights cm: 121.92,121.92
+wall-0a9f195f-3833-4182-bbf3-f1a0829fe89f	roof-clearance-height	Upper wall tops lowered where required to clear documented roof pitches; plan positions retained. Original endpoint heights cm: 121.92,236.22
+wall-54a0910b-23ad-4bc6-a0a2-34a7ca543e8b	roof-clearance-height	Upper wall tops lowered where required to clear documented roof pitches; plan positions retained. Original endpoint heights cm: 121.92,236.22
+room-f4c73865-77ca-411f-9271-5e7c6989e037	hidden-original-surface	Superseded by raised spa water and spillover
+pieceOfFurniture-42d902c7-d3d5-4a88-a4b7-dca74eb4572f	added-geometry	Lounge pavilion - solid shingled roof
+pieceOfFurniture-c3f69da3-9aeb-4652-821f-c0fdaa3b0d2d	added-geometry	Lounge pavilion - posts, gable and curved braces
+pieceOfFurniture-b2cb239e-46ee-49d0-8b27-ddb53669aa9e	added-geometry	Lounge pavilion - stacked-stone post bases
+pieceOfFurniture-17a675a0-e780-4c1e-b9b5-e178fb4a1c25	added-geometry	Spa pavilion - solid shingled roof
+pieceOfFurniture-b2b73c70-437a-448b-ac89-b0c8f2567c97	added-geometry	Spa pavilion - posts, gable and curved braces
+pieceOfFurniture-a1d3f3ef-79b7-463f-892b-61573511972a	added-geometry	Spa pavilion - stacked-stone post bases
+pieceOfFurniture-a9c81d1f-f480-4b04-aa63-ad7b7ea440db	added-geometry	Kitchen pavilion - solid shingled roof
+pieceOfFurniture-bc515b75-456f-4505-af6a-d4ce8e2bcf1a	added-geometry	Kitchen pavilion - posts, gable and curved braces
+pieceOfFurniture-be12645d-8754-4968-af2d-196f96f54fb7	added-geometry	Kitchen pavilion - stacked-stone post bases
+pieceOfFurniture-11757782-2548-475b-895d-88e100fead49	added-geometry	Raised spa - coping and central spillway
+pieceOfFurniture-66e0da01-c1d8-42f1-b75a-93d712111cee	added-geometry	Spa - elevated water and spillover sheet
+pieceOfFurniture-145dc1d6-af9c-415e-957f-b71c5d87d332	added-geometry	Pool - perimeter coping
+pieceOfFurniture-4220fb30-6a71-43f0-935e-f424c1a563a7	added-geometry	Pool privacy fence - boards and posts 1
+pieceOfFurniture-95b24662-8058-4406-a55b-7aa66437282c	added-geometry	Pool privacy fence - boards and posts 2
+pieceOfFurniture-bb77d51b-df77-445f-afcf-f60509167e7b	added-geometry	Pool privacy fence - boards and posts 3
+pieceOfFurniture-0435d590-6552-4170-a99e-b76005c8a4fe	added-geometry	Pavilion lounge - approximate L-shaped seating
+pieceOfFurniture-77ea5671-2273-4274-acb4-8b91eb3c0024	added-geometry	Barn roof - continuous metal panel 1
+pieceOfFurniture-74d88bd3-e44a-43ef-a216-34247c6809d6	added-geometry	Barn roof - continuous metal panel 2
+pieceOfFurniture-0e048c5d-889e-439e-9f66-3ad91f65bb73	added-geometry	Barn roof - continuous metal panel 3
+pieceOfFurniture-72eda36c-7b05-4f8f-8aa6-75d3afd2f7dc	added-geometry	Barn roof - continuous metal panel 4
+pieceOfFurniture-e2377ef9-9a71-4bf4-826c-d9035fcb14a5	added-geometry	Barn - wall strips between high and low roof
+pieceOfFurniture-e8a4c7d4-adf1-4640-b777-2fe4d6561f8c	added-geometry	Barn - built gable entrance and side awnings
+pieceOfFurniture-5b6e7746-465e-4711-9ddf-205a5db0db58	added-geometry	Barn entrance - timber posts and gable framing
+pieceOfFurniture-60122885-a7bf-444a-a5a0-921c434cfc50	added-geometry	Barn lounge exterior - dark lower siding
+pieceOfFurniture-1c546f8a-d07a-4a4c-abc9-6e9d2a80e987	added-geometry	Hay 25x50 ft - roofed placement study
+pieceOfFurniture-7623cd26-2c15-46ff-a9f9-608fb226684a	added-geometry	Bedding 30x40 ft - roofed placement study

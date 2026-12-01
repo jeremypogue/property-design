@@ -1,0 +1,14 @@
+{
+  "artifact": "C:\\Users\\jeremypogue\\repos\\property-design\\output\\house-main-floor-draft.sh3d",
+  "status": "incomplete main-floor geometry draft",
+  "walls": 48,
+  "floor_zones": 20,
+  "door_openings": 23,
+  "door_centerline_and_plan_bounds_checks": "passed",
+  "native_readback": "passed",
+  "native_plan_render": "visually inspected",
+  "field_verification": false,
+  "full_property_complete": false,
+  "native_3d_view": "saved file rendered through HomeComponent3D and visually inspected",
+  "sha256": "7d2378cbaad11938e656a75fd7fde125596acfed810eef13fdf4337578bd1e3b"
+}

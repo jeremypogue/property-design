@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "original": "C:\\Users\\jeremypogue\\Documents\\house.sh3d",
+      "project_copy": "C:\\Users\\jeremypogue\\repos\\property-design\\sources\\house.sh3d",
+      "bytes": 30886803,
+      "sha256": "5c0c034636db0473c293d8e48ef3e0c9a6c3f3be994bbc753524f49a0a5cb03e"
+    },
+    {
+      "original": "C:\\Users\\jeremypogue\\Downloads\\Pogue_finals_v2.pdf",
+      "project_copy": "C:\\Users\\jeremypogue\\repos\\property-design\\sources\\Pogue_finals_v2.pdf",
+      "bytes": 6312434,
+      "sha256": "201e3d75a70edb96719317a12cf309141f635d95a23dd386558cb72cf87aa5a2"
+    }
+  ],
+  "originals_unchanged": true
+}

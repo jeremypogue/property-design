@@ -1,0 +1,36 @@
+{
+  "status": "FILE_SCOPE_CHECKS_PASSED_AS_BUILT_RECONCILIATION_INCOMPLETE",
+  "native_reopen": "Passed in RefineBarnFromPhotos",
+  "retained_objects_and_levels_geometry_checked": 1020,
+  "wall_subdivisions": [
+    {
+      "original_wall": "wall-8de3a351-221e-4107-b01e-bdedbee302e5",
+      "original_length_cm": 2453.9939814329214,
+      "new_total_length_cm": 2453.9939814329223,
+      "gap_cm": 0
+    },
+    {
+      "original_wall": "wall-c3b69901-2383-4b3f-bed8-1cec1ddbaeb0",
+      "original_length_cm": 2439.2329095249115,
+      "new_total_length_cm": 2439.2329095249115,
+      "gap_cm": 0
+    }
+  ],
+  "non_barn_physical_objects_preserved": 584,
+  "original_source_files_unchanged": true,
+  "original_house_asset_payloads_preserved": 136,
+  "unique_ids": 1241,
+  "embedded_asset_references": "All resolve inside the saved model",
+  "crc": "Passed",
+  "existing_stall_objects_with_black_grille_finish": 2,
+  "counts": {
+    "level": 29,
+    "wall": 268,
+    "room": 72,
+    "pieceOfFurniture": 262,
+    "doorOrWindow": 106,
+    "furnitureGroup": 18,
+    "polyline": 259
+  },
+  "physical_accuracy": "Photograph-supported representative finishes; no claim of measured current geometry or exact colors."
+}

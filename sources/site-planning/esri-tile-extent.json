@@ -1,0 +1,12 @@
+{
+  "crs": 3857,
+  "bounds": [
+    -9719961.830982344,
+    4439921.229742685,
+    -9719656.082869297,
+    4440226.977855733
+  ],
+  "date": "2024-09-06",
+  "source": "Esri World Imagery / Vantor Vivid",
+  "horizontal_accuracy_m_reported": 8.47
+}

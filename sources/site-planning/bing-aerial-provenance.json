@@ -1,0 +1,207 @@
+{
+  "source": "Bing Maps / Vexcel Imaging, observed in browser",
+  "retrieved": "2026-09-28",
+  "acquisition_date": "Not exposed by inspected map UI; do not infer from tile generation parameter",
+  "source_page": "https://www.bing.com/maps/search?style=a&cp=37.006900%7E-87.315122&lvl=19",
+  "native_mercator_bounds": [
+    -9720191.138912724,
+    4439844.787944462,
+    -9719579.642686442,
+    4440303.410114173
+  ],
+  "tiles": [
+    {
+      "name": "a0320002331301022111.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022111.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022110.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022110.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020332.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020332.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022113.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022113.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020333.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020333.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022112.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022112.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301021222.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301021222.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301023000.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301023000.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022101.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022101.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301021220.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301021220.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301023002.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301023002.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020323.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020323.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020330.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020330.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022103.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022103.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020331.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020331.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020321.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020321.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022131.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022131.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022130.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022130.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301023001.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301023001.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301021223.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301021223.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022100.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022100.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020322.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020322.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020313.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020313.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020312.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020312.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301023020.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301023020.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301023003.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301023003.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022121.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022121.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022102.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022102.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301021221.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301021221.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301021202.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301021202.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020320.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020320.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020303.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020303.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301023021.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301023021.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022120.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022120.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301021203.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301021203.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020302.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020302.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020233.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020233.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022013.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022013.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022011.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022011.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020231.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020231.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022031.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022031.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020232.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020232.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022010.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022010.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020213.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020213.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020230.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020230.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022030.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022030.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301020212.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301020212.jpeg?g=15625&n=z&prx=1"
+    },
+    {
+      "name": "a0320002331301022012.jpeg",
+      "url": "https://t.ssl.ak.tiles.virtualearth.net/tiles/a0320002331301022012.jpeg?g=15625&n=z&prx=1"
+    }
+  ],
+  "method": "Only image tile URLs already observed in the live page. Browser asset bundling failed; public HTTP image retrieval succeeded."
+}

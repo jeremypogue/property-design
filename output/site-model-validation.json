@@ -1,0 +1,36 @@
+{
+  "native_format": "7400",
+  "native_reopen": "Passed in IntegrateSiteBuildings",
+  "original_objects_geometry_checked": 561,
+  "original_house_asset_payloads_preserved": 136,
+  "all_original_source_files_unchanged": true,
+  "unique_native_ids": 1238,
+  "barn_source_objects_preserved": 145,
+  "maximum_barn_rigid_transform_error_cm": 0.0017657846524343768,
+  "storage_references": [
+    {
+      "name": "HAY - 25 x 50 ft - roofed / LOCATION CHECK",
+      "width_ft": 50.0,
+      "depth_ft": 25.0,
+      "position_status": "Provisional layout location"
+    },
+    {
+      "name": "BEDDING - 30 x 40 ft - roofed / LOCATION CHECK",
+      "width_ft": 40.0,
+      "depth_ft": 30.0,
+      "position_status": "Provisional layout location"
+    }
+  ],
+  "model_counts": {
+    "level": 29,
+    "wall": 266,
+    "room": 72,
+    "pieceOfFurniture": 262,
+    "doorOrWindow": 106,
+    "furnitureGroup": 18,
+    "polyline": 259,
+    "dimensionLine": 10
+  },
+  "status": "FILE_AND_GEOMETRY_CHECKS_PASSED; PHYSICAL_AS_BUILT_VERIFICATION_INCOMPLETE",
+  "pending": "Verified property boundary; hay/bedding offset, orientation and roof heights; paddock/ring design requirements; post-2020 grading; measured building floor heights."
+}
